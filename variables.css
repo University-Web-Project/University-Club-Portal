@@ -1,5 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
 :root{
-    /*==COLORS==*/
+    /*=====COLORS=====*/
     /*Backgrounds*/
     --main-background: #0B1220;
     --surface: #111C2E; /*Cards and sections background */
@@ -23,4 +24,73 @@
     --information:#60A5FA;
 
     
+    /*=====TYPOGRAPHY=====*/
+    /*Font Family*/
+    --pramiray-font: 'Manrope', sans-serif;
+    
+    /*Font Size*/
+    --hero-h-fs: 2.5rem; /*40px for the heading of any hero section such as home page heading*/
+    --page-h-fs: 2rem; /*32px for page heading when navigate to any page*/
+    --section-h-fs: 1.5rem; /*24px fot section headings*/
+    --card-h-fs: 1.25rem; /*20px for cards heading*/
+    --body-text-fs: 1rem; /*16px for any plan text, buttons, and navigation links*/
+    --small-text-fs: 0.875rem; /*14px for labels, badge such as new or popular badge, and discriptions inside cards*/
+    --caption-fs: 0.75rem; /*12px for muted text suxh as date or time at the bottom of the card*/
+    
+    /*Font Weight*/
+    --weight-regular: 400; /*Body text and small text*/
+    --weight-semibold: 600;/*Buttons and navigation links*/
+    --weight-bold: 700; /*Section and card headings*/
+    --weight-extrabold: 800; /*Hero heaing*/
+
+    /*Line Height*/
+    --line-height-heading: 1.2;
+    --line-height-section-heading: 1.3;
+    --line-height-card-heading: 1.4;
+    --line-height-body-text: 1.6;
+    --line-height-small-text: 1.5;
+    --line-height-button: 1;
+
+    /*Letter Spacing*/
+    --letter-spacing-hero-heading: -0.03em;
+    --letter-spacing-page-heading: -0.02em;
+    --letter-spacing-section-heading: -0.01em;
+    --letter-spacing-normal: 0; /*Card heading and body text*/
+    --letter-spacing-small: 0.01em; /*small text and buttons*/
+
+
+    /*====Spacing System====*/
+    --space-1: 0.25rem;  /* 4px between the icon and the text next to it*/
+    --space-2: 0.5rem;   /* 8px between a small title and its description*/
+    --space-3: 0.75rem;  /* 12px among related elements within Card*/
+    --space-4: 1rem;     /* 16px between image and title and between Label and Input and Between Hero Heading and Description*/
+    --space-5: 1.25rem;  /* 20px between content groups within Card*/
+    --space-6: 1.5rem;   /* 24px internal padding to the card and between elements of the form and Between the description and the buttons.*/
+    --space-8: 2rem;     /* 32px Among large groups within Section*/
+    --space-10: 2.5rem;  /* 40px Between Section Title and Content*/
+    --space-12: 3rem;    /* 48px Distance between subsections*/
+    --space-16: 4rem;    /* 64px Vertical distance between different sections and Between the Navbar and the Hero*/
+
+
+    /*====Border Radius====*/
+    --radius-md: 8px; /*Buttons and input fields*/
+    --radius-lg: 12px; /*cards*/
+    --radius-xl: 16px; /*Large containers*/
+    --radius-full: 999px; /*budges*/
+
+
+    /*====Shadows & Elevation====*/
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2); /*cards*/
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.3); /*Mards hover*/
+    --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.4); /*Modals Dropdown*/
+
+    /*====Container Layout====*/
+    /*Width*/
+    --container-width: 1200px; /*Max Width*/
+
+    /*Padding*/
+    --container-padding-desktop: 2rem;
+    --container-padding-tablet: 1.5rem;
+    --constainer-padding-mobile: 1rem;
 }
+
