@@ -1,0 +1,26 @@
+:root{
+    /*==COLORS==*/
+    /*Backgrounds*/
+    --main-background: #0B1220;
+    --surface: #111C2E; /*Cards and sections background */
+    --elevated-surface: #1A2940; /*Cards backgound color when they interact like hover or elevated elements*/
+    --border: #26364D; /*Element boundaries and dividers*/
+
+    /*Primary Accent*/
+    --primary-color: #4DA3FF; /*Buttons background color and main links color*/
+    --primary-hover: #2F8FEA; /*Buttons background color when the cursor hover over them*/
+    --primary-tint: #102B49; /*Distinctive elements and active elements background color*/
+
+    /*Text*/
+    --text-primary: #F3F7FC; /*For primary headings in the page or cards*/
+    --text-secondary: #C4CEDB; /*Normal text anywhere*/
+    --muted-text: #8E9CAF; /*disabled small text which is to show lower visual priority*/
+
+    /*Semantic Colors*/
+    --success: #4ADE80;
+    --warning: #FBBF24;
+    --error: #FB7185;
+    --information:#60A5FA;
+
+    
+}
