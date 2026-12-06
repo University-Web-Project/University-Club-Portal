@@ -59,7 +59,7 @@
     --letter-spacing-small: 0.01em; /*small text and buttons*/
 
 
-    /*====Spacing System====*/
+    /*====SPACING SYSTEM====*/
     --space-1: 0.25rem;  /* 4px between the icon and the text next to it*/
     --space-2: 0.5rem;   /* 8px between a small title and its description*/
     --space-3: 0.75rem;  /* 12px among related elements within Card*/
@@ -72,19 +72,19 @@
     --space-16: 4rem;    /* 64px Vertical distance between different sections and Between the Navbar and the Hero*/
 
 
-    /*====Border Radius====*/
+    /*====BORDER RADIUS====*/
     --radius-md: 8px; /*Buttons and input fields*/
     --radius-lg: 12px; /*cards*/
     --radius-xl: 16px; /*Large containers*/
     --radius-full: 999px; /*budges*/
 
 
-    /*====Shadows & Elevation====*/
+    /*====SHADOW & ELEVATION====*/
     --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2); /*cards*/
     --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.3); /*Mards hover*/
     --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.4); /*Modals Dropdown*/
 
-    /*====Container Layout====*/
+    /*====CONTAINER LAYOUT====*/
     /*Width*/
     --container-width: 1200px; /*Max Width*/
 
@@ -94,7 +94,7 @@
     --constainer-padding-mobile: 1rem;
 
 
-    /*====Breakpoints====*/  /*The Breakpoint is a specific screen display where we change the way the website is displayed to suit the screen size.*/
+    /*====BREAKPIONTS====*/  /*The Breakpoint is a specific screen display where we change the way the website is displayed to suit the screen size.*/
     /*Mobile Width*/
     --small-mobile-width: 320px; /*For small and very old mobilese such as iPhone SE*/
     --medium-mobile-width: 414px; /*For the medium mobiles such as iPhone 14/15/16 and the most of Android mobiles*/
@@ -109,5 +109,26 @@
     --samll-desktop-width: 1279px;/*It represents the starting point for standard desktop monitors.*/
     --medium-desktop-width: 1439px; /*It is currently the most common type for modern laptops (such as MacBook Air/Pro and 13 to 15 inch screens).*/
     --large-desktop-width: 1920px; /*Includes large screens and desktop width*/
+
+
+    /*====COPONENTS STYLING====*/ /*Determining the uniform shape of the repeated elements on the site*/
+    /*Button System*/
+    --primary-btn-bg: #4DA3FF; /*The pramary buttons have background and border in the same color or don't have border. the buttons have the most important actions on the page, such as Join Club or Explore Clubs.*/
+    --primary-btn-color: transparent; /*Buttons text*/
+    --secondary-btn-bg: transparent; /*For buttons that are less prominent than the primary ones*/
+    --secondary-btn-color: #4DA3FF; /*Buttons text*/
+    --secondary-btn-border: #4DA3FF; 
+
+    /*Button Size*/
+    --small-btn-padding: 12px; /*The buttons inside the cards*/
+    --mediam-btn-padding: 16px; /*Normal buttons*/
+    --large-btn-padding: 20px; /*Hero sections button*/
+
+    /*Buttons States*/ /*buttons background colors*/
+    --default-btn-st: var(--primary-color); /*For normal buttons state, when no action is happening*/
+    --hover-btn-st: var(--primary-hover); 
+    --active-btn-st: var(--primary-tint); /*The buttons when it's clicked*/
+    --disabled-btn-st: var(--muted-text);
+
     
 }
