@@ -1,0 +1,65 @@
+@import url(/variables.css);
+
+/*General*/
+*{
+    font-family: var(--primary-font);
+    box-sizing: border-box;
+}
+body{
+    background-color: var(--main-background);
+    color: white;
+    margin: 0;
+}
+/*links*/
+a:any-link{
+    text-decoration: none;
+    color: var(--primary-color);
+    font-size: var(--body-text-fs);
+}
+a:hover{
+    color: var(--primary-hover);
+    text-decoration: underline;
+}
+a:active{
+    color: var(--primary-tink);
+}
+/*badges*/
+.badge{
+    font-size: var(--badge-fs);
+    font-weight: var(--badge-fw);
+    line-height: var(--badge-lh);
+    padding: var(--badge-p);
+    border-radius: var(--badge-br);
+}
+.success-badge{
+    color: var(--badge-success-text);
+    background-color: var(--badge-success-bg);
+    border: ;
+}
+
+/*header*/
+header{
+    padding: 1rem 2rem;
+}
+header::after{
+    content: "";
+    display: block;
+    border-bottom: 1px solid rgba(236, 240, 247, 0.2);
+    width: 100%;
+}
+.container{
+    padding: var(--space-4) var(--space-10);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/*navbar*/
+.other-pages ul{
+    display: flex;
+    gap: var(--space-6);
+    list-style: none;
+}
+
+
+/*main section*/
+/*first section(the begining of the page)*/
