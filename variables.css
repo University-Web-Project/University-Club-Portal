@@ -117,7 +117,8 @@
     --primary-btn-color: transparent; /*Buttons text*/
     --secondary-btn-bg: transparent; /*For buttons that are less prominent than the primary ones*/
     --secondary-btn-color: #4DA3FF; /*Buttons text*/
-    --secondary-btn-border: #4DA3FF; 
+    --secondary-btn-border: #4DA3FF 2px solid; 
+    --btn-br: 10px; /*button border radius*/
 
     /*Button Size*/
     --small-btn-padding: 12px; /*The buttons inside the cards*/
@@ -125,10 +126,17 @@
     --large-btn-padding: 20px; /*Hero sections button*/
 
     /*Buttons States*/ /*buttons background colors*/
-    --default-btn-st: var(--primary-color); /*For normal buttons state, when no action is happening*/
     --hover-btn-st: var(--primary-hover); 
     --active-btn-st: var(--primary-tint); /*The buttons when it's clicked*/
     --disabled-btn-st: var(--muted-text);
 
-    
+    /*Input Fields Style*/
+    --input-h: 40px; /*Input Hight*/
+    --input-p: 5px 12px; /*Input Padding*/
+    --input-br: 8px; /*Input Border Radius*/
+    --input-b: 1px solid #26364D;  /*Input Border at the normal state*/
+    --input-b-color-f :#4DA3FF; /*Input Border Color at focus state*/
+    --input-b-color-e: #FB7185; /*Input Border Color at error state*/
+    --input-bg: #111C2E; /*input background*/
+
 }
