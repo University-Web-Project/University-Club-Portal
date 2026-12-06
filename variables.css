@@ -139,4 +139,36 @@
     --input-b-color-e: #FB7185; /*Input Border Color at error state*/
     --input-bg: #111C2E; /*input background*/
 
+    /*Badges & Status Indicators*/ /*A badge is a small element that displays a brief piece of information or a classification related to another element, such as Category Badges(Technology, Sports, Arts), Event Status(Upcoming, Ongoing, Completed), and Highlights(New, Popular, Featured)*/
+    /*general*/
+    --badge-fs: 12px; /*font size*/
+    --badge-fw: 600; /*font weight*/
+    --badge-lh: 1.5; /*line hight*/
+    --badge-p: 4px 8px; /*padding*/
+    --badge-br: 999px; /*border radius*/
+    /*badges gategories*/
+    /* Badge Colors */
+    --badge-success-text: #4ADE80;
+    --badge-success-bg: #143528;
+    --badge-success-border: #276344; /*Examples of success badge: Upcoming Event, Open Registration*/
+
+    --badge-warning-text: #FBBF24;
+    --badge-warning-bg: #382D16;
+    --badge-warning-border: #665022; /*Examples of warning badge: Ongoing Event*/
+
+    --badge-error-text: #FB7185;
+    --badge-error-bg: #3B202B;
+    --badge-error-border: #713344; /*Examples of error badges: Cancelled Event, Closed Registration*/
+
+    --badge-info-text: #60A5FA;
+    --badge-info-bg: #172F4B;
+    --badge-info-border: #294F78; /*Examples of information badges: New Team*/
+
+    --badge-neutral-text: #C4CEDB;
+    --badge-neutral-bg: #1A2940;
+    --badge-neutral-border: #26364D; /*Examples of neutral badges: Completed Event, Department Category*/
+
+    --badge-primary-text: #4DA3FF;
+    --badge-primary-bg: #102B49;
+    --badge-primary-border: #285A8C; /*Examples of praimary badges: Featured Team*/
 }
