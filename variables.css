@@ -93,7 +93,7 @@
     --container-padding-tablet: 1.5rem;
     --constainer-padding-mobile: 1rem;
 
-    
+
     /*====Breakpoints====*/  /*The Breakpoint is a specific screen display where we change the way the website is displayed to suit the screen size.*/
     /*Mobile Width*/
     --small-mobile-width: 320px; /*For small and very old mobilese such as iPhone SE*/
@@ -111,4 +111,3 @@
     --large-desktop-width: 1920px; /*Includes large screens and desktop width*/
     
 }
-
