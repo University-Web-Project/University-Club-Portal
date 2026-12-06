@@ -92,5 +92,23 @@
     --container-padding-desktop: 2rem;
     --container-padding-tablet: 1.5rem;
     --constainer-padding-mobile: 1rem;
+
+    
+    /*====Breakpoints====*/  /*The Breakpoint is a specific screen display where we change the way the website is displayed to suit the screen size.*/
+    /*Mobile Width*/
+    --small-mobile-width: 320px; /*For small and very old mobilese such as iPhone SE*/
+    --medium-mobile-width: 414px; /*For the medium mobiles such as iPhone 14/15/16 and the most of Android mobiles*/
+    --large-mobile-width: 480px; /*For large mobiles such as Pro Max and Galaxy Ultra*/
+    
+    /*Tablet Width*/
+    --small-tablet-width: 757px; /*Such as iPad Mini devices or small Android tablets in portrait mode.*/
+    --medium-tabelt-width: 1023px;/*It is the most common size for iPads and the medium tablet in portrait mode*/
+    --large-tablet-width: 1279px; /*This includes the iPad Pro and the standard tablet when rotated in landscape mode; this size often overlaps with small laptop screens.*/
+
+    /*Desktops Width*/
+    --samll-desktop-width: 1279px;/*It represents the starting point for standard desktop monitors.*/
+    --medium-desktop-width: 1439px; /*It is currently the most common type for modern laptops (such as MacBook Air/Pro and 13 to 15 inch screens).*/
+    --large-desktop-width: 1920px; /*Includes large screens and desktop width*/
+    
 }
 
