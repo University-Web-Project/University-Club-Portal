@@ -3,20 +3,18 @@
     /*=====COLORS=====*/
     /*Backgrounds*/
     --main-background: #0B1220;
-    --surface: #111C2E; /*Cards and sections background */
-    --elevated-surface: #1A2940; /*Cards backgound color when they interact like hover or elevated elements*/
     --border: #26364D; /*Element boundaries and dividers*/
-
+    
     /*Primary Accent*/
     --primary-color: #4DA3FF; /*Buttons background color and main links color*/
     --primary-hover: #2F8FEA; /*Buttons background color when the cursor hover over them*/
     --primary-tint: #102B49; /*Distinctive elements and active elements background color*/
-
+    
     /*Text*/
     --text-primary: #F3F7FC; /*For primary headings in the page or cards*/
     --text-secondary: #C4CEDB; /*Normal text anywhere*/
     --muted-text: #8E9CAF; /*disabled small text which is to show lower visual priority*/
-
+    
     /*Semantic Colors*/
     --success: #4ADE80;
     --warning: #FBBF24;
@@ -42,7 +40,7 @@
     --weight-semibold: 600;/*Buttons and navigation links*/
     --weight-bold: 700; /*Section and card headings*/
     --weight-extrabold: 800; /*Hero heaing*/
-
+    
     /*Line Height*/
     --line-height-heading: 1.2;
     --line-height-section-heading: 1.3;
@@ -50,15 +48,15 @@
     --line-height-body-text: 1.6;
     --line-height-small-text: 1.5;
     --line-height-button: 1;
-
+    
     /*Letter Spacing*/
     --letter-spacing-hero-heading: -0.03em;
     --letter-spacing-page-heading: -0.02em;
     --letter-spacing-section-heading: -0.01em;
     --letter-spacing-normal: 0; /*Card heading and body text*/
     --letter-spacing-small: 0.01em; /*small text and buttons*/
-
-
+    
+    
     /*====SPACING SYSTEM====*/
     --space-1: 0.25rem;  /* 4px between the icon and the text next to it*/
     --space-2: 0.5rem;   /* 8px between a small title and its description*/
@@ -70,20 +68,20 @@
     --space-8: 2.5rem;  /* 40px Between Section Title and Content*/
     --space-9: 3rem;    /* 48px Distance between subsections*/
     --space-10: 4rem;    /* 64px Vertical distance between different sections and Between the Navbar and the Hero*/
-
-
+    
+    
     /*====BORDER RADIUS====*/
     --radius-md: 8px; /*Buttons and input fields*/
     --radius-lg: 12px; /*cards*/
     --radius-xl: 16px; /*Large containers*/
     --radius-full: 999px; /*budges*/
-
-
+    
+    
     /*====SHADOW & ELEVATION====*/
     --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2); /*cards*/
     --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.3); /*Mards hover*/
     --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.4); /*Modals Dropdown*/
-
+    
     /*====CONTAINER LAYOUT====*/
     /*Width*/
     --container-width: 1200px; /*Max Width*/
@@ -92,10 +90,10 @@
     --container-padding-desktop: 2rem;
     --container-padding-tablet: 1.5rem;
     --constainer-padding-mobile: 1rem;
-
-
+    
+    
     /*====Breakpoints====*/  /*The Breakpoint is a specific screen display where we change the way the website is displayed to suit the screen size.*/
-
+    
     /*Mobile Width*/
     --small-mobile-width: 320px; /*For small and very old mobilese such as iPhone SE*/
     --medium-mobile-width: 414px; /*For the medium mobiles such as iPhone 14/15/16 and the most of Android mobiles*/
@@ -120,7 +118,7 @@
     --secondary-btn-color: #4DA3FF; /*Buttons text*/
     --secondary-btn-border: #4DA3FF 2px solid; 
     --btn-br: 10px; /*button border radius*/
-
+    
     /*Button Size*/
     --small-btn-padding: 12px; /*The buttons inside the cards*/
     --mediam-btn-padding: 16px; /*Normal buttons*/
@@ -130,7 +128,7 @@
     --hover-btn-st: var(--primary-hover); 
     --active-btn-st: var(--primary-tint); /*The buttons when it's clicked*/
     --disabled-btn-st: var(--muted-text);
-
+    
     /*Input Fields Style*/
     --input-h: 40px; /*Input Hight*/
     --input-p: 5px 12px; /*Input Padding*/
@@ -139,7 +137,7 @@
     --input-b-color-f :#4DA3FF; /*Input Border Color at focus state*/
     --input-b-color-e: #FB7185; /*Input Border Color at error state*/
     --input-bg: #111C2E; /*input background*/
-
+    
     /*Badges & Status Indicators*/ /*A badge is a small element that displays a brief piece of information or a classification related to another element, such as Category Badges(Technology, Sports, Arts), Event Status(Upcoming, Ongoing, Completed), and Highlights(New, Popular, Featured)*/
     /*general*/
     --badge-fs: 12px; /*font size*/
@@ -152,11 +150,11 @@
     --badge-success-text: #4ADE80;
     --badge-success-bg: #143528;
     --badge-success-border: #276344 1px solid ; /*Examples of success badge: Upcoming Event, Open Registration*/
-
+    
     --badge-warning-text: #FBBF24;
     --badge-warning-bg: #382D16;
     --badge-warning-border: #665022 1px solid ; /*Examples of warning badge: Ongoing Event*/
-
+    
     --badge-error-text: #FB7185;
     --badge-error-bg: #3B202B;
     --badge-error-border: #713344 1px solid ; /*Examples of error badges: Cancelled Event, Closed Registration*/
@@ -164,12 +162,23 @@
     --badge-info-text: #60A5FA;
     --badge-info-bg: #172F4B;
     --badge-info-border: #294F78 1px solid ; /*Examples of information badges: New Team*/
-
+    
     --badge-neutral-text: #C4CEDB;
     --badge-neutral-bg: #1A2940;
     --badge-neutral-border: #26364D 1px solid ; /*Examples of neutral badges: Completed Event, Department Category*/
-
+    
     --badge-primary-text: #4DA3FF;
     --badge-primary-bg: #102B49;
     --badge-primary-border: #285A8C 1px solid ; /*Examples of praimary badges: Featured Team*/
+    
+    /*Cards Style*/
+    --card-bg: #111C2E; /*cards backgound*/
+    --card-hover-bg: #1A2940; /*cards background when it's hovered*/
+    --card-border: var(--border) 1px solid;
+    --card-border-hover: var(--primary-color) 1px solid;
+    --card-br: 12px; /*border radius*/
+    --card-shadow: var(--shadow-sm);
+    --card-padding: 24px;
+    --card-transition: 2s ease;
+    
 }
