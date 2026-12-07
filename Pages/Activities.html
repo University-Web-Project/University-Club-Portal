@@ -1,264 +1,266 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Activities | NEXUS Tech Club — University Club Portal</title>
+  <title>Activities | NEXUS Tech Club</title>
+  <link rel="icon" href="../Icons/bowserTabLogo.webp" />
   <link rel="stylesheet" href="../variables.css" />
   <link rel="stylesheet" href="../CSS/Activities.css" />
 </head>
 <body>
-  <!-- Skip Link for Accessibility -->
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <!-- Navbar -->
-  <header class="site-header" id="top">
-    <nav class="navbar container" aria-label="Primary navigation">
-      <a class="brand" href="../index.html">
-        <img class="brand-logo" src="../Images/nexus-logo.png" alt="NEXUS Tech Club logo" />
-        <span class="brand-name">NEXUS Tech Club</span>
+  <!-- Navbar / Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../Main Page/index.html" class="brand-link" aria-label="NEXUS Tech Club Home">
+        <img src="../Icons/Logo.png" alt="NEXUS Tech Club Logo" class="brand-logo" />
       </a>
 
-      <ul class="nav-links" id="navLinks">
-        <li><a class="nav-link" href="../index.html">Home</a></li>
-        <li><a class="nav-link" href="./about.html">About</a></li>
-        <li><a class="nav-link" href="./departments.html">Departments</a></li>
-        <li><a class="nav-link is-active" href="./Activities.html" aria-current="page">Activities</a></li>
-        <li><a class="nav-link" href="./events.html">Events</a></li>
-        <li><a class="nav-link" href="./projects.html">Projects</a></li>
-        <li><a class="nav-link" href="./achievements.html">Achievements</a></li>
-        <li><a class="nav-link" href="./gallery.html">Gallery</a></li>
-        <li><a class="nav-link" href="./Contact_us.html">Contact</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <a class="btn btn-ghost" href="./login.html">Log in</a>
-        <a class="btn btn-primary" href="./join-us.html">Join us</a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main-content">
-    <!-- Page Header -->
-    <section class="page-header container">
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="../index.html">Home</a>
-        <span aria-hidden="true">/</span>
-        <span>Activities</span>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="../Main Page/index.html" class="nav-link">Home</a>
+        <a href="Activities.html" class="nav-link active">Activities</a>
+        <a href="ContactUs.html" class="nav-link">Contact Us</a>
       </nav>
 
-      <h1 class="page-title">Activities</h1>
-      <p class="page-subtitle">
-        Weekly meetups, workshops, trips and community initiatives. Everything runs on campus with NEXUS Tech Club.
-      </p>
-    </section>
+      <a href="ContactUs.html" class="btn-primary-custom">Join Club</a>
+    </div>
+  </header>
 
-    <!-- Filter Bar -->
-    <section class="filters-section container" aria-label="Filter activities by category">
-      <div class="filter-pills" role="tablist">
-        <button class="filter-pill is-active" type="button" data-filter="all">All activities</button>
-        <button class="filter-pill" type="button" data-filter="weekly-meetups">Weekly meetups</button>
-        <button class="filter-pill" type="button" data-filter="workshops">Workshops</button>
-        <button class="filter-pill" type="button" data-filter="trips">Trips</button>
-        <button class="filter-pill" type="button" data-filter="sports">Sports</button>
-        <button class="filter-pill" type="button" data-filter="community-service">Community service</button>
+  <main>
+    <!-- Page Hero / Header -->
+    <section class="page-hero">
+      <div class="container hero-content">
+        <span class="badge-pill badge-primary-style">NEXUS TECH CLUB • CAMPUS ACTIVITIES</span>
+        <h1 class="page-title">Explore Our Technical Activities</h1>
+        <p class="page-subtitle">
+          Hands-on workshops, coding hackathons, cybersecurity labs, and collaborative tech tracks
+          designed to build real-world engineering skills.
+        </p>
+
+        <!-- Search & Filter Controls -->
+        <div class="controls-bar">
+          <div class="filter-pills" role="tablist" aria-label="Activity Categories">
+            <button type="button" class="filter-btn active" data-category="all">All Activities</button>
+            <button type="button" class="filter-btn" data-category="workshops">Workshops</button>
+            <button type="button" class="filter-btn" data-category="hackathons">Hackathons</button>
+            <button type="button" class="filter-btn" data-category="cybersecurity">Cybersecurity</button>
+            <button type="button" class="filter-btn" data-category="web-iot">Web &amp; Smart Tech</button>
+          </div>
+
+          <div class="search-box">
+            <input
+              type="search"
+              id="activitySearch"
+              class="search-input"
+              placeholder="Search activities..."
+              aria-label="Search activities"
+            />
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- Activities Grid -->
-    <section class="activities-section container" aria-label="Available club activities">
-      <div class="activities-grid" id="activitiesGrid">
-        <!-- Card 1 -->
-        <article class="activity-card" data-category="workshops">
-          <div class="card-top">
-            <span class="activity-badge">Workshop</span>
-            <span class="activity-status">Open</span>
+    <section class="activities-section">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <h2 class="section-heading">Upcoming &amp; Ongoing Tracks</h2>
+            <p class="section-desc">Filter by category or search by topic to find your next session.</p>
           </div>
-          <h2 class="card-title">Intro to Web Development</h2>
-          <p class="card-desc">
-            Build structured layouts and clean styles using semantic HTML and CSS with hands-on mentoring.
-          </p>
-          <div class="card-meta">
-            <span>Tue · 18:00</span>
-            <span>Lab B204</span>
-          </div>
-          <a class="card-link" href="./join-us.html">Reserve a spot →</a>
-        </article>
+          <span id="activitiesCount" class="results-counter">Showing 6 activities</span>
+        </div>
 
-        <!-- Card 2 -->
-        <article class="activity-card" data-category="weekly-meetups">
-          <div class="card-top">
-            <span class="activity-badge">Weekly meetup</span>
-            <span class="activity-status">Open</span>
-          </div>
-          <h2 class="card-title">Tech &amp; Code Study Circle</h2>
-          <p class="card-desc">
-            Peer code reviews, problem-solving practice, and live demos from ongoing student teams.
-          </p>
-          <div class="card-meta">
-            <span>Wed · 17:00</span>
-            <span>Student Hub</span>
-          </div>
-          <a class="card-link" href="./join-us.html">Reserve a spot →</a>
-        </article>
+        <div id="activitiesGrid" class="activities-grid">
+          <!-- Card 1 -->
+          <article class="activity-card" data-category="web-iot" data-title="Modern Web Engineering Bootcamp">
+            <div class="card-meta-top">
+              <span class="badge-pill badge-primary-style">Web &amp; Smart Tech</span>
+              <span class="badge-pill badge-success-style">Open Registration</span>
+            </div>
+            <h3 class="card-heading">Modern Web Engineering Bootcamp</h3>
+            <p class="card-text">
+              Build responsive interfaces with clean semantic HTML, CSS architecture, and interactive JavaScript.
+            </p>
+            <div class="card-footer-info">
+              <span class="caption-info">Thursdays • Lab 204</span>
+              <button type="button" class="btn-outline-custom details-btn" data-activity="Modern Web Engineering Bootcamp">
+                Details
+              </button>
+            </div>
+          </article>
 
-        <!-- Card 3 -->
-        <article class="activity-card" data-category="workshops">
-          <div class="card-top">
-            <span class="activity-badge">Workshop</span>
-            <span class="activity-status">Limited seats</span>
-          </div>
-          <h2 class="card-title">Applied Hardware &amp; Systems</h2>
-          <p class="card-desc">
-            Practical session covering sensors, motors, and embedded control workflows on campus.
-          </p>
-          <div class="card-meta">
-            <span>Sat · 11:00</span>
-            <span>Engineering Lab 3</span>
-          </div>
-          <a class="card-link" href="./join-us.html">Reserve a spot →</a>
-        </article>
+          <!-- Card 2 -->
+          <article class="activity-card" data-category="cybersecurity" data-title="Capture The Flag & Web Security Lab">
+            <div class="card-meta-top">
+              <span class="badge-pill badge-info-style">Cybersecurity</span>
+              <span class="badge-pill badge-warning-style">Ongoing</span>
+            </div>
+            <h3 class="card-heading">Capture The Flag &amp; Web Security Lab</h3>
+            <p class="card-text">
+              Practice vulnerability awareness, secure coding habits, and defensive web testing in guided labs.
+            </p>
+            <div class="card-footer-info">
+              <span class="caption-info">Sundays • Cyber Lab</span>
+              <button type="button" class="btn-outline-custom details-btn" data-activity="Capture The Flag & Web Security Lab">
+                Details
+              </button>
+            </div>
+          </article>
 
-        <!-- Card 4 -->
-        <article class="activity-card" data-category="community-service">
-          <div class="card-top">
-            <span class="activity-badge">Community service</span>
-            <span class="activity-status">Open</span>
-          </div>
-          <h2 class="card-title">Campus Tech Helpdesk</h2>
-          <p class="card-desc">
-            Assist fellow students with development tools, Git workflows, and basic security hygiene.
-          </p>
-          <div class="card-meta">
-            <span>Sat · 09:00</span>
-            <span>Main Library Hall</span>
-          </div>
-          <a class="card-link" href="./join-us.html">Reserve a spot →</a>
-        </article>
+          <!-- Card 3 -->
+          <article class="activity-card" data-category="hackathons" data-title="Campus Innovation Hackathon">
+            <div class="card-meta-top">
+              <span class="badge-pill badge-primary-style">Hackathons</span>
+              <span class="badge-pill badge-success-style">Open Registration</span>
+            </div>
+            <h3 class="card-heading">Campus Innovation Hackathon</h3>
+            <p class="card-text">
+              Team up with fellow builders to prototype practical university and community solutions in 48 hours.
+            </p>
+            <div class="card-footer-info">
+              <span class="caption-info">Next Month • Main Hall</span>
+              <button type="button" class="btn-outline-custom details-btn" data-activity="Campus Innovation Hackathon">
+                Details
+              </button>
+            </div>
+          </article>
 
-        <!-- Card 5 -->
-        <article class="activity-card" data-category="trips">
-          <div class="card-top">
-            <span class="activity-badge">Trips</span>
-            <span class="activity-status">Registration open</span>
-          </div>
-          <h2 class="card-title">Innovation &amp; Lab Field Visit</h2>
-          <p class="card-desc">
-            Guided group visit to research spaces, technical labs, and student innovation hubs.
-          </p>
-          <div class="card-meta">
-            <span>Thu · 14:00</span>
-            <span>Campus Gate 2</span>
-          </div>
-          <a class="card-link" href="./join-us.html">Reserve a spot →</a>
-        </article>
+          <!-- Card 4 -->
+          <article class="activity-card" data-category="web-iot" data-title="Smart Systems & Embedded Logic">
+            <div class="card-meta-top">
+              <span class="badge-pill badge-neutral-style">Web &amp; Smart Tech</span>
+              <span class="badge-pill badge-success-style">Open Registration</span>
+            </div>
+            <h3 class="card-heading">Smart Systems &amp; Embedded Logic</h3>
+            <p class="card-text">
+              Connect sensors, control logic, and dashboards for smart monitoring and automated environments.
+            </p>
+            <div class="card-footer-info">
+              <span class="caption-info">Tuesdays • Hardware Lab</span>
+              <button type="button" class="btn-outline-custom details-btn" data-activity="Smart Systems & Embedded Logic">
+                Details
+              </button>
+            </div>
+          </article>
 
-        <!-- Card 6 -->
-        <article class="activity-card" data-category="sports">
-          <div class="card-top">
-            <span class="activity-badge">Sports</span>
-            <span class="activity-status">Open</span>
-          </div>
-          <h2 class="card-title">Campus Run &amp; Break Club</h2>
-          <p class="card-desc">
-            Balanced group walk and light run around campus to reset energy between study sprints.
-          </p>
-          <div class="card-meta">
-            <span>Thu · 16:30</span>
-            <span>Sports Complex Gate</span>
-          </div>
-          <a class="card-link" href="./join-us.html">Reserve a spot →</a>
-        </article>
+          <!-- Card 5 -->
+          <article class="activity-card" data-category="workshops" data-title="Git, GitHub & Team Workflow Workshop">
+            <div class="card-meta-top">
+              <span class="badge-pill badge-info-style">Workshops</span>
+              <span class="badge-pill badge-neutral-style">Completed</span>
+            </div>
+            <h3 class="card-heading">Git, GitHub &amp; Team Workflow Workshop</h3>
+            <p class="card-text">
+              Master branches, commits, pull requests, and clean code collaboration across team repositories.
+            </p>
+            <div class="card-footer-info">
+              <span class="caption-info">Recorded Session • IT Club</span>
+              <button type="button" class="btn-outline-custom details-btn" data-activity="Git, GitHub & Team Workflow Workshop">
+                Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="activity-card" data-category="workshops" data-title="Problem Solving & C++ Foundations">
+            <div class="card-meta-top">
+              <span class="badge-pill badge-info-style">Workshops</span>
+              <span class="badge-pill badge-warning-style">Ongoing</span>
+            </div>
+            <h3 class="card-heading">Problem Solving &amp; C++ Foundations</h3>
+            <p class="card-text">
+              Sharpen algorithmic thinking, logic building, and structured programming through weekly challenges.
+            </p>
+            <div class="card-footer-info">
+              <span class="caption-info">Wednesdays • Lab 102</span>
+              <button type="button" class="btn-outline-custom details-btn" data-activity="Problem Solving & C++ Foundations">
+                Details
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <p id="emptyState" class="empty-state" hidden>
+          No matching activities found. Try another filter or clear your search.
+        </p>
       </div>
     </section>
 
-    <!-- How Activities Work -->
-    <section class="how-section container" aria-labelledby="howTitle">
-      <div class="section-heading">
-        <h2 id="howTitle">How activities work</h2>
-        <p>Three straightforward steps to join any campus session.</p>
-      </div>
+    <!-- How To Join Steps -->
+    <section class="steps-section">
+      <div class="container">
+        <h2 class="section-heading">How to Participate</h2>
+        <p class="section-desc">Three simple steps to join any session or track with NEXUS Tech Club.</p>
 
-      <div class="steps-grid">
-        <div class="step-card">
-          <span class="step-number">01</span>
-          <h3>Pick an activity</h3>
-          <p>Browse by category, day, or technical topic that matches your goals.</p>
-        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-number">01</span>
+            <h3 class="card-heading">Pick an Activity</h3>
+            <p class="card-text">Browse tracks and choose the workshop, lab, or hackathon that matches your goals.</p>
+          </div>
 
-        <div class="step-card">
-          <span class="step-number">02</span>
-          <h3>Reserve a spot</h3>
-          <p>Confirm your attendance ahead of time so rooms and equipment are ready.</p>
-        </div>
+          <div class="step-card">
+            <span class="step-number">02</span>
+            <h3 class="card-heading">Reserve Your Spot</h3>
+            <p class="card-text">Reach out via the club portal or contact page before seat capacity fills up.</p>
+          </div>
 
-        <div class="step-card">
-          <span class="step-number">03</span>
-          <h3>Show up and join in</h3>
-          <p>Most campus activities are free for students—bring curiosity and a laptop if needed.</p>
+          <div class="step-card">
+            <span class="step-number">03</span>
+            <h3 class="card-heading">Build &amp; Ship</h3>
+            <p class="card-text">Attend hands-on sessions, collaborate with teammates, and showcase your work.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Propose an Activity Banner -->
-    <section class="cta-section container" aria-label="Propose an activity">
-      <div class="cta-box">
-        <div class="cta-text">
-          <h2>Have an idea for an activity?</h2>
-          <p>Members can pitch a workshop, study circle, or campus initiative for the upcoming cycle.</p>
+    <!-- CTA Banner -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2 class="section-heading">Have an Idea for a Workshop or Event?</h2>
+            <p class="section-desc">
+              Suggest a topic or ask about upcoming club schedules directly with our team.
+            </p>
+          </div>
+          <a href="ContactUs.html" class="btn-primary-custom">Contact Us</a>
         </div>
-        <a class="btn btn-primary" href="./Contact_us.html">Propose an activity →</a>
       </div>
     </section>
   </main>
 
   <!-- Footer -->
   <footer class="site-footer">
-    <div class="container footer-grid">
+    <div class="container footer-inner">
       <div class="footer-brand">
-        <a class="brand" href="../index.html">
-          <img class="brand-logo" src="../Images/nexus-logo.png" alt="NEXUS Tech Club logo" />
-          <span class="brand-name">NEXUS Tech Club</span>
-        </a>
-        <p>
-          Student technology club within the University Club Portal, fostering collaborative learning, building, and campus impact.
-        </p>
+        <img src="../Icons/Logo.png" alt="NEXUS Tech Club Logo" class="footer-logo" />
+        <p class="caption-info">NEXUS Tech Club • Building practical tech skills together.</p>
       </div>
-
-      <div class="footer-col">
-        <h3>Explore</h3>
-        <ul>
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="./about.html">About</a></li>
-          <li><a href="./departments.html">Departments</a></li>
-          <li><a href="./Activities.html">Activities</a></li>
-        </ul>
+      <div class="footer-links">
+        <a href="../Main Page/index.html" class="nav-link">Home</a>
+        <a href="Activities.html" class="nav-link active">Activities</a>
+        <a href="ContactUs.html" class="nav-link">Contact Us</a>
       </div>
-
-      <div class="footer-col">
-        <h3>Resources</h3>
-        <ul>
-          <li><a href="./events.html">Events</a></li>
-          <li><a href="./projects.html">Projects</a></li>
-          <li><a href="./achievements.html">Achievements</a></li>
-          <li><a href="./gallery.html">Gallery</a></li>
-          <li><a href="./join-us.html">Join us</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h3>Contact</h3>
-        <ul>
-          <li>Main Campus · Student Activity Building</li>
-          <li>nexus-club@university.edu</li>
-          <li>Sun–Thu · 10:00 – 17:00</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="container footer-bottom">
-      <p>© 2026 NEXUS Tech Club · University Club Portal. All rights reserved.</p>
     </div>
   </footer>
+
+  <!-- Activity Details Modal -->
+  <div id="activityModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modalTitle" class="card-heading">Activity Details</h3>
+        <button type="button" id="closeModalBtn" class="modal-close-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <p id="modalDescription" class="card-text"></p>
+      <div class="modal-actions">
+        <a href="ContactUs.html" class="btn-primary-custom">Register / Ask</a>
+        <button type="button" id="modalOkBtn" class="btn-outline-custom">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../JavaScript/Activities.js"></script>
 </body>
 </html>
