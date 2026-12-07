@@ -1,19 +1,218 @@
-/* Hero: the small deadline line above the headline */
+@import url("variables.css");
+
+/* ==========================================================
+   JoinUs.css
+   Styles for the Join us page only.
+   Every value here comes from a variable in variables.css.
+   ========================================================== */
+
+/* ---------- Common parts (navbar, buttons, footer) ---------- */
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: var(--main-background);
+  color: var(--text-secondary);
+  font-family: var(--primary-font);
+  font-size: var(--body-text-fs);
+  font-weight: var(--weight-regular);
+  line-height: var(--line-height-body-text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.navbar {
+  width: min(100% - var(--container-padding-desktop), var(--container-width));
+  min-height: 76px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  flex-shrink: 0;
+  color: var(--text-primary);
+  font-size: 1.15rem;
+  font-weight: var(--weight-extrabold);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-links a {
+  display: inline-block;
+  padding: var(--space-2) var(--space-1);
+  color: var(--text-secondary);
+  font-size: var(--small-text-fs);
+  font-weight: var(--weight-semibold);
+  transition: color var(--card-transition);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--primary-color);
+}
+
+.btn {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--mediam-btn-padding);
+  border: 1px solid var(--primary-btn-bg);
+  border-radius: var(--btn-br);
+  background: var(--primary-btn-bg);
+  color: var(--main-background);
+  font: inherit;
+  font-size: var(--small-text-fs);
+  font-weight: var(--weight-semibold);
+  line-height: var(--line-height-button);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background var(--card-transition), border-color var(--card-transition), transform var(--card-transition);
+}
+
+.btn:hover {
+  border-color: var(--hover-btn-st);
+  background: var(--hover-btn-st);
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: var(--badge-transform-active);
+}
+
+.btn:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-6);
+  padding: var(--space-8) max(var(--constainer-padding-mobile), calc((100% - var(--container-width)) / 2));
+  border-top: 1px solid var(--border);
+  background: var(--main-background);
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.footer-col h4 {
+  margin: 0 0 var(--space-2);
+  color: var(--text-primary);
+  font-size: var(--body-text-fs);
+  font-weight: var(--weight-bold);
+}
+
+.footer-col a,
+.footer-col p {
+  margin: 0;
+  color: var(--muted-text);
+  font-size: var(--small-text-fs);
+}
+
+.footer-col a:hover {
+  color: var(--primary-color);
+}
+
+.copyright {
+  grid-column: 1 / -1;
+  margin: var(--space-4) 0 0;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border);
+  color: var(--muted-text);
+  font-size: var(--caption-fs);
+  text-align: center;
+}
+
+/* ---------- Page layout ---------- */
+
+main {
+  width: min(100% - var(--container-padding-desktop), 1000px);
+  margin: 0 auto;
+  padding: var(--space-7) 0 var(--space-10);
+}
+
+.benefits,
+.join-form-section,
+.steps-section,
+.faq-section {
+  margin-bottom: var(--space-9);
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  padding: var(--space-10) var(--space-4) var(--space-8);
+  background: radial-gradient(ellipse at top, var(--primary-tint) 0%, var(--main-background) 70%);
+  text-align: center;
+}
+
 .eyebrow {
   display: inline-block;
   margin: 0 0 var(--space-4);
   padding: var(--space-1) var(--space-3);
-  border: 1px solid var(--primary-tint);
-  border-radius: 999px;
+  border-radius: var(--radius-full);
   background: var(--primary-tint);
   color: var(--primary-color);
   font-size: var(--caption-fs);
   font-weight: var(--weight-bold);
-  letter-spacing: 0.08em;
+  letter-spacing: var(--letter-spacing-small);
   text-transform: uppercase;
 }
 
-/* Hero: the three checks under the paragraph */
+.hero h1 {
+  max-width: 800px;
+  margin: 0 auto var(--space-4);
+  color: var(--text-primary);
+  font-size: clamp(2rem, 5vw, var(--hero-h-fs));
+  font-weight: var(--weight-extrabold);
+  letter-spacing: var(--letter-spacing-hero-heading);
+  line-height: var(--line-height-heading);
+}
+
+.hero p {
+  max-width: 680px;
+  margin: 0 auto;
+  color: var(--text-secondary);
+}
+
 .hero-checks {
   display: flex;
   flex-wrap: wrap;
@@ -39,14 +238,82 @@
   height: 20px;
   align-items: center;
   justify-content: center;
-  border-radius: 50%;
+  border-radius: var(--radius-full);
   background: var(--primary-tint);
   color: var(--primary-color);
-  font-size: 0.7rem;
+  font-size: var(--caption-fs);
   font-weight: var(--weight-bold);
 }
 
-/* The line under "Application form" */
+/* ---------- Section headings ---------- */
+
+.benefits h2,
+.join-form-section h2,
+.steps-section h2,
+.faq-section h2 {
+  margin: 0 0 var(--space-6);
+  color: var(--text-primary);
+  font-size: var(--section-h-fs);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--letter-spacing-section-heading);
+  line-height: var(--line-height-section-heading);
+  text-align: center;
+}
+
+/* ---------- Why join us ---------- */
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.benefit {
+  padding: var(--card-padding);
+  border: var(--card-border);
+  border-radius: var(--card-br);
+  background: var(--card-bg);
+  box-shadow: var(--card-shadow);
+  transition: background var(--card-transition), border-color var(--card-transition), transform var(--card-transition);
+}
+
+.benefit:hover {
+  border: var(--card-border-hover);
+  background: var(--card-hover-bg);
+  transform: translateY(-3px);
+}
+
+.benefit h3 {
+  margin: 0 0 var(--space-2);
+  color: var(--text-primary);
+  font-size: var(--card-h-fs);
+  font-weight: var(--weight-bold);
+  line-height: var(--line-height-card-heading);
+}
+
+.benefit p {
+  margin: 0;
+  color: var(--muted-text);
+  font-size: var(--small-text-fs);
+}
+
+/* ---------- The form ---------- */
+
+.join-form-section {
+  max-width: 760px;
+  margin-right: auto;
+  margin-left: auto;
+  padding: var(--space-7);
+  border: var(--card-border);
+  border-radius: var(--radius-xl);
+  background: var(--card-bg);
+  box-shadow: var(--shadow-md);
+}
+
+.join-form-section h2 {
+  margin-bottom: var(--space-2);
+}
+
 .form-intro {
   margin: 0 0 var(--space-6);
   color: var(--muted-text);
@@ -54,16 +321,101 @@
   text-align: center;
 }
 
-.join-form-section h2 {
-  margin-bottom: var(--space-2);
+#joinForm {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5) var(--space-6);
 }
 
-/* A form group that takes the whole row */
-.form-group.full {
+.form-group {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.form-group.full,
+#joinForm > button {
   grid-column: 1 / -1;
 }
 
-/* Agreement checkbox */
+.form-group label {
+  color: var(--text-primary);
+  font-size: var(--small-text-fs);
+  font-weight: var(--weight-semibold);
+}
+
+.optional {
+  color: var(--muted-text);
+  font-weight: var(--weight-regular);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  min-height: var(--input-h);
+  padding: var(--input-p);
+  border: var(--input-b);
+  border-radius: var(--input-br);
+  outline: none;
+  background: var(--input-bg);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: var(--small-text-fs);
+  transition: border-color var(--card-transition), box-shadow var(--card-transition);
+}
+
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: var(--muted-text);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--input-b-color-f);
+  box-shadow: 0 0 0 3px var(--primary-tint);
+}
+
+.form-group select:invalid {
+  color: var(--muted-text);
+}
+
+.form-group.invalid input,
+.form-group.invalid select,
+.form-group.invalid textarea {
+  border-color: var(--input-b-color-e);
+}
+
+.error {
+  min-height: 1em;
+  color: var(--error);
+  font-size: var(--caption-fs);
+}
+
+.field-footer {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.char-count {
+  flex-shrink: 0;
+  color: var(--muted-text);
+  font-size: var(--caption-fs);
+}
+
+.char-count.near-limit {
+  color: var(--primary-color);
+}
+
 .checkbox {
   display: flex;
   align-items: flex-start;
@@ -84,127 +436,23 @@
   cursor: pointer;
 }
 
-/* A field that failed validation */
-.form-group.invalid input,
-.form-group.invalid select,
-.form-group.invalid textarea {
-  border-color: var(--error);
+#joinForm > button {
+  justify-self: start;
+  min-height: 48px;
+  padding: 0 var(--space-7);
 }
 
-.form-group.invalid input:focus,
-.form-group.invalid select:focus,
-.form-group.invalid textarea:focus {
-  box-shadow: 0 0 0 3px rgba(251, 113, 133, 0.16);
+/* ---------- Success box ---------- */
+
+.success {
+  margin: var(--space-5) 0 0;
+  padding: var(--space-4);
+  border: var(--badge-success-border);
+  border-radius: var(--radius-md);
+  background: var(--badge-success-bg);
+  color: var(--success);
 }
 
-/* What happens next */
-.steps-section {
-  margin-bottom: var(--space-9);
-}
-
-.steps-section h2 {
-  margin: 0 0 var(--space-6);
-  color: var(--text-primary);
-  font-size: var(--section-h-fs);
-  font-weight: var(--weight-bold);
-  line-height: 1.3;
-  text-align: center;
-}
-
-.steps {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--space-4);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.step {
-  padding: var(--space-6);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  background: var(--card-bg);
-  box-shadow: var(--shadow-sm);
-}
-
-.step-num {
-  display: inline-flex;
-  width: 32px;
-  height: 32px;
-  margin-bottom: var(--space-4);
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  background: var(--primary-tint);
-  color: var(--primary-color);
-  font-size: var(--small-text-fs);
-  font-weight: var(--weight-extrabold);
-}
-
-.step h3 {
-  margin: 0 0 var(--space-2);
-  color: var(--text-primary);
-  font-size: 1rem;
-  font-weight: var(--weight-bold);
-}
-
-.step p {
-  margin: 0;
-  color: var(--muted-text);
-  font-size: var(--small-text-fs);
-}
-
-/* Responsive */
-@media (max-width: 900px) {
-  .steps {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 600px) {
-  .eyebrow {
-    font-size: 0.68rem;
-    letter-spacing: 0.04em;
-  }
-
-  .hero-checks {
-    gap: var(--space-2) var(--space-4);
-  }
-
-  .steps {
-    grid-template-columns: 1fr;
-  }
-
-  .form-group.full {
-    grid-column: auto;
-  }
-}
-
-/* Optional label and the counter under the textarea */
-.optional {
-  color: var(--muted-text);
-  font-weight: var(--weight-regular);
-}
-
-.field-footer {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: var(--space-3);
-}
-
-.char-count {
-  flex-shrink: 0;
-  color: var(--muted-text);
-  font-size: var(--caption-fs);
-}
-
-.char-count.near-limit {
-  color: var(--primary-color);
-}
-
-/* Success box with the application summary */
 .success p {
   margin: 0;
 }
@@ -219,7 +467,7 @@
   gap: var(--space-1) var(--space-4);
   margin: var(--space-4) 0 0;
   padding-top: var(--space-4);
-  border-top: 1px solid #276344;
+  border-top: 1px solid var(--border);
   font-size: var(--small-text-fs);
 }
 
@@ -233,19 +481,53 @@
   color: var(--text-primary);
 }
 
-/* Common questions */
-.faq-section {
-  margin-bottom: var(--space-9);
+/* ---------- What happens next ---------- */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.faq-section h2 {
-  margin: 0 0 var(--space-6);
-  color: var(--text-primary);
-  font-size: var(--section-h-fs);
-  font-weight: var(--weight-bold);
-  line-height: 1.3;
-  text-align: center;
+.step {
+  padding: var(--card-padding);
+  border: var(--card-border);
+  border-radius: var(--card-br);
+  background: var(--card-bg);
+  box-shadow: var(--card-shadow);
 }
+
+.step-num {
+  display: inline-flex;
+  width: 32px;
+  height: 32px;
+  margin-bottom: var(--space-4);
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  background: var(--primary-tint);
+  color: var(--primary-color);
+  font-size: var(--small-text-fs);
+  font-weight: var(--weight-extrabold);
+}
+
+.step h3 {
+  margin: 0 0 var(--space-2);
+  color: var(--text-primary);
+  font-size: var(--body-text-fs);
+  font-weight: var(--weight-bold);
+}
+
+.step p {
+  margin: 0;
+  color: var(--muted-text);
+  font-size: var(--small-text-fs);
+}
+
+/* ---------- Common questions ---------- */
 
 .faq-list {
   display: grid;
@@ -256,8 +538,8 @@
 
 .faq-item {
   padding: var(--space-4) var(--space-5);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
+  border: var(--card-border);
+  border-radius: var(--card-br);
   background: var(--card-bg);
 }
 
@@ -280,7 +562,7 @@
 .faq-item summary::after {
   content: '+';
   color: var(--primary-color);
-  font-size: 1.1rem;
+  font-size: var(--card-h-fs);
   font-weight: var(--weight-bold);
 }
 
@@ -292,4 +574,77 @@
   margin: var(--space-3) 0 0;
   color: var(--muted-text);
   font-size: var(--small-text-fs);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1023px) {
+  .navbar {
+    width: min(100% - var(--container-padding-tablet), var(--container-width));
+    padding: var(--space-4) 0;
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  main {
+    width: min(100% - var(--container-padding-tablet), 1000px);
+  }
+
+  .benefits-grid,
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    width: min(100% - var(--constainer-padding-mobile), var(--container-width));
+    gap: var(--space-3);
+  }
+
+  .nav-links {
+    gap: 0 var(--space-2);
+  }
+
+  .nav-links a {
+    font-size: var(--caption-fs);
+  }
+
+  .hero {
+    padding: var(--space-8) var(--space-4);
+  }
+
+  main {
+    width: min(100% - var(--constainer-padding-mobile), 1000px);
+  }
+
+  .benefits-grid,
+  #joinForm,
+  .steps,
+  .footer {
+    grid-template-columns: 1fr;
+  }
+
+  .join-form-section {
+    padding: var(--space-5);
+  }
+
+  .form-group.full,
+  #joinForm > button,
+  .copyright {
+    grid-column: auto;
+  }
+
+  #joinForm > button {
+    width: 100%;
+  }
+
+  .hero-checks {
+    gap: var(--space-2) var(--space-4);
+  }
 }
