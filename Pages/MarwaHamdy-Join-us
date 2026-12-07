@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join us | University Club Portal</title>
+  <link rel="stylesheet" href="../css/JoinUs.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="Home.html" class="logo">University Club</a>
+    <ul class="nav-links">
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="About.html">About us</a></li>
+      <li><a href="Departments.html">Departments</a></li>
+      <li><a href="Activities.html">Activities</a></li>
+      <li><a href="Events.html">Events</a></li>
+      <li><a href="Projects.html">Projects</a></li>
+      <li><a href="Achievements.html">Achievements</a></li>
+      <li><a href="Gallery.html">Gallery</a></li>
+      <li><a href="JoinUs.html" class="active">Join us</a></li>
+      <li><a href="Contact.html">Contact us</a></li>
+    </ul>
+    <a href="#" class="btn">Sign in</a>
+  </nav>
+
+  <header class="hero">
+    <p class="eyebrow">Applications open &middot; Closes 20 Dec</p>
+    <h1>Join a club, start this semester</h1>
+    <p>Choose a department, learn new skills, and build projects with students who share your interests. One form, two clubs, and you can change your mind in the first month.</p>
+
+    <ul class="hero-checks">
+      <li><span class="check" aria-hidden="true">&#10003;</span> Free to join</li>
+      <li><span class="check" aria-hidden="true">&#10003;</span> Any department</li>
+      <li><span class="check" aria-hidden="true">&#10003;</span> Counts on your CV</li>
+    </ul>
+  </header>
+
+  <main>
+
+    <section class="benefits">
+      <h2>Why join us</h2>
+      <div class="benefits-grid">
+        <article class="benefit">
+          <h3>Develop new skills</h3>
+          <p>Practice with hands-on activities and workshops.</p>
+        </article>
+        <article class="benefit">
+          <h3>Build connections</h3>
+          <p>Meet students from different departments.</p>
+        </article>
+        <article class="benefit">
+          <h3>Gain experience</h3>
+          <p>Work on real projects and competitions.</p>
+        </article>
+        <article class="benefit">
+          <h3>Discover your interests</h3>
+          <p>Explore different fields and find what inspires you.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="join-form-section">
+      <h2>Application form</h2>
+      <p class="form-intro">Takes about three minutes. You get a reply within five working days.</p>
+
+      <form id="joinForm" novalidate>
+
+        <div class="form-group">
+          <label for="fullName">Full name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Your full name" autocomplete="name" aria-describedby="fullNameError">
+          <span class="error" id="fullNameError" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">University email</label>
+          <input type="email" id="email" name="email" placeholder="name@university.edu" autocomplete="email" aria-describedby="emailError">
+          <span class="error" id="emailError" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" placeholder="01012345678" autocomplete="tel" aria-describedby="phoneError">
+          <span class="error" id="phoneError" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="universityId">University ID</label>
+          <input type="text" id="universityId" name="universityId" placeholder="Numbers only" inputmode="numeric" aria-describedby="universityIdError">
+          <span class="error" id="universityIdError" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="department">Department</label>
+          <select id="department" name="department" required aria-describedby="departmentError">
+            <option value="">Choose a department</option>
+            <option value="software">Software Development</option>
+            <option value="ai">Artificial Intelligence</option>
+            <option value="cyber">Cyber Security</option>
+            <option value="network">Networking &amp; Infrastructure</option>
+            <option value="data">Data Science</option>
+            <option value="design">UI/UX Design</option>
+          </select>
+          <span class="error" id="departmentError" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="year">Year</label>
+          <select id="year" name="year" required aria-describedby="yearError">
+            <option value="">Choose your year</option>
+            <option value="1">Year 1</option>
+            <option value="2">Year 2</option>
+            <option value="3">Year 3</option>
+            <option value="4">Year 4</option>
+            <option value="5">Year 5</option>
+          </select>
+          <span class="error" id="yearError" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="field">Field</label>
+          <select id="field" name="field" required disabled aria-describedby="fieldError">
+            <option value="">Choose a department first</option>
+          </select>
+          <span class="error" id="fieldError" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="club">Club you want to join</label>
+          <select id="club" name="club" required disabled aria-describedby="clubError">
+            <option value="">Choose a department first</option>
+          </select>
+          <span class="error" id="clubError" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group full">
+          <label for="motivation">Why do you want to join?</label>
+          <textarea id="motivation" name="motivation" rows="4" placeholder="Two or three lines is enough" aria-describedby="motivationError"></textarea>
+          <span class="error" id="motivationError" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group full">
+          <label class="checkbox">
+            <input type="checkbox" id="agree" name="agree" aria-describedby="agreeError">
+            <span>I agree to the club code of conduct and to being contacted about activities.</span>
+          </label>
+          <span class="error" id="agreeError" aria-live="polite"></span>
+        </div>
+
+        <button type="submit" class="btn">Send application</button>
+      </form>
+
+      <p class="success" id="successMessage" role="status" hidden>
+        Thank you! Your application was sent successfully. We will contact you soon.
+      </p>
+    </section>
+
+    <section class="steps-section">
+      <h2>What happens next</h2>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">1</span>
+          <h3>Submit the form</h3>
+          <p>You get a confirmation email right away.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">2</span>
+          <h3>Club review</h3>
+          <p>The club board reviews applications within five working days.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">3</span>
+          <h3>Welcome message</h3>
+          <p>You are added to the club group and the member directory.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">4</span>
+          <h3>First activity</h3>
+          <p>You get an invite to the next weekly meetup.</p>
+        </li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-col">
+      <h4>Quick links</h4>
+      <a href="Home.html">Home</a>
+      <a href="About.html">About us</a>
+      <a href="Events.html">Events</a>
+      <a href="Departments.html">Departments</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact us</h4>
+      <p>Email: club@university.edu</p>
+      <p>Phone: 000 000 0000</p>
+      <p>Location: Borg El Arab</p>
+    </div>
+    <div class="footer-col">
+      <h4>Follow us</h4>
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">YouTube</a>
+    </div>
+    <p class="copyright">&copy; 2026 University Club Portal | Privacy policy | Terms &amp; conditions</p>
+  </footer>
+
+  <script src="../js/JoinUs.js"></script>
+</body>
+</html>
