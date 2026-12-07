@@ -1,5 +1,5 @@
 @import url(/variables.css);
-
+/*DESKTOP*/
 /*General*/
 *{
     font-family: var(--primary-font);
@@ -23,12 +23,32 @@ a:active{
     color: var(--primary-tink);
 }
 /*badges*/
+.badges{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
 .badge{
     font-size: var(--badge-fs);
     font-weight: var(--badge-fw);
     line-height: var(--badge-lh);
     padding: var(--badge-p);
     border-radius: var(--badge-br);
+}
+.clickable-badge{
+    cursor: pointer;
+}
+.clickable-badge:hover{
+    color: var(--badge-info-text-hover);
+    background-color: var(--badge-info-bg-hover);
+    border: var(--badge-info-border-hover);
+}
+.clickable-badge:active{
+    color: var(--badge-info-text-active);
+    background-color: var(--badge-info-bg-active);
+    border: var(--badge-info-border-active);
+    transform: var(--badge-transform-active);
+
 }
 .success-badge{
     color: var(--badge-success-text);
@@ -85,6 +105,49 @@ a:active{
     font-family: var(--weight-regular);
     line-height: var(--line-height-small-text);
     letter-spacing: var(--letter-spacing-small);
+    color: var(--text-secondary);
+}
+/*cards*/
+.card{
+    background-color: var(--card-bg);
+    border: var(--card-border);
+    border-radius: var(--card-br);
+    box-shadow: var(--card-shadow);
+    transition: var(--card-transition);
+    margin-top: 50px;
+}
+.card:hover{
+    background-color: var(--card-hover-bg);
+    border: var(--card-border-hover);
+    box-shadow: var(--card-shadow-hover);
+}
+.dep-image{
+    height: 300px;
+    padding: var(--card-padding);
+    border-radius: var(--card-br) var(--card-br) 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 50%;
+}
+.info{
+    font-size: var(--small-text-f);
+    font-family:monospace;
+    color: var(--text-secondary);
+}
+.card-heading{
+    margin-top: 5px;
+    
+}
+.card-content{
+    padding: var(--card-padding);
+    
+}
+.dep-des{
+    width: 90%;
+    margin-bottom: var(--card-padding); 
+}
+.fields{
+    padding-left: 10px;
 }
 
 /*header*/
@@ -139,13 +202,19 @@ h1{
     color: var(--text-primary);
     width: 70%;
 }
-.badges{
-    display: flex;
-    gap: 20px;
-}
 
 /*Departments Section*/
 .cards{
-    margin-top: 100px;
-    padding: var(--container-padding-desktop);
+    margin-top: 70px;    
+}
+/*software department*/
+.sf-image{
+    background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/software.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.ai-image{
+    background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/AI.avif) no-repeat;
+    background-size: cover;
+    background-position: center;
 }
