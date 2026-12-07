@@ -145,7 +145,7 @@
     --badge-lh: 1.5; /*line hight*/
     --badge-p: 4px 8px; /*padding*/
     --badge-br: 999px; /*border radius*/
-    /*badges gategories*/
+    /*badges categories*/
     /* Badge Colors */
     --badge-success-text: #4ADE80;
     --badge-success-bg: #143528;
@@ -161,8 +161,14 @@
 
     --badge-info-text: #60A5FA;
     --badge-info-bg: #172F4B;
-    --badge-info-border: #294F78 1px solid ; /*Examples of information badges: New Team*/
-    
+    --badge-info-border: #2e5885 1px solid ; /*Examples of information badges: New Team*/
+    --badge-info-bg-hover: var(--card-hover-bg);
+    --badge-info-border-hover: var(--primary-color) 1px solid;
+    --badge-info-text-active: var(--text-primary);
+    --badge-info-bg-active: var(--primary-hover);
+    --badge-info-border-active: var(--primary-hover) 1px solid ;
+    --badge-transform-active: scale(0.98);
+
     --badge-neutral-text: #C4CEDB;
     --badge-neutral-bg: #1A2940;
     --badge-neutral-border: #26364D 1px solid ; /*Examples of neutral badges: Completed Event, Department Category*/
@@ -178,7 +184,7 @@
     --card-border-hover: var(--primary-color) 1px solid;
     --card-br: 12px; /*border radius*/
     --card-shadow: var(--shadow-sm);
+    --card-shadow-hover: var(--shadow-md);
     --card-padding: 40px;
     --card-transition: 2s ease;
-    
 }
