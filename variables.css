@@ -178,7 +178,7 @@
     --card-border-hover: var(--primary-color) 1px solid;
     --card-br: 12px; /*border radius*/
     --card-shadow: var(--shadow-sm);
-    --card-padding: 24px;
+    --card-padding: 40px;
     --card-transition: 2s ease;
     
 }
