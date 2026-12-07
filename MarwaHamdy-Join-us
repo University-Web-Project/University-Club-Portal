@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join us | University Club Portal</title>
+  <link rel="stylesheet" href="../css/JoinUs.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="Home.html" class="logo">University Club</a>
+    <ul class="nav-links">
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="About.html">About us</a></li>
+      <li><a href="Departments.html">Departments</a></li>
+      <li><a href="Activities.html">Activities</a></li>
+      <li><a href="Events.html">Events</a></li>
+      <li><a href="Projects.html">Projects</a></li>
+      <li><a href="Achievements.html">Achievements</a></li>
+      <li><a href="Gallery.html">Gallery</a></li>
+      <li><a href="JoinUs.html" class="active">Join us</a></li>
+      <li><a href="Contact.html">Contact us</a></li>
+    </ul>
+    <a href="#" class="btn">Sign in</a>
+  </nav>
+
+  <header class="hero">
+    <h1>Become part of our community</h1>
+    <p>Choose a department, learn new skills, and build projects with students who share your interests.</p>
+  </header>
+
+  <main>
+
+    <section class="benefits">
+      <h2>Why join us</h2>
+      <div class="benefits-grid">
+        <article class="benefit">
+          <h3>Develop new skills</h3>
+          <p>Practice with hands-on activities and workshops.</p>
+        </article>
+        <article class="benefit">
+          <h3>Build connections</h3>
+          <p>Meet students from different departments.</p>
+        </article>
+        <article class="benefit">
+          <h3>Gain experience</h3>
+          <p>Work on real projects and competitions.</p>
+        </article>
+        <article class="benefit">
+          <h3>Discover your interests</h3>
+          <p>Explore different fields and find what inspires you.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="join-form-section">
+      <h2>Application form</h2>
+
+      <form id="joinForm" novalidate>
+
+        <div class="form-group">
+          <label for="fullName">Full name</label>
+          <input type="text" id="fullName" placeholder="Your full name">
+          <span class="error" id="fullNameError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="name@example.com">
+          <span class="error" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" placeholder="01012345678">
+          <span class="error" id="phoneError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="universityId">University ID</label>
+          <input type="text" id="universityId" placeholder="Numbers only">
+          <span class="error" id="universityIdError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="department">Department</label>
+          <select id="department">
+            <option value="">Choose a department</option>
+            <option value="software">Software Development</option>
+            <option value="ai">Artificial Intelligence</option>
+            <option value="cyber">Cyber Security</option>
+            <option value="network">Networking &amp; Infrastructure</option>
+            <option value="data">Data Science</option>
+            <option value="design">UI/UX Design</option>
+          </select>
+          <span class="error" id="departmentError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="field">Field</label>
+          <select id="field">
+            <option value="">Choose a department first</option>
+          </select>
+          <span class="error" id="fieldError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="motivation">Why do you want to join?</label>
+          <textarea id="motivation" rows="4" placeholder="Tell us in a few sentences"></textarea>
+          <span class="error" id="motivationError"></span>
+        </div>
+
+        <button type="submit" class="btn">Send application</button>
+      </form>
+
+      <p class="success" id="successMessage" hidden>
+        Thank you! Your application was sent successfully. We will contact you soon.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-col">
+      <h4>Quick links</h4>
+      <a href="Home.html">Home</a>
+      <a href="About.html">About us</a>
+      <a href="Events.html">Events</a>
+      <a href="Departments.html">Departments</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact us</h4>
+      <p>Email: club@university.edu</p>
+      <p>Phone: 000 000 0000</p>
+      <p>Location: Borg El Arab</p>
+    </div>
+    <div class="footer-col">
+      <h4>Follow us</h4>
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">YouTube</a>
+    </div>
+    <p class="copyright">© 2026 University Club Portal | Privacy policy | Terms &amp; conditions</p>
+  </footer>
+
+  <script src="../js/JoinUs.js"></script>
+</body>
+</html>

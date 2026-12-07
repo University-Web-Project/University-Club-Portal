@@ -1,0 +1,87 @@
+<mxfile host="app.diagrams.net" modified="2026-12-07T12:34:00.000Z" agent="draw.io" version="24.0.0" type="device">
+  <diagram id="activities-wireframe" name="Activities Wireframe">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Page Background -->
+        <mxCell id="bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0B1220;strokeColor=#26364D;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1160" height="1810" as="geometry" />
+        </mxCell>
+
+        <!-- Navbar -->
+        <mxCell id="nav" value="NEXUS Tech Club (Logo)   |   Home · About · Departments · Activities · Events · Projects · Contact   |   Log in / Join us" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111C2E;strokeColor=#26364D;fontColor=#F3F7FC;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="50" width="1080" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- Page Header -->
+        <mxCell id="header" value="Breadcrumb: Home / Activities&#xa;&#xa;Activities&#xa;Weekly meetups, workshops, trips and competitions. Everything runs on campus." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111C2E;strokeColor=#26364D;fontColor=#F3F7FC;fontSize=15;align=left;spacingLeft=24;" vertex="1" parent="1">
+          <mxGeometry x="60" y="140" width="1080" height="125" as="geometry" />
+        </mxCell>
+
+        <!-- Filter Pills -->
+        <mxCell id="filters" value="[ All activities ]   [ Weekly meetups ]   [ Workshops ]   [ Trips ]   [ Sports ]   [ Community service ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#102B49;strokeColor=#4DA3FF;fontColor=#F3F7FC;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="290" width="1080" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Card 1 -->
+        <mxCell id="card1" value="[Badge: Workshop]&#xa;&#xa;Intro to Web Development&#xa;Build your first page in HTML and CSS with NEXUS Tech Club.&#xa;&#xa;Tue 18:00 · Lab B204" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111C2E;strokeColor=#26364D;fontColor=#C4CEDB;fontSize=13;align=left;spacingLeft=18;spacingRight=18;spacingTop=14;" vertex="1" parent="1">
+          <mxGeometry x="60" y="370" width="340" height="200" as="geometry" />
+        </mxCell>
+
+        <!-- Card 2 -->
+        <mxCell id="card2" value="[Badge: Weekly meetup]&#xa;&#xa;Tech &amp; Code Study Circle&#xa;Peer code review, problem solving, and campus project demos.&#xa;&#xa;Wed 17:00 · Student Hub" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111C2E;strokeColor=#26364D;fontColor=#C4CEDB;fontSize=13;align=left;spacingLeft=18;spacingRight=18;spacingTop=14;" vertex="1" parent="1">
+          <mxGeometry x="430" y="370" width="340" height="200" as="geometry" />
+        </mxCell>
+
+        <!-- Card 3 -->
+        <mxCell id="card3" value="[Badge: Workshop]&#xa;&#xa;Robotics &amp; Hardware Build&#xa;Hands-on session with motors, sensors, and embedded boards.&#xa;&#xa;Sat 11:00 · Lab 3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111C2E;strokeColor=#26364D;fontColor=#C4CEDB;fontSize=13;align=left;spacingLeft=18;spacingRight=18;spacingTop=14;" vertex="1" parent="1">
+          <mxGeometry x="800" y="370" width="340" height="200" as="geometry" />
+        </mxCell>
+
+        <!-- Card 4 -->
+        <mxCell id="card4" value="[Badge: Community service]&#xa;&#xa;Campus Tech Outreach&#xa;Helping students set up dev tools and study workflows.&#xa;&#xa;Sat 09:00 · Main Gate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111C2E;strokeColor=#26364D;fontColor=#C4CEDB;fontSize=13;align=left;spacingLeft=18;spacingRight=18;spacingTop=14;" vertex="1" parent="1">
+          <mxGeometry x="60" y="600" width="340" height="200" as="geometry" />
+        </mxCell>
+
+        <!-- Card 5 -->
+        <mxCell id="card5" value="[Badge: Trips]&#xa;&#xa;Tech &amp; Innovation Visit&#xa;Guided visit to labs and student innovation spaces.&#xa;&#xa;Thu 14:00 · Gate 2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111C2E;strokeColor=#26364D;fontColor=#C4CEDB;fontSize=13;align=left;spacingLeft=18;spacingRight=18;spacingTop=14;" vertex="1" parent="1">
+          <mxGeometry x="430" y="600" width="340" height="200" as="geometry" />
+        </mxCell>
+
+        <!-- Card 6 -->
+        <mxCell id="card6" value="[Badge: Sports]&#xa;&#xa;Campus Run &amp; Break Club&#xa;Evening group walk/run to recharge between study sprints.&#xa;&#xa;Thu 16:30 · Sports Gate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111C2E;strokeColor=#26364D;fontColor=#C4CEDB;fontSize=13;align=left;spacingLeft=18;spacingRight=18;spacingTop=14;" vertex="1" parent="1">
+          <mxGeometry x="800" y="600" width="340" height="200" as="geometry" />
+        </mxCell>
+
+        <!-- How Activities Work -->
+        <mxCell id="how_title" value="How activities work — Three steps, no paperwork" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111C2E;strokeColor=#26364D;fontColor=#F3F7FC;fontSize=15;fontStyle=1;align=left;spacingLeft=20;" vertex="1" parent="1">
+          <mxGeometry x="60" y="840" width="1080" height="45" as="geometry" />
+        </mxCell>
+
+        <mxCell id="step1" value="1. Pick an activity&#xa;Choose by category, day, or topic." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111C2E;strokeColor=#26364D;fontColor=#C4CEDB;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="60" y="900" width="340" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="step2" value="2. Reserve a spot&#xa;Confirm attendance ahead of the session." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111C2E;strokeColor=#26364D;fontColor=#C4CEDB;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="430" y="900" width="340" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="step3" value="3. Show up and join in&#xa;Most activities are free for students." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111C2E;strokeColor=#26364D;fontColor=#C4CEDB;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="900" width="340" height="110" as="geometry" />
+        </mxCell>
+
+        <!-- Propose CTA -->
+        <mxCell id="cta" value="Have an idea for an activity?   |   Any member can propose a session.   |   [ Propose an activity -&gt; ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#102B49;strokeColor=#4DA3FF;fontColor=#F3F7FC;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1040" width="1080" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Footer -->
+        <mxCell id="footer" value="NEXUS Tech Club · University Club Portal&#xa;&#xa;Explore: Home · About · Departments · Activities     |     Resources: Events · Projects · Achievements · Gallery · Join us     |     Contact: Campus · Email · Hours&#xa;&#xa;© 2026 NEXUS Tech Club — University Club Portal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#111C2E;strokeColor=#26364D;fontColor=#C4CEDB;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1150" width="1080" height="170" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
