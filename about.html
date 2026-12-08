@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من نحن | بوابة الأندية الجامعية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --sky-primary: #0ea5e9;
+            --sky-dark: #0284c7;
+            --sky-light: #e0f2fe;
+            --sky-soft: #f0f9ff;
+            --text-dark: #1e293b;
+            --text-muted: #475569;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: var(--sky-soft);
+            color: var(--text-dark);
+            line-height: 1.8;
+        }
+
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 12px rgba(14, 165, 233, 0.12);
+            padding: 1rem 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--sky-primary);
+            text-decoration: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            margin-right: 1.5rem;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--sky-primary);
+        }
+
+        .hero-banner {
+            background: linear-gradient(135deg, var(--sky-dark), var(--sky-primary), #38bdf8);
+            color: var(--white);
+            text-align: center;
+            padding: 3.5rem 1.5rem;
+        }
+
+        .hero-banner h1 {
+            font-size: 2.3rem;
+            font-weight: 800;
+            margin-bottom: 0.6rem;
+        }
+
+        .hero-banner p {
+            font-size: 1.1rem;
+            max-width: 650px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        .main-layout {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            gap: 2rem;
+            align-items: start;
+        }
+
+        .team-sidebar {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 1.8rem;
+            box-shadow: 0 6px 20px rgba(14, 165, 233, 0.1);
+            border-top: 5px solid var(--sky-primary);
+            position: sticky;
+            top: 90px;
+        }
+
+        .team-sidebar h2 {
+            font-size: 1.3rem;
+            color: var(--sky-dark);
+            margin-bottom: 0.4rem;
+        }
+
+        .team-subtitle {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 1.3rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 1px solid var(--sky-light);
+        }
+
+        .team-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+        }
+
+        .team-member {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            background: var(--sky-soft);
+            padding: 0.75rem 1rem;
+            border-radius: 12px;
+            border-right: 4px solid var(--sky-primary);
+        }
+
+        .avatar {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--sky-primary), var(--sky-dark));
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .member-name {
+            font-weight: 700;
+            font-size: 0.98rem;
+            color: var(--text-dark);
+        }
+
+        .project-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.8rem;
+        }
+
+        .content-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--sky-light);
+            color: var(--sky-dark);
+            padding: 0.25rem 0.9rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+        }
+
+        .content-card h2 {
+            color: var(--sky-dark);
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+        }
+
+        .content-card p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.2rem;
+            margin-top: 1.2rem;
+        }
+
+        .feature-box {
+            background: var(--sky-soft);
+            padding: 1.4rem;
+            border-radius: 12px;
+            border: 1px solid var(--sky-light);
+        }
+
+        .feature-box h3 {
+            color: var(--sky-dark);
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-box p {
+            font-size: 0.93rem;
+            margin-bottom: 0;
+        }
+
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            background: linear-gradient(135deg, var(--sky-primary), var(--sky-dark));
+            color: var(--white);
+            padding: 1.8rem;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        .stat h3 {
+            font-size: 1.9rem;
+            font-weight: 800;
+        }
+
+        .stat span {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        footer {
+            background-color: var(--text-dark);
+            color: var(--white);
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 860px) {
+            .main-layout {
+                grid-template-columns: 1fr;
+            }
+            .team-sidebar {
+                position: static;
+            }
+            .stats-bar {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">UniClub Portal</a>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="about.html" class="active">عن المشروع</a>
+            <a href="gallery.html">معرض الصور</a>
+            <a href="clubs.html">الأندية</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <section class="hero-banner">
+        <h1>بوابة الأندية الجامعية</h1>
+        <p>منصة رقمية موحدة تجمع طلاب الجامعة بالأندية والأنشطة الطلابية في مكان واحد</p>
+    </section>
+
+    <main class="main-layout">
+        <aside class="team-sidebar">
+            <h2>أصحاب فكرة المشروع</h2>
+            <p class="team-subtitle">فريق العمل القائم على الفكرة وتطوير المنصة:</p>
+            <ul class="team-list">
+                <li class="team-member">
+                    <div class="avatar">م</div>
+                    <span class="member-name">مريم السيد منصور</span>
+                </li>
+                <li class="team-member">
+                    <div class="avatar">م</div>
+                    <span class="member-name">مروة حمدى فوزى</span>
+                </li>
+                <li class="team-member">
+                    <div class="avatar">م</div>
+                    <span class="member-name">محمود محمد القرش</span>
+                </li>
+                <li class="team-member">
+                    <div class="avatar">أ</div>
+                    <span class="member-name">اروي احمد عبدالعزيز</span>
+                </li>
+                <li class="team-member">
+                    <div class="avatar">آ</div>
+                    <span class="member-name">آلاء محمد إبراهيم</span>
+                </li>
+            </ul>
+        </aside>
+
+        <section class="project-content">
+            <div class="content-card">
+                <span class="badge">فكرة المشروع</span>
+                <h2>ما هي بوابة الأندية الجامعية (University Club Portal)؟</h2>
+                <p>
+                    منصة إلكترونية متكاملة تجمع كافة الأندية والأنشطة الطلابية داخل الجامعة في مكان واحد منظم، لتسهيل وصول الطلاب إلى الفعاليات والتعرف على الفرق والانضمام إليها بسهولة.
+                </p>
+                <p>
+                    تهدف المنصة إلى إنهاء تشتت الإعلانات وتقديم تجربة حديثة وسريعة تساعد الطلاب على تنمية مهاراتهم واكتشاف اهتماماتهم بجانب دراستهم الجامعية.
+                </p>
+            </div>
+
+            <div class="content-card">
+                <span class="badge">ماذا يقدم المشروع</span>
+                <h2>أهم خدمات ومميزات المنصة</h2>
+                <div class="features-grid">
+                    <div class="feature-box">
+                        <h3>دليل الأندية الطلابية</h3>
+                        <p>عرض جميع الأندية العلمية والتقنية والثقافية والرياضية وتوضيح أهداف كل نادٍ ونشاطه.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h3>التقديم والانضمام</h3>
+                        <p>إتاحة الفرصة للطلاب للتسجيل في الأندية والأنشطة المختلفة بشكل منظم ومباشر.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h3>جدول الفعاليات والورش</h3>
+                        <p>متابعة أحدث الورش التدريبية، المسابقات، الندوات، والأنشطة الجامعية أولاً بأول.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h3>معرض الأنشطة والإنجازات</h3>
+                        <p>توثيق أبرز اللحظات والمشاريع والفعاليات التي تنفذها الأندية الطلابية داخل الجامعة.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-bar">
+                <div class="stat">
+                    <h3>+20</h3>
+                    <span>نادٍ ونشاط طلابي</span>
+                </div>
+                <div class="stat">
+                    <h3>+1500</h3>
+                    <span>طالب مشارك</span>
+                </div>
+                <div class="stat">
+                    <h3>100%</h3>
+                    <span>تنظيم رقمي متكامل</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 - مشروع بوابة الأندية الجامعية (University Club Portal)</p>
+    </footer>
+
+</body>
+  </html>
+          
