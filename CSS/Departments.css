@@ -15,6 +15,7 @@ a:any-link{
     text-decoration: none;
     color: var(--primary-color);
     font-size: var(--body-text-fs);
+    font-weight: var(--weight-semibold);
 }
 a:hover{
     color: var(--primary-hover);
@@ -113,7 +114,7 @@ a:active{
     border: var(--card-border);
     border-radius: var(--card-br);
     box-shadow: var(--card-shadow);
-    transition: var(--card-transition);
+    transition: background-color var(--card-transition);
     margin-top: 50px;
 }
 .card:hover{
@@ -135,8 +136,7 @@ a:active{
     color: var(--text-secondary);
 }
 .card-heading{
-    margin-top: 5px;
-    
+    margin-top: 5px;  
 }
 .card-content{
     padding: var(--card-padding);
@@ -149,11 +149,62 @@ a:active{
 .fields{
     padding-left: 10px;
 }
-
-/*header*/
-header{
-    padding: 1rem 2rem;
+/*hidden content*/
+/*.hidden{
+    display: none;
+    }*/
+/*field card*/
+.field-details{
+    margin-top: 30px;
 }
+.field-card{
+    background-color: #223653;
+    padding: var(--card-padding);
+    border-radius: var(--card-br);
+    box-shadow: var(--shadow-lg);
+    margin-bottom: 50px;
+}
+.field-info{
+    color: #4DA3FF;
+}
+.field-title{
+    font-size: var(--card-h-fs);
+    font-weight: var(--weight-bold);
+    margin: 0 auto;
+}
+.field-pa{
+    margin-bottom: 20px;
+}
+h4{
+    font-weight: var(--weight-bold);
+}
+.field-grid-cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+}
+.field-grid-card{
+    background-color: var(--main-background);
+    padding: 10px 20px;
+    border-radius: var(--card-br);
+    border: var(--card-border);
+    margin: 10px;
+    transition: 0.5s;
+    box-shadow: var(--shadow-sm);
+}
+.field-grid-card:hover{
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+}
+.field-grid-card ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.field-grid-card li::marker{
+    color: var(--primary-color);
+    line-height: 1.6;
+}
+/*header*/
 header::after{
     content: "";
     display: block;
@@ -161,10 +212,11 @@ header::after{
     width: 100%;
 }
 .container{
-    padding: var(--space-1) var(--space-10);
+    padding: var(--space-1) var(--space-5);
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin: 5px 5rem 0;
 }
 /*navbar*/
 .other-pages ul{
@@ -213,8 +265,39 @@ h1{
     background-size: cover;
     background-position: center;
 }
+/*ai department*/
 .ai-image{
     background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/AI.avif) no-repeat;
     background-size: cover;
     background-position: center;
+}
+@media(max-width: 480px){
+    html, body{
+        overflow-x: hidden;
+    }
+    .container{
+        padding: var(--space-1);
+        margin: 5px 0;
+    }
+    .other-pages{
+        display: none;
+    }
+    main{
+        padding: var(--container-padding-desktop) 1rem;
+    }
+    .main-p{
+        width: 100%;
+    }
+    .dep-image, .card-content{
+        padding: 20px;
+    }
+    .dep-des{
+        width: 100%;
+    }
+    .fields{
+        padding: 0;
+    }
+    .field-grid-cards{
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    }   
 }
