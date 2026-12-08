@@ -11,13 +11,15 @@ body{
     margin: 0;
 }
 /*links*/
+a:any-link:not(.selected){
+    color: white;
+}
 a:any-link{
     text-decoration: none;
-    color: var(--primary-color);
     font-size: var(--body-text-fs);
     font-weight: var(--weight-semibold);
 }
-a:hover{
+.selected, a:any-link:hover{
     color: var(--primary-hover);
 }
 a:active{
@@ -44,12 +46,11 @@ a:active{
     background-color: var(--badge-info-bg-hover);
     border: var(--badge-info-border-hover);
 }
-.clickable-badge:active{
+.clickable-badge:focus{
     color: var(--badge-info-text-active);
     background-color: var(--badge-info-bg-active);
     border: var(--badge-info-border-active);
     transform: var(--badge-transform-active);
-
 }
 .success-badge{
     color: var(--badge-success-text);
@@ -150,9 +151,9 @@ a:active{
     padding-left: 10px;
 }
 /*hidden content*/
-/*.hidden{
+.hidden{
     display: none;
-    }*/
+}
 /*field card*/
 .field-details{
     margin-top: 30px;
@@ -214,6 +215,7 @@ header::after{
 .container{
     padding: var(--space-1) var(--space-5);
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
     margin: 5px 5rem 0;
@@ -224,7 +226,23 @@ header::after{
     gap: var(--space-6);
     list-style: none;
 }
-
+.menu{
+    display: none;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+.menu svg{
+    font-size: 2rem;
+    color: #2f8fea;
+}
+.menu svg:hover{
+    color: var(--primary-color);
+}
+.menu svg:focus{
+    color: white;
+    outline: none;
+}
 
 /*main section*/
 main{
@@ -259,18 +277,39 @@ h1{
 .cards{
     margin-top: 70px;    
 }
-/*software department*/
+/*images*/
 .sf-image{
     background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/software.jpg) no-repeat;
     background-size: cover;
     background-position: center;
 }
-/*ai department*/
 .ai-image{
     background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/AI.avif) no-repeat;
     background-size: cover;
     background-position: center;
 }
+.cs-image{
+    background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/CS.avif) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.ds-image{
+    background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/DS.avif) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.ntw-image{
+    background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/NTW.avif) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.ui-image{
+    background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/UI.avif) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/*Responsive Design for Mobiles*/
 @media(max-width: 480px){
     html, body{
         overflow-x: hidden;
@@ -281,6 +320,9 @@ h1{
     }
     .other-pages{
         display: none;
+    }
+    .menu{
+        display: block;
     }
     main{
         padding: var(--container-padding-desktop) 1rem;
@@ -300,4 +342,39 @@ h1{
     .field-grid-cards{
         grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
     }   
+}
+
+/*Responsive Design for Mobiles*/
+@media(max-width: 1023px){
+    html, body{
+        overflow-x: hidden;
+    }
+    .container{
+        padding: var(--space-1) var(--space-3) var(--space-1) var(--space-1);
+        margin: 5px 0;
+    }
+    .other-pages{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+    main{
+        padding: var(--container-padding-desktop) 1rem;
+    }
+    .main-p{
+        width: 100%;
+    }
+    .dep-image, .card-content{
+        padding: 20px;
+    }
+    .dep-des{
+        width: 100%;
+    }
+    .fields{
+        padding: 0;
+    }
+    .field-grid-cards{
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    }  
 }
