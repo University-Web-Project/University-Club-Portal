@@ -17,6 +17,8 @@ body {
 }
 /* start header */
 .header{
+  position: sticky;
+  top: 0;
   padding: 20px;
   background-color: var(--secoundery-color);
 }
@@ -46,9 +48,10 @@ body {
   color: var(--text-color2);
 }
 /* end header */
-/* start home page */
+/* start home-page */
 .welc-section {
-  margin: 60px 10px;
+  margin: 0 20px;
+  padding: 20px 0;
 }
 .welc-section .container h1{
   text-align: center;
@@ -106,19 +109,25 @@ body {
 .join-btn:hover {
   background-color: var(--text-color1);
 }
+/* end home-page */
 .cards {
-  padding: 40px 0 60px;
+  margin: 0 20px;
+  padding: 20px 0 60px;
 }
-.cards-box {
+.cards .cards-header{
+  color: var(--text-color1);
+  margin-bottom: 10px;
+}
+ .cards .cards-box{
   display: flex;
-  gap: 20px;
+  justify-content: space-around;
+  margin: 20px 0;
 }
-
 .card {
   background-color: #111C2E;
+  width: calc(95% / 4);
   padding: 20px;
   border-radius: 8px;
-  flex: 1;
 }
 
 .card h3 {
