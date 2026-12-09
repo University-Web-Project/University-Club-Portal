@@ -152,7 +152,7 @@ a:active{
 }
 /*hidden content*/
 .hidden{
-    display: none;
+    display: one;
 }
 /*field card*/
 .field-details{
@@ -239,17 +239,14 @@ header::after{
 .menu svg:hover{
     color: var(--primary-color);
 }
-.menu svg:focus{
-    color: white;
-    outline: none;
-}
 
 /*main section*/
 main{
     padding: var(--container-padding-desktop) 7rem;
 }
-/*first section(the begining of the page)*/
+/*first section(the beginning of the page)*/
 /*main content*/
+
 .smAT{
     color: #4DA3FF;
     font-size: var(--small-text-f);
@@ -271,6 +268,42 @@ h1{
 .main-p{
     color: var(--text-primary);
     width: 70%;
+}
+
+.menu-nav{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    background-color: #223653;
+    width: 40vw;
+    border-radius: 20px;
+    border: var(--primary-color) 1px solid;
+    padding: 0;
+    line-height: 2.3;
+    display: none;
+}
+.menu-nav ul{
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+.menu-nav li{
+    padding: 5px 20px;
+    width: 100%;
+}
+.menu-nav li:hover{
+    background-color: #2f4a72;
+}
+.menu-nav a{
+    display: block;
+    width: 100%;
+}
+.menu-nav a:hover{
+    color: white;
 }
 
 /*Departments Section*/
@@ -307,6 +340,30 @@ h1{
     background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/UI.avif) no-repeat;
     background-size: cover;
     background-position: center;
+}
+
+/*Footer*/
+footer{
+    margin-top: 50px;
+}
+footer::before{
+    content: "";
+    display: block;
+    width: 100%;
+    border-bottom: 1px solid var(--border);
+}
+
+footer > div{
+    margin: 0 120px;
+}
+.f-footer-row{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.footer-pa{
+    width: 400px;
 }
 
 /*Responsive Design for Mobiles*/
