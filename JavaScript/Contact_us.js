@@ -7,8 +7,12 @@ document.addEventListener("DOMContentLoaded", () => {
   const successBanner = document.getElementById("formSuccess");
   const yearSpan = document.getElementById("currentYear");
 
+  if (!form || !fullNameInput || !emailInput || !topicInput || !messageInput) {
+    return;
+  }
+
   if (yearSpan) {
-    yearSpan.textContent = new Date().getFullYear();
+    yearSpan.textContent = String(new Date().getFullYear());
   }
 
   const setFieldError = (inputEl, errorId, message) => {
@@ -70,16 +74,21 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
-    const submissions = JSON.parse(localStorage.getItem("nexus_contact_messages") || "[]");
-    submissions.push({
-      fullName: fullNameInput.value.trim(),
-      email: emailInput.value.trim(),
-      academicId: document.getElementById("academicId")?.value.trim() || "",
-      topic: topicInput.value,
-      message: messageInput.value.trim(),
-      submittedAt: new Date().toISOString()
-    });
-    localStorage.setItem("nexus_contact_messages", JSON.stringify(submissions));
+    try {
+      const submissions = JSON.parse(localStorage.getItem("nexus_contact_messages") || "[]");
+      const list = Array.isArray(submissions) ? submissions : [];
+      list.push({
+        fullName: fullNameInput.value.trim(),
+        email: emailInput.value.trim(),
+        academicId: document.getElementById("academicId")?.value.trim() || "",
+        topic: topicInput.value,
+        message: messageInput.value.trim(),
+        submittedAt: new Date().toISOString()
+      });
+      localStorage.setItem("nexus_contact_messages", JSON.stringify(list));
+    } catch {
+      // Ignore storage quota or private mode errors
+    }
 
     form.reset();
     if (successBanner) {
