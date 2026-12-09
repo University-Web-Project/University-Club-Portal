@@ -44,36 +44,111 @@
 
   <main class="activities-main">
     <div class="container">
-      <div class="activities-grid">
-        <article class="activity-card">
-          <span class="activity-label">Technical Track</span>
+      <div class="activities-toolbar" aria-label="Filter and search activities">
+        <div class="filter-group" role="group" aria-label="Activity tracks">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="technical" aria-pressed="false">Technical</button>
+          <button type="button" class="filter-btn" data-filter="security" aria-pressed="false">Security &amp; Systems</button>
+          <button type="button" class="filter-btn" data-filter="community" aria-pressed="false">Community</button>
+        </div>
+
+        <div class="search-box">
+          <label for="activitySearch" class="sr-only">Search activities</label>
+          <input
+            type="search"
+            id="activitySearch"
+            class="search-input"
+            placeholder="Search workshops, labs, events..."
+          />
+        </div>
+      </div>
+
+      <div class="activities-grid" id="activitiesGrid">
+        <article
+          class="activity-card"
+          tabindex="0"
+          data-activity-id="coding-bootcamps"
+          data-activity-title="Coding & Development Bootcamps"
+          data-category="technical"
+        >
+          <div class="card-top">
+            <span class="activity-label">Technical Track</span>
+            <button type="button" class="save-activity-btn" aria-pressed="false">Save</button>
+          </div>
           <h2 class="activity-heading">Coding &amp; Development Bootcamps</h2>
           <p class="activity-text">
             Practical sessions covering web fundamentals, programming logic, and collaborative team projects.
           </p>
-          <a href="Join_us.html" class="btn-secondary">Join Session</a>
+          <div class="card-actions">
+            <button type="button" class="btn-secondary details-activity-btn">Details</button>
+            <a href="Join_us.html" class="btn-primary card-link">Join Session</a>
+          </div>
         </article>
 
-        <article class="activity-card">
-          <span class="activity-label">Security &amp; Systems</span>
+        <article
+          class="activity-card"
+          tabindex="0"
+          data-activity-id="security-labs"
+          data-activity-title="Cybersecurity & Smart Systems Labs"
+          data-category="security"
+        >
+          <div class="card-top">
+            <span class="activity-label">Security &amp; Systems</span>
+            <button type="button" class="save-activity-btn" aria-pressed="false">Save</button>
+          </div>
           <h2 class="activity-heading">Cybersecurity &amp; Smart Systems Labs</h2>
           <p class="activity-text">
             Guided labs focusing on safe web practices, system fundamentals, and real-world problem solving.
           </p>
-          <a href="Contact_us.html" class="btn-secondary">Ask About Labs</a>
+          <div class="card-actions">
+            <button type="button" class="btn-secondary details-activity-btn">Details</button>
+            <a href="Contact_us.html" class="btn-primary card-link">Ask About Labs</a>
+          </div>
         </article>
 
-        <article class="activity-card">
-          <span class="activity-label">Community &amp; Events</span>
+        <article
+          class="activity-card"
+          tabindex="0"
+          data-activity-id="tech-talks"
+          data-activity-title="Tech Talks & Student Challenges"
+          data-category="community"
+        >
+          <div class="card-top">
+            <span class="activity-label">Community &amp; Events</span>
+            <button type="button" class="save-activity-btn" aria-pressed="false">Save</button>
+          </div>
           <h2 class="activity-heading">Tech Talks &amp; Student Challenges</h2>
           <p class="activity-text">
             Interactive talks, peer mentoring, and campus challenges to grow technical and teamwork skills.
           </p>
-          <a href="Events.html" class="btn-secondary">View Events</a>
+          <div class="card-actions">
+            <button type="button" class="btn-secondary details-activity-btn">Details</button>
+            <a href="Events.html" class="btn-primary card-link">View Events</a>
+          </div>
         </article>
       </div>
+
+      <p id="emptyActivitiesState" class="empty-state" hidden>
+        No matching activities found. Try another keyword or filter.
+      </p>
     </div>
   </main>
+
+  <div id="activityModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalActivityTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <span id="modalActivityTrack" class="activity-label"></span>
+        <button type="button" id="closeActivityModal" class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <h2 id="modalActivityTitle" class="modal-title"></h2>
+      <p id="modalActivityDesc" class="modal-desc"></p>
+      <div class="modal-actions">
+        <button type="button" id="confirmJoinActivity" class="btn-primary">Mark Interest</button>
+        <a href="Join_us.html" class="btn-secondary">Go to Join Us</a>
+      </div>
+      <p id="modalFeedback" class="modal-feedback" role="status" aria-live="polite" hidden></p>
+    </div>
+  </div>
 
   <footer class="site-footer">
     <div class="container footer-inner">
