@@ -5,9 +5,12 @@
 }
 :root{
   --background-color: #0B1220;
-  --secoundery-color: #111C2E;
-  --text-color1: #adadad;
-  --text-color2: #4DA3FF;
+  --badge-primary-bg: #102B49;
+  --text-primary: #F3F7FC;
+  --link-color: #4DA3FF;
+  --primary-hover: #2F8FEA;
+  --border: #26364D;
+  --background-color-card: #111C2E;
 }
 body {
   font-family: "Manrope", sans-serif;
@@ -19,19 +22,26 @@ body {
 .container{
   max-width: 1200px;
   margin: 0 auto;
+  padding: 0 20px;
 }
 /* start header */
 .header{
   position: sticky;
   top: 0;
   padding: 20px;
-  background-color: var(--secoundery-color);
+  background-color: var(--background-color);
 }
 .header .container {
   display: flex;
   position: relative;
   align-items: center;
   justify-content: space-between;
+}
+.header::after{
+  content: "";
+  display: block;
+  border-bottom: 1px solid var(--border);
+  width: 100%;
 }
 .header .container .logo-img {
   width: 200px;
@@ -45,12 +55,12 @@ body {
   list-style:  none;
 }
 .header .container ul li a{
-  color: var(--text-color1);
+  color: var(--link-color);
   text-decoration: none;
   font-size: 15px;
 }
 .header .container ul li a:hover{
-  color: var(--text-color2);
+  color: var(--primary-hover);
 }
 /* end header */
 /* start projects-page */
@@ -65,11 +75,11 @@ body {
   margin: 7px 0;
 }
 .projects-page .text-header p{
-  color: var(--text-color1);
+  color: var(--text-primary);
 }
 .projects-page .container hr{
   margin-bottom: 50px;
-  color: var(--text-color1);
+  color: var(--text-primary);
 }
 .projects-content{
   display: grid;
@@ -79,9 +89,10 @@ body {
 .projects-content .project{
   height: 500px;
   display: flex;
+  border: 1px var(--border) solid;
   flex-direction:column ;
   text-align: center;
-  background-color: var(--secoundery-color);
+  background-color: var(--background-color-card);
   border-radius: 20px;
   overflow: hidden;
 }
@@ -89,14 +100,18 @@ body {
   padding: 18px 0;
 }
 .projects-content .project .info p{
-  color: var(--text-color1);
+  color: var(--text-primary);
 }
 .projects-content .project .repo-link{
   margin: auto 15px 15px;
-  background-color: var(--text-color2);
+  background-color: var(--link-color);
   border-radius: 10px;
   padding: 10px 0px;
   align-items: center;
+}
+.projects-content .project .repo-link:hover,
+.projects-content .project .repo-link a:hover{
+  background-color: var(--badge-primary-bg);
 }
 .projects-content .project .repo-link a{
   text-decoration: none;
@@ -113,23 +128,26 @@ body {
   margin: 40px 20px;
   padding: 20px 0;
   height: 100px;
-  background-color: var(--secoundery-color);
-  border: var(--text-color1) solid 1px;
+  border: var(----text-primary) solid 1px;
+  background:linear-gradient(90deg, rgba(77,163,255,.3)0%,var(--background-color-card)50%,rgba(77,163,255,.3)100%);
   border-radius: 20px;
 }
 .app-btn .text{
   transform: translateX(25px);
 }
 .app-btn .text p{
-  color: var(--text-color1);
+  color: var(----text-primary);
 }
 .app-btn a{
-  background-color: var(--text-color2);
+  background-color: var(--link-color);
   text-decoration: none;
   border-radius: 6px;
   padding: 10px 20px;
   color: white;
   transform: translatex(-25px);
+}
+.app-btn a:hover{
+  background-color: var(--primary-hover);
 }
 /* end projects-page */
 /* start footer */
@@ -158,13 +176,13 @@ body {
 .footer .icon h4::after{
   content:"student affairs";
   display: block;
-  color: var(--text-color1);
+  color: var(--text-primary);
   text-transform: capitalize;
   font-size: 11px;
 }
 .footer .contact p{
   max-width: 100%;
-  color: var(--text-color1);
+  color: var(--text-primary);
   margin-bottom: 15px;
 }
 .footer .media{
@@ -183,7 +201,7 @@ body {
 }
 .footer .list li a{
   text-decoration: none;
-  color: var(--text-color1);
+  color: var(--text-primary);
 }
 .end{
   display: flex;
