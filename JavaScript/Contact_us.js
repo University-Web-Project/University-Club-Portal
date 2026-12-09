@@ -15,6 +15,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const modalCloseBtn = document.getElementById("closeActivityModal");
   const modalFeedback = document.getElementById("modalFeedback");
 
+  if (!form || !fullNameInput || !emailInput || !topicInput || !messageInput) {
+    return;
+  }
+
   if (yearSpan) {
     yearSpan.textContent = String(new Date().getFullYear());
   }
