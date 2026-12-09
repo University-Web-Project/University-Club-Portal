@@ -6,7 +6,7 @@
     <title>Departments</title>
     <link rel="stylesheet" href="/CSS/Departments.css">
     <script src="https://kit.fontawesome.com/6eae1b7311.js" crossorigin="anonymous"></script>
-    <script src="/JavaScript/Departments.js"></script>
+    <script type="module" src="/JavaScript/Depertments/main.js"></script>
 </head>
 <body>
     <!--Navbar-->
@@ -50,8 +50,8 @@
                     </li>
                 </ul>
             </nav>
-            <button class="menu">
-                <i class="fa-solid fa-bars"></i>
+            <button class="menu" aria-label="Menu">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
             </button>
         </div>
     </header>
@@ -112,6 +112,7 @@
                 <div class="dep-image sf-image">
                     <div class="badges">
                         <span class="info-badge badge">Department 01</span>
+                        <span class="err-badge badge">Closed Registration</span>
                     </div>
 
                     <div class="card-title">
@@ -130,23 +131,23 @@
 
                     <div class="fields">
                         <div class="badges">
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Web Develpment</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Mobile Development</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Software Engineering</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Problem-Solving</span>
+                            <span class="sf-badge badge primary-badge clickable-badge" id="f-sf-badge" tabindex="0">Web Develpment</span>
+                            <span class="sf-badge badge primary-badge clickable-badge" id="s-sf-badge" tabindex="0">Mobile Development</span>
+                            <span class="sf-badge badge primary-badge clickable-badge" id="th-sf-badge" tabindex="0">Software Engineering</span>
+                            <span class="sf-badge badge primary-badge clickable-badge" id="fou-sf-badge" tabindex="0">Problem-Solving</span>
                         </div>
 
                         <!--Hidden content-->
-                        <article class="field-details hidden software-details">
+                        <article class="field-details hidden software-details" id="software">
                             <section class="field-card">
                                 <span class="info field-info">FIELDS DETAILS</span>
                                 <h3 class="field-title sf-field-title"></h3>
                                 <p class="field-pa small-text sf-field-pa"></p>
 
                                 <div class="badges">
-                                    <span class="badge neut-badge sf-badge field-badge"></span>
-                                    <span class="badge neut-badge sf-badge field-badge"></span>
-                                    <span class="badge neut-badge sf-badge field-badge"></span>
+                                    <span class="badge neut-badge sf-field-badge field-badge"></span>
+                                    <span class="badge neut-badge sf-field-badge field-badge"></span>
+                                    <span class="badge neut-badge sf-field-badge field-badge"></span>
                                 </div>
                             </section>
 
@@ -178,6 +179,15 @@
                                     </ul>
                                 </section>
                             </div>
+
+                            <footer>
+                                <p class="dep-footer-pa">
+                                    The Software Department is temporarily closed. We'll be back <span class="highlight">soon</span> with more updates and opportunities to explore!
+                                </p>
+                                <button class="disabled-btn card-btn" disabled>
+                                    Join This Department
+                                </button>
+                            </footer>
                         </article>
                     </div>
                 </div>
@@ -188,14 +198,15 @@
                 <div class="dep-image ai-image">
                     <div class="badges">
                         <span class="info-badge badge">Department 02</span>
+                        <span class="success-badge badge">Open Registration</span>
                     </div>
-
+                    
                     <div class="card-title">
                         <span class="info">AI</span>
                         <h2 class="card-heading">Artificial Intelligence</h2>
                     </div>
                 </div>
-
+                
                 <div class="card-content">
                     <p class="dep-des small-text">
                         The Artificial Intelligence Department explores the technologies and concepts behind intelligent systems that can learn, analyze data, and solve complex problems. Students gain knowledge in areas such as machine learning, deep learning, data science, and intelligent automation. Through practical projects and hands-on experience, they develop the skills needed to create innovative AI-powered solutions, explore emerging technologies, and contribute to shaping the future of a rapidly evolving digital world.                    
@@ -206,22 +217,23 @@
                     
                     <div class="fields">
                         <div class="badges">
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Machine Learning</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Deep Learning</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Generative AI</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Natural Language Progress</span>
+                            <span class="ai-badge badge primary-badge clickable-badge" id="f-ai-badge" tabindex="0">Machine Learning</span>
+                            <span class="ai-badge badge primary-badge clickable-badge" id="s-ai-badge" tabindex="0">Deep Learning</span>
+                            <span class="ai-badge badge primary-badge clickable-badge" id="th-ai-badge" tabindex="0">Generative AI</span>
+                            <span class="ai-badge badge primary-badge clickable-badge" id="fou-ai-badge" tabindex="0">Natural Language Progress</span>
                         </div>
                         
-                        <article class="field-details hidden AI-details">
+                        <!--Hidden content-->
+                        <article class="field-details hidden AI-details" id="AI">
                             <section class="field-card">
                                 <span class="info field-info">FIELDS DETAILS</span>
                                 <h3 class="field-title ai-field-title"></h3>
                                 <p class="field-pa small-text ai-field-pa"></p>
                                 
                                 <div class="badges">
-                                    <span class="badge neut-badge ai-badge field-badge"></span>
-                                    <span class="badge neut-badge ai-badge field-badge"></span>
-                                    <span class="badge neut-badge ai-badge field-badge"></span>
+                                    <span class="badge neut-badge ai-field-badge field-badge"></span>
+                                    <span class="badge neut-badge ai-field-badge field-badge"></span>
+                                    <span class="badge neut-badge ai-field-badge field-badge"></span>
                                 </div>
                             </section>
                                 
@@ -253,16 +265,26 @@
                                     </ul>
                                 </section>
                             </div>
+                            
+                            <footer>
+                                <p class="dep-footer-pa">
+                                    Registration for the AI Department is now open! Apply before <span class="highlight">December 31, 2026</span>, and take your first step toward exploring the exciting world of Artificial Intelligence.
+                                </p>                       
+                                <button class="card-btn" >
+                                    Join This Department
+                                </button>
+                            </footer>
                         </article>
                     </div>
                 </div>
             </section>
-
+            
             <!--Cyber Security Department Card-->
             <section class="card">
                 <div class="dep-image cs-image">
                     <div class="badges">
                         <span class="info-badge badge">Department 03</span>
+                        <span class="success-badge badge">Open Registration</span>
                     </div>
 
                     <div class="card-title">
@@ -281,22 +303,23 @@
                     
                     <div class="fields">
                         <div class="badges">
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Network Security</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Ethical Hacking</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Digital Forensics</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Security Awareness</span>
+                            <span class="cs-badge badge primary-badge clickable-badge" id="f-cs-badge" tabindex="0">Network Security</span>
+                            <span class="cs-badge badge primary-badge clickable-badge" id="s-cs-badge" tabindex="0">Ethical Hacking</span>
+                            <span class="cs-badge badge primary-badge clickable-badge" id="th-cs-badge" tabindex="0">Digital Forensics</span>
+                            <span class="cs-badge badge primary-badge clickable-badge" id="fou-cs-badge" tabindex="0">Security Awareness</span>
                         </div>
                         
-                        <article class="field-details hidden cs-details">
+                        <!--Hidden content-->
+                        <article class="field-details hidden cs-details" id="cyber">
                             <section class="field-card">
                                 <span class="info field-info">FIELDS DETAILS</span>
                                 <h3 class="field-title cs-field-title"></h3>
                                 <p class="field-pa small-text cs-field-pa"></p>
                                 
                                 <div class="badges">
-                                    <span class="badge neut-badge cs-badge field-badge"></span>
-                                    <span class="badge neut-badge cs-badge field-badge"></span>
-                                    <span class="badge neut-badge cs-badge field-badge"></span>
+                                    <span class="badge neut-badge cs-field-badge field-badge"></span>
+                                    <span class="badge neut-badge cs-field-badge field-badge"></span>
+                                    <span class="badge neut-badge cs-field-badge field-badge"></span>
                                 </div>
                             </section>
                                 
@@ -328,6 +351,15 @@
                                     </ul>
                                 </section>
                             </div>
+                            
+                            <footer>
+                                <p class="dep-footer-pa">
+                                    Registration is now open for the Cybersecurity Department! Join us to develop essential security skills, explore the world of ethical hacking, and become part of the next generation of cybersecurity professionals.
+                                </p>                             
+                                <button class="card-btn" >
+                                    Join This Department
+                                </button>
+                            </footer>
                         </article>
                     </div>
                 </div>
@@ -338,6 +370,7 @@
                 <div class="dep-image ds-image">
                     <div class="badges">
                         <span class="info-badge badge">Department 04</span>
+                        <span class="war-badge badge">Almost Full</span>
                     </div>
 
                     <div class="card-title">
@@ -355,22 +388,23 @@
                     
                     <div class="fields">
                         <div class="badges">
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Data Analysis</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Data Visualization</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Statistical Learning</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Big Data</span>
+                            <span class="ds-badge badge primary-badge clickable-badge" id="f-ds-badge" tabindex="0">Data Analysis</span>
+                            <span class="ds-badge badge primary-badge clickable-badge" id="s-ds-badge" tabindex="0">Data Visualization</span>
+                            <span class="ds-badge badge primary-badge clickable-badge" id="th-ds-badge" tabindex="0">Statistical Learning</span>
+                            <span class="ds-badge badge primary-badge clickable-badge" id="fou-ds-badge" tabindex="0">Big Data</span>
                         </div>
                         
-                        <article class="field-details hidden cs-details">
+                        <!--Hidden content-->
+                        <article class="field-details hidden ds-details" id="data">
                             <section class="field-card">
                                 <span class="info field-info">FIELDS DETAILS</span>
                                 <h3 class="field-title ds-field-title"></h3>
                                 <p class="field-pa small-text ds-field-pa"></p>
                                 
                                 <div class="badges">
-                                    <span class="badge neut-badge ds-badge field-badge"></span>
-                                    <span class="badge neut-badge ds-badge field-badge"></span>
-                                    <span class="badge neut-badge ds-badge field-badge"></span>
+                                    <span class="badge neut-badge ds-field-badge field-badge"></span>
+                                    <span class="badge neut-badge ds-field-badge field-badge"></span>
+                                    <span class="badge neut-badge ds-field-badge field-badge"></span>
                                 </div>
                             </section>
                                 
@@ -402,6 +436,15 @@
                                     </ul>
                                 </section>
                             </div>
+                            
+                            <footer>
+                                <p class="dep-footer-pa">
+                                    Registration for the Data Science Department is almost full! <span>Only 4 spots remain</span>. Secure your place now and join us to explore the power of data and turn insights into meaningful solutions.
+                                </p>                             
+                                <button class="card-btn" >
+                                    Join This Department
+                                </button>
+                            </footer>
                         </article>
                     </div>
                 </div>
@@ -412,6 +455,7 @@
                 <div class="dep-image ntw-image">
                     <div class="badges">
                         <span class="info-badge badge">Department 05</span>
+                        <span class="success-badge badge">Open Registration</span>
                     </div>
 
                     <div class="card-title">
@@ -419,7 +463,7 @@
                         <h2 class="card-heading">Networking & infrastructure</h2>
                     </div>
                 </div>
-
+                
                 <div class="card-content">
                     <p class="dep-des small-text">
                         The Networking and Infrastructure Department focuses on designing, building, and managing the systems that keep digital communication and modern technology running. Students explore essential areas such as computer networks, network administration, cloud computing, server management, and IT infrastructure. Through practical training and hands-on experience, they develop the skills needed to configure networks, maintain reliable systems, troubleshoot technical issues, and ensure efficient connectivity. The department prepares students to build and manage the technological foundations that support businesses, organizations, and our increasingly connected world.
@@ -431,22 +475,23 @@
                     
                     <div class="fields">
                         <div class="badges">
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Computer Network</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Cloud Computing</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">System Administration</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Network Configuration</span>
+                            <span class="ntw-badge badge primary-badge clickable-badge" id="f-ntw-badge" tabindex="0">Computer Network</span>
+                            <span class="ntw-badge badge primary-badge clickable-badge" id="s-ntw-badge" tabindex="0">Cloud Computing</span>
+                            <span class="ntw-badge badge primary-badge clickable-badge" id="th-ntw-badge" tabindex="0">System Administration</span>
+                            <span class="ntw-badge badge primary-badge clickable-badge" id="fou-ntw-badge" tabindex="0">Network Configuration</span>
                         </div>
                         
-                        <article class="field-details hidden cs-details">
+                        <!--Hidden content-->
+                        <article class="field-details hidden ntw-details" id="network">
                             <section class="field-card">
                                 <span class="info field-info">FIELDS DETAILS</span>
                                 <h3 class="field-title ntw-field-title"></h3>
                                 <p class="field-pa small-text ntw-field-pa"></p>
                                 
                                 <div class="badges">
-                                    <span class="badge neut-badge ntw-badge field-badge"></span>
-                                    <span class="badge neut-badge ntw-badge field-badge"></span>
-                                    <span class="badge neut-badge ntw-badge field-badge"></span>
+                                    <span class="badge neut-badge ntw-field-badge field-badge"></span>
+                                    <span class="badge neut-badge ntw-field-badge field-badge"></span>
+                                    <span class="badge neut-badge ntw-field-badge field-badge"></span>
                                 </div>
                             </section>
                                 
@@ -478,6 +523,15 @@
                                     </ul>
                                 </section>
                             </div>
+                            
+                            <footer>
+                                <p class="dep-footer-pa">
+                                    Registration is now open for the Networking and Infrastructure Department! Join us to explore the world of computer networks, cloud technologies, and IT infrastructure while developing the skills needed to build and manage connected digital systems.
+                                </p>                             
+                                <button class="card-btn" >
+                                    Join This Department
+                                </button>
+                            </footer>
                         </article>
                     </div>
                 </div>
@@ -488,6 +542,7 @@
                 <div class="dep-image ui-image">
                     <div class="badges">
                         <span class="info-badge badge">Department 06</span>
+                        <span class="err-badge badge">Closed Registration</span>
                     </div>
 
                     <div class="card-title">
@@ -499,28 +554,29 @@
                 <div class="card-content">
                     <p class="dep-des small-text">
                         The UI/UX Design Department focuses on creating engaging, intuitive, and user-friendly digital experiences. Students explore essential areas such as user interface design, user experience research, wireframing, prototyping, and interaction design. Through practical projects and creative exercises, they develop the skills needed to understand user needs, design visually appealing interfaces, and improve how people interact with digital products. The department encourages creativity, empathy, and problem-solving, preparing students to transform ideas into meaningful digital experiences that combine functionality, accessibility, and attractive design.                    </p>
-                    <p class="info">
-                        FIELDS IN THIS DEPARTMENT
-                    </p>
-                    
+                        <p class="info">
+                            FIELDS IN THIS DEPARTMENT
+                        </p>
+                        
                     <div class="fields">
                         <div class="badges">
-                            <span class="badge primary-badge clickable-badge" tabindex="0">User Interface Design</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">User Experience</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Prototyping</span>
-                            <span class="badge primary-badge clickable-badge" tabindex="0">Design System</span>
+                            <span class="ui-badge badge primary-badge clickable-badge" id="f-ui-badge" tabindex="0">User Interface Design</span>
+                            <span class="ui-badge badge primary-badge clickable-badge" id="s-ui-badge" tabindex="0">User Experience</span>
+                            <span class="ui-badge badge primary-badge clickable-badge" id="th-ui-badge" tabindex="0">Prototyping</span>
+                            <span class="ui-badge badge primary-badge clickable-badge" id="fou-ui-badge" tabindex="0">Design System</span>
                         </div>
                         
-                        <article class="field-details hidden ui-details">
+                        <!--Hidden content-->
+                        <article class="field-details hidden ui-details" id="UI">
                             <section class="field-card">
                                 <span class="info field-info">FIELDS DETAILS</span>
                                 <h3 class="field-title ui-field-title"></h3>
                                 <p class="field-pa small-text ui-field-pa"></p>
                                 
                                 <div class="badges">
-                                    <span class="badge neut-badge ui-badge field-badge"></span>
-                                    <span class="badge neut-badge ui-badge field-badge"></span>
-                                    <span class="badge neut-badge ui-badge field-badge"></span>
+                                    <span class="badge neut-badge ui-field-badge field-badge"></span>
+                                    <span class="badge neut-badge ui-field-badge field-badge"></span>
+                                    <span class="badge neut-badge ui-field-badge field-badge"></span>
                                 </div>
                             </section>
                                 
@@ -542,7 +598,7 @@
                                         <li class="ui-project grid-card-item small-text"></li>
                                     </ul>
                                 </section>
-
+                                
                                 <section class="field-grid-card">
                                     <h4>Learning Tracks</h4>
                                     <ul>
@@ -552,6 +608,15 @@
                                     </ul>
                                 </section>
                             </div>
+                            
+                            <footer>
+                                <p class="dep-footer-pa">
+                                    Registration for the UI/UX Design Department is currently closed. Thank you for your interest! Stay tuned for future registration opportunities and updates.
+                                </p>                             
+                                <button class="disabled-btn card-btn" disabled>
+                                    Join This Department
+                                </button>
+                            </footer>
                         </article>
                     </div>
                 </div>

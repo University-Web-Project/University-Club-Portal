@@ -11,7 +11,7 @@ body{
     margin: 0;
 }
 /*links*/
-a:any-link:not(.selected){
+a:not(.selected):not(footer a){
     color: white;
 }
 a:any-link{
@@ -81,6 +81,25 @@ a:active{
     color: var(--badge-primary-text);
     background-color: var(--badge-primary-bg);
     border: var(--badge-primary-border);
+}
+/*buttons*/
+.card-btn{
+    padding: var(--small-btn-padding);
+    border-radius: var(--btn-br);
+    font-weight: var(--weight-extrabold);
+    border: none;
+}
+.card-btn:not(.disabled-btn){
+    background-color: var(--primary-btn-bg);
+    color: var(--primary-btn-color);
+    cursor: pointer;
+}
+.card-btn:not(.disabled-btn):hover{
+    background-color: var(--hover-btn-st);
+}
+.disabled-btn{
+    background-color: var(--disabled-btn-st);
+    cursor:not-allowed;
 }
 /*text*/
 .page-heading{
@@ -152,7 +171,7 @@ a:active{
 }
 /*hidden content*/
 .hidden{
-    display: one;
+    display: none;
 }
 /*field card*/
 .field-details{
@@ -205,6 +224,23 @@ h4{
     color: var(--primary-color);
     line-height: 1.6;
 }
+/*card footer*/
+.field-details footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 10px 0 20px;
+}
+.field-details footer::before{
+    /*to prevent the pseudo element to be beside the rest of elements*/
+    position: absolute;
+    top: 0;
+}
+.dep-footer-pa{
+    width: 70%;
+}
+
 /*header*/
 header::after{
     content: "";
@@ -238,6 +274,9 @@ header::after{
 }
 .menu svg:hover{
     color: var(--primary-color);
+}
+.menu:active{
+    background-color: transparent;
 }
 
 /*main section*/
@@ -356,56 +395,62 @@ footer::before{
 footer > div{
     margin: 0 120px;
 }
+footer ul{
+    list-style: none;
+    padding: 0; 
+    line-height: 2;
+}
 .f-footer-row{
     display: flex;
     justify-content: center;
-    gap: 20px;
+    gap: 70px;
     flex-wrap: wrap;
+    padding: 40px 0;
 }
 .footer-pa{
-    width: 400px;
+    width: 25rem;
 }
+.footer-pa, footer a:any-link{
+    color: var(--text-secondary);
+    font-size: var(--body-text-fs);
+}
+
+.s-footer-row{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 20px 0 50px;
+    border-top: 1px solid var(--border);
+}
+.s-footer-row span, .s-footer-row a:any-link{
+    color: var(--text-secondary);
+    font-size: var(--small-text-fs);
+}
+.s-footer-row a:any-link:hover{
+    color: var(--primary-hover);
+}
+
+.s-footer-row > div:last-child{
+    display: flex;
+    gap: 20px;
+}
+
 
 /*Responsive Design for Mobiles*/
 @media(max-width: 480px){
-    html, body{
-        overflow-x: hidden;
-    }
     .container{
         padding: var(--space-1);
         margin: 5px 0;
     }
-    .other-pages{
-        display: none;
-    }
-    .menu{
-        display: block;
-    }
-    main{
-        padding: var(--container-padding-desktop) 1rem;
-    }
-    .main-p{
-        width: 100%;
-    }
-    .dep-image, .card-content{
-        padding: 20px;
-    }
-    .dep-des{
-        width: 100%;
-    }
-    .fields{
-        padding: 0;
-    }
-    .field-grid-cards{
-        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-    }   
 }
 
-/*Responsive Design for Mobiles*/
+/*Responsive Design for Tablets*/
 @media(max-width: 1023px){
     html, body{
         overflow-x: hidden;
     }
+    /*header*/
     .container{
         padding: var(--space-1) var(--space-3) var(--space-1) var(--space-1);
         margin: 5px 0;
@@ -416,12 +461,14 @@ footer > div{
     .menu{
         display: block;
     }
+    /*main section*/
     main{
         padding: var(--container-padding-desktop) 1rem;
     }
     .main-p{
         width: 100%;
     }
+    /*departments cards*/
     .dep-image, .card-content{
         padding: 20px;
     }
@@ -431,7 +478,26 @@ footer > div{
     .fields{
         padding: 0;
     }
+    /*hidden content*/
     .field-grid-cards{
         grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
     }  
+    .f-footer-row{
+        justify-content: start;
+    }
+    .footer-pa{
+        width: 200px;
+    }
+    .card footer{
+        flex-direction: column;
+        justify-content: start;
+        gap: 20px;
+    }
+    .card-btn{
+        padding: var(--large-btn-padding);
+        width: 100%;
+    }
+    .dep-footer-pa{
+        width: 100%;
+    }
 }
