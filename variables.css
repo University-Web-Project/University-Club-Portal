@@ -33,7 +33,7 @@
     --card-h-fs: 1.25rem; /*20px for cards heading*/
     --body-text-fs: 0.9rem; /*16px for any plan text, buttons, and navigation links*/
     --small-text-fs: 0.875rem; /*14px for labels, badge such as new or popular badge, and discriptions inside cards*/
-    --caption-fs: 0.75rem; /*12px for muted text suxh as date or time at the bottom of the card*/
+    --caption-fs: 0.75rem; /*12px for muted text such as date or time at the bottom of the card*/
     
     /*Font Weight*/
     --weight-regular: 400; /*Body text and small text*/
@@ -145,7 +145,7 @@
     --badge-lh: 1.5; /*line hight*/
     --badge-p: 4px 8px; /*padding*/
     --badge-br: 999px; /*border radius*/
-    /*badges gategories*/
+    /*badges categories*/
     /* Badge Colors */
     --badge-success-text: #4ADE80;
     --badge-success-bg: #143528;
@@ -161,11 +161,17 @@
 
     --badge-info-text: #60A5FA;
     --badge-info-bg: #172F4B;
-    --badge-info-border: #294F78 1px solid ; /*Examples of information badges: New Team*/
-    
-    --badge-neutral-text: #C4CEDB;
+    --badge-info-border: #2e5885 1px solid ; /*Examples of information badges: New Team*/
+    --badge-info-bg-hover: var(--card-hover-bg);
+    --badge-info-border-hover: var(--primary-color) 1px solid;
+    --badge-info-text-active: var(--text-primary);
+    --badge-info-bg-active: var(--primary-hover);
+    --badge-info-border-active: var(--primary-hover) 1px solid ;
+    --badge-transform-active: scale(0.98);
+
+    --badge-neutral-text: white;
     --badge-neutral-bg: #1A2940;
-    --badge-neutral-border: #26364D 1px solid ; /*Examples of neutral badges: Completed Event, Department Category*/
+    --badge-neutral-border: #3e5980 1px solid ; /*Examples of neutral badges: Completed Event, Department Category*/
     
     --badge-primary-text: #4DA3FF;
     --badge-primary-bg: #102B49;
@@ -178,7 +184,7 @@
     --card-border-hover: var(--primary-color) 1px solid;
     --card-br: 12px; /*border radius*/
     --card-shadow: var(--shadow-sm);
+    --card-shadow-hover: var(--shadow-md);
     --card-padding: 40px;
-    --card-transition: 2s ease;
-    
+    --card-transition: 1s ease;
 }

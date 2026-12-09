@@ -1,5 +1,5 @@
 @import url(/variables.css);
-
+/*DESKTOP*/
 /*General*/
 *{
     font-family: var(--primary-font);
@@ -11,24 +11,46 @@ body{
     margin: 0;
 }
 /*links*/
+a:any-link:not(.selected){
+    color: white;
+}
 a:any-link{
     text-decoration: none;
-    color: var(--primary-color);
     font-size: var(--body-text-fs);
+    font-weight: var(--weight-semibold);
 }
-a:hover{
+.selected, a:any-link:hover{
     color: var(--primary-hover);
 }
 a:active{
     color: var(--primary-tink);
 }
 /*badges*/
+.badges{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
 .badge{
     font-size: var(--badge-fs);
     font-weight: var(--badge-fw);
     line-height: var(--badge-lh);
     padding: var(--badge-p);
     border-radius: var(--badge-br);
+}
+.clickable-badge{
+    cursor: pointer;
+}
+.clickable-badge:hover{
+    color: var(--badge-info-text-hover);
+    background-color: var(--badge-info-bg-hover);
+    border: var(--badge-info-border-hover);
+}
+.clickable-badge:focus{
+    color: var(--badge-info-text-active);
+    background-color: var(--badge-info-bg-active);
+    border: var(--badge-info-border-active);
+    transform: var(--badge-transform-active);
 }
 .success-badge{
     color: var(--badge-success-text);
@@ -85,12 +107,105 @@ a:active{
     font-family: var(--weight-regular);
     line-height: var(--line-height-small-text);
     letter-spacing: var(--letter-spacing-small);
+    color: var(--text-secondary);
 }
-
+/*cards*/
+.card{
+    background-color: var(--card-bg);
+    border: var(--card-border);
+    border-radius: var(--card-br);
+    box-shadow: var(--card-shadow);
+    transition: background-color var(--card-transition);
+    margin-top: 50px;
+}
+.card:hover{
+    background-color: var(--card-hover-bg);
+    border: var(--card-border-hover);
+    box-shadow: var(--card-shadow-hover);
+}
+.dep-image{
+    height: 300px;
+    padding: var(--card-padding);
+    border-radius: var(--card-br) var(--card-br) 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 50%;
+}
+.info{
+    font-size: var(--small-text-f);
+    font-family:monospace;
+    color: var(--text-secondary);
+}
+.card-heading{
+    margin-top: 5px;  
+}
+.card-content{
+    padding: var(--card-padding);
+    
+}
+.dep-des{
+    width: 90%;
+    margin-bottom: var(--card-padding); 
+}
+.fields{
+    padding-left: 10px;
+}
+/*hidden content*/
+.hidden{
+    display: one;
+}
+/*field card*/
+.field-details{
+    margin-top: 30px;
+}
+.field-card{
+    background-color: #223653;
+    padding: var(--card-padding);
+    border-radius: var(--card-br);
+    box-shadow: var(--shadow-lg);
+    margin-bottom: 50px;
+}
+.field-info{
+    color: #4DA3FF;
+}
+.field-title{
+    font-size: var(--card-h-fs);
+    font-weight: var(--weight-bold);
+    margin: 0 auto;
+}
+.field-pa{
+    margin-bottom: 20px;
+}
+h4{
+    font-weight: var(--weight-bold);
+}
+.field-grid-cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+}
+.field-grid-card{
+    background-color: var(--main-background);
+    padding: 10px 20px;
+    border-radius: var(--card-br);
+    border: var(--card-border);
+    margin: 10px;
+    transition: 0.5s;
+    box-shadow: var(--shadow-sm);
+}
+.field-grid-card:hover{
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+}
+.field-grid-card ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.field-grid-card li::marker{
+    color: var(--primary-color);
+    line-height: 1.6;
+}
 /*header*/
-header{
-    padding: 1rem 2rem;
-}
 header::after{
     content: "";
     display: block;
@@ -98,10 +213,12 @@ header::after{
     width: 100%;
 }
 .container{
-    padding: var(--space-1) var(--space-10);
+    padding: var(--space-1) var(--space-5);
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
+    margin: 5px 5rem 0;
 }
 /*navbar*/
 .other-pages ul{
@@ -109,14 +226,27 @@ header::after{
     gap: var(--space-6);
     list-style: none;
 }
-
+.menu{
+    display: none;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+.menu svg{
+    font-size: 2rem;
+    color: #2f8fea;
+}
+.menu svg:hover{
+    color: var(--primary-color);
+}
 
 /*main section*/
 main{
     padding: var(--container-padding-desktop) 7rem;
 }
-/*first section(the begining of the page)*/
+/*first section(the beginning of the page)*/
 /*main content*/
+
 .smAT{
     color: #4DA3FF;
     font-size: var(--small-text-f);
@@ -139,13 +269,169 @@ h1{
     color: var(--text-primary);
     width: 70%;
 }
-.badges{
+
+.menu-nav{
+    position: absolute;
+    top: 10px;
+    right: 10px;
     display: flex;
-    gap: 20px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    background-color: #223653;
+    width: 40vw;
+    border-radius: 20px;
+    border: var(--primary-color) 1px solid;
+    padding: 0;
+    line-height: 2.3;
+    display: none;
+}
+.menu-nav ul{
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+.menu-nav li{
+    padding: 5px 20px;
+    width: 100%;
+}
+.menu-nav li:hover{
+    background-color: #2f4a72;
+}
+.menu-nav a{
+    display: block;
+    width: 100%;
+}
+.menu-nav a:hover{
+    color: white;
 }
 
 /*Departments Section*/
 .cards{
-    margin-top: 100px;
-    padding: var(--container-padding-desktop);
+    margin-top: 70px;    
+}
+/*images*/
+.sf-image{
+    background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/software.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.ai-image{
+    background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/AI.avif) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.cs-image{
+    background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/CS.avif) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.ds-image{
+    background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/DS.avif) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.ntw-image{
+    background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/NTW.avif) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.ui-image{
+    background: linear-gradient(to left, transparent, var(--card-bg)), url(/Images/Departments/UI.avif) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/*Footer*/
+footer{
+    margin-top: 50px;
+}
+footer::before{
+    content: "";
+    display: block;
+    width: 100%;
+    border-bottom: 1px solid var(--border);
+}
+
+footer > div{
+    margin: 0 120px;
+}
+.f-footer-row{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.footer-pa{
+    width: 400px;
+}
+
+/*Responsive Design for Mobiles*/
+@media(max-width: 480px){
+    html, body{
+        overflow-x: hidden;
+    }
+    .container{
+        padding: var(--space-1);
+        margin: 5px 0;
+    }
+    .other-pages{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+    main{
+        padding: var(--container-padding-desktop) 1rem;
+    }
+    .main-p{
+        width: 100%;
+    }
+    .dep-image, .card-content{
+        padding: 20px;
+    }
+    .dep-des{
+        width: 100%;
+    }
+    .fields{
+        padding: 0;
+    }
+    .field-grid-cards{
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    }   
+}
+
+/*Responsive Design for Mobiles*/
+@media(max-width: 1023px){
+    html, body{
+        overflow-x: hidden;
+    }
+    .container{
+        padding: var(--space-1) var(--space-3) var(--space-1) var(--space-1);
+        margin: 5px 0;
+    }
+    .other-pages{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+    main{
+        padding: var(--container-padding-desktop) 1rem;
+    }
+    .main-p{
+        width: 100%;
+    }
+    .dep-image, .card-content{
+        padding: 20px;
+    }
+    .dep-des{
+        width: 100%;
+    }
+    .fields{
+        padding: 0;
+    }
+    .field-grid-cards{
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    }  
 }
