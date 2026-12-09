@@ -11,34 +11,26 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="../index.html" class="brand-link" aria-label="NEXUS Tech Club Home">
+      <a href="../index.html" class="brand" aria-label="NEXUS Tech Club Home">
         <img src="../Icons/Logo.png" alt="NEXUS Tech Club Logo" class="brand-logo" />
+        <span class="brand-name">NEXUS Tech Club</span>
       </a>
 
       <nav class="main-nav" aria-label="Primary Navigation">
-        <ul class="nav-list">
-          <li><a href="../index.html" class="nav-link">Home</a></li>
-          <li><a href="About_us.html" class="nav-link">About</a></li>
-          <li><a href="Departments.html" class="nav-link">Departments</a></li>
-          <li><a href="Activities.html" class="nav-link active" aria-current="page">Activities</a></li>
-          <li><a href="Events.html" class="nav-link">Events</a></li>
-          <li><a href="Achievements.html" class="nav-link">Achievements</a></li>
-          <li><a href="Contact_us.html" class="nav-link">Contact Us</a></li>
+        <ul class="nav-links" id="navLinks">
+          <li><a class="nav-link" href="../index.html">Home</a></li>
+          <li><a class="nav-link" href="About_us.html">About</a></li>
+          <li><a class="nav-link" href="Departments.html">Departments</a></li>
+          <li><a class="nav-link is-active" href="Activities.html" aria-current="page">Activities</a></li>
+          <li><a class="nav-link" href="Events.html">Events</a></li>
+          <li><a class="nav-link" href="Achievements.html">Achievements</a></li>
+          <li><a class="nav-link" href="Contact_us.html">Contact Us</a></li>
         </ul>
       </nav>
-      <ul class="nav-links" id="navLinks">
-        <li><a class="nav-link" href="../index.html">Home</a></li>
-        <li><a class="nav-link" href="./about.html">About</a></li>
-        <li><a class="nav-link" href="./departments.html">Departments</a></li>
-        <li><a class="nav-link is-active" href="./activities.html" aria-current="page">Activities</a></li>
-        <li><a class="nav-link" href="./events.html">Events</a></li>
-        <li><a class="nav-link" href="./projects.html">Projects</a></li>
-        <li><a class="nav-link" href="./achievements.html">Achievements</a></li>
-        <li><a class="nav-link" href="./gallery.html">Gallery</a></li>
-        <li><a class="nav-link" href="./contact.html">Contact</a></li>
-      </ul>
 
-      <a href="Join_us.html" class="btn-primary header-cta">Join Club</a>
+      <div class="nav-actions">
+        <a href="Join_us.html" class="btn btn-primary header-cta">Join Club</a>
+      </div>
     </div>
   </header>
 
@@ -91,8 +83,8 @@
             Practical sessions covering web fundamentals, programming logic, and collaborative team projects.
           </p>
           <div class="card-actions">
-            <button type="button" class="btn-secondary details-activity-btn">Details</button>
-            <a href="Join_us.html" class="btn-primary card-link">Join Session</a>
+            <button type="button" class="btn btn-secondary details-activity-btn">Details</button>
+            <a href="Join_us.html" class="btn btn-primary card-link">Join Session</a>
           </div>
         </article>
 
@@ -112,8 +104,8 @@
             Guided labs focusing on safe web practices, system fundamentals, and real-world problem solving.
           </p>
           <div class="card-actions">
-            <button type="button" class="btn-secondary details-activity-btn">Details</button>
-            <a href="Contact_us.html" class="btn-primary card-link">Ask About Labs</a>
+            <button type="button" class="btn btn-secondary details-activity-btn">Details</button>
+            <a href="Contact_us.html" class="btn btn-primary card-link">Ask About Labs</a>
           </div>
         </article>
 
@@ -133,8 +125,8 @@
             Interactive talks, peer mentoring, and campus challenges to grow technical and teamwork skills.
           </p>
           <div class="card-actions">
-            <button type="button" class="btn-secondary details-activity-btn">Details</button>
-            <a href="Events.html" class="btn-primary card-link">View Events</a>
+            <button type="button" class="btn btn-secondary details-activity-btn">Details</button>
+            <a href="Events.html" class="btn btn-primary card-link">View Events</a>
           </div>
         </article>
       </div>
@@ -142,6 +134,16 @@
       <p id="emptyActivitiesState" class="empty-state" hidden>
         No matching activities found. Try another keyword or filter.
       </p>
+
+      <section class="cta-section" aria-label="Propose an activity">
+        <div class="cta-box">
+          <div class="cta-text">
+            <h2>Have an idea for an activity?</h2>
+            <p>Members can pitch a workshop, study circle, or campus initiative for the upcoming cycle.</p>
+          </div>
+          <a class="btn btn-primary" href="Contact_us.html">Propose an activity &rarr;</a>
+        </div>
+      </section>
     </div>
   </main>
 
@@ -154,34 +156,22 @@
       <h2 id="modalActivityTitle" class="modal-title"></h2>
       <p id="modalActivityDesc" class="modal-desc"></p>
       <div class="modal-actions">
-        <button type="button" id="confirmJoinActivity" class="btn-primary">Mark Interest</button>
-        <a href="Join_us.html" class="btn-secondary">Go to Join Us</a>
-    </section>
-
-    <!-- Propose an Activity Banner -->
-    <section class="cta-section container" aria-label="Propose an activity">
-      <div class="cta-box">
-        <div class="cta-text">
-          <h2>Have an idea for an activity?</h2>
-          <p>Members can pitch a workshop, study circle, or campus initiative for the upcoming cycle.</p>
-        </div>
-        <a class="btn btn-primary" href="./contact.html">Propose an activity →</a>
+        <button type="button" id="confirmJoinActivity" class="btn btn-primary">Mark Interest</button>
+        <a href="Join_us.html" class="btn btn-secondary">Go to Join Us</a>
       </div>
       <p id="modalFeedback" class="modal-feedback" role="status" aria-live="polite" hidden></p>
     </div>
   </div>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
+    <div class="container footer-grid">
       <div class="footer-brand">
-        <img src="../Icons/Logo.png" alt="NEXUS Tech Club Logo" class="footer-logo" />
-        <p class="footer-copy">Empowering students through technology, innovation, and teamwork.</p>
         <a class="brand" href="../index.html">
-          <img class="brand-logo" src="../Images/nexus-logo.png" alt="NEXUS Tech Club logo" />
+          <img class="brand-logo" src="../Icons/Logo.png" alt="NEXUS Tech Club Logo" />
           <span class="brand-name">NEXUS Tech Club</span>
         </a>
         <p>
-          Student technology club within the University Club Portal, fostering collaborative learning, building, and campus impact.
+          Empowering students through technology, innovation, and teamwork within the University Club Portal.
         </p>
       </div>
 
@@ -189,36 +179,37 @@
         <h3>Explore</h3>
         <ul>
           <li><a href="../index.html">Home</a></li>
-          <li><a href="./about.html">About</a></li>
-          <li><a href="./departments.html">Departments</a></li>
-          <li><a href="./activities.html">Activities</a></li>
+          <li><a href="About_us.html">About</a></li>
+          <li><a href="Departments.html">Departments</a></li>
+          <li><a href="Activities.html">Activities</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
         <h3>Resources</h3>
         <ul>
-          <li><a href="./events.html">Events</a></li>
-          <li><a href="./projects.html">Projects</a></li>
-          <li><a href="./achievements.html">Achievements</a></li>
-          <li><a href="./gallery.html">Gallery</a></li>
-          <li><a href="./join-us.html">Join us</a></li>
+          <li><a href="Events.html">Events</a></li>
+          <li><a href="Achievements.html">Achievements</a></li>
+          <li><a href="Join_us.html">Join Us</a></li>
+          <li><a href="Contact_us.html">Contact Us</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
         <h3>Contact</h3>
         <ul>
-          <li>Main Campus · Student Activity Building</li>
+          <li>Main Campus &middot; Student Activity Building</li>
           <li>nexus-club@university.edu</li>
-          <li>Sun–Thu · 10:00 – 17:00</li>
+          <li>Sun&ndash;Thu &middot; 10:00 &ndash; 17:00</li>
         </ul>
       </div>
+    </div>
+
+    <div class="container footer-bottom">
       <p class="footer-rights">&copy; <span id="currentYear">2026</span> NEXUS Tech Club. All rights reserved.</p>
     </div>
   </footer>
 
   <script src="../JavaScript/Activities.js"></script>
 </body>
-            </html>
-            
+</html>
