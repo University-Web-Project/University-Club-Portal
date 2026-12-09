@@ -113,7 +113,7 @@
     /*====COPONENTS STYLING====*/ /*Determining the uniform shape of the repeated elements on the site*/
     /*Button System*/
     --primary-btn-bg: #4DA3FF; /*The pramary buttons have background and border in the same color or don't have border. the buttons have the most important actions on the page, such as Join Club or Explore Clubs.*/
-    --primary-btn-color: transparent; /*Buttons text*/
+    --primary-btn-color: var(--card-bg); /*Buttons text*/
     --secondary-btn-bg: transparent; /*For buttons that are less prominent than the primary ones*/
     --secondary-btn-color: #4DA3FF; /*Buttons text*/
     --secondary-btn-border: #4DA3FF 2px solid; 
