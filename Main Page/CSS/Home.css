@@ -11,9 +11,15 @@
 }
 body {
   font-family: "Manrope", sans-serif;
+  margin: 30px;
   background-color: var(--background-color);
   color: #F3F7FC;
   line-height: 1.6;
+}
+.container{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
 }
 /* start header */
 .header{
@@ -48,10 +54,20 @@ body {
   color: var(--text-color2);
 }
 /* end header */
+
 /* start home-page */
+
+/* start welcome section */
 .welc-section {
   margin: 0 20px;
   padding: 20px 0;
+  background-image: 
+  linear-gradient(rgba(11, 18, 32, 0.7),rgba(11, 18, 32, 0.7))
+  ,url("../../Images/Home/home-page-image.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 80px 20px;
 }
 .welc-section .container h1{
   text-align: center;
@@ -80,7 +96,7 @@ body {
   color: var(--text-color1);
   margin-bottom: 20px;
 }
-.links {
+.welc-section .links-btn {
   display: flex;
   gap: 20px;
   margin: 20px 0;
@@ -109,38 +125,110 @@ body {
 .join-btn:hover {
   background-color: var(--text-color1);
 }
-/* end home-page */
+/* end welcome section */
+/* start cards */
 .cards {
   margin: 0 20px;
   padding: 20px 0 60px;
 }
-.cards .cards-header{
+.cards .cards-header p{
   color: var(--text-color1);
   margin-bottom: 10px;
 }
- .cards .cards-box{
+.cards .cards-box{
   display: flex;
   justify-content: space-around;
   margin: 20px 0;
 }
+.cards .cards-box a{
+  text-decoration: none;
+  color: var(--text-color1);
+}
 .card {
-  background-color: #111C2E;
+  background-color: var(--secoundery-color);
   width: calc(95% / 4);
   padding: 20px;
   border-radius: 8px;
 }
-
 .card h3 {
   color: var(--text-color);
   margin-bottom: 10px;
 }
-
 .card p {
   font-size: 14px;
 }
+/* end cards */
+/* start quick-links */
+.quick-links {
+  margin: 0 20px;
+  padding: 20px 0;
+}
+.quick-links .container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+.quick-links .container .links .clubs-link::before{
+  content: "15 DEC";
+  color: var(--text-color2);
+  display: inline-block;
+}
+.quick-links .container .links .clubs-link p{
+color: var(--text-color1);
+}
+.quick-links .container .links{
+  display: grid;
+  grid-template-columns: auto;
+  gap: 15px;
+  margin: 10px;
+}
+.quick-links .container .links a{
+  color: var(--text-color1);
+  text-decoration: none;
+}
+.quick-links .container .links h3::after ,
+.quick-links .container .links a::after,
+.quick-links .container .links p::after,
+.quick-links .container .links .clubs-link:last-child
+::after{
+  content: "";
+  margin-top: 15px;
+  display: block;
+  width: 100%;
+  height: 1px;
+  background-color: var(--text-color1)
+}
+.app-btn{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 40px 20px;
+  padding: 20px 0;
+  height: 100px;
+  background-color: var(--secoundery-color);
+  border: var(--text-color1) solid 1px;
+  border-radius: 20px;
+}
+.app-btn .text{
+  transform: translateX(25px);
+}
+.app-btn .text p{
+  color: var(--text-color1);
+}
+.app-btn a{
+  background-color: var(--text-color2);
+  text-decoration: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  color: white;
+  transform: translatex(-25px);
+}
+/* end quick-links */
+
+/* end homepage */
+
 /* start footer */
 .footer {
-  background-color: #111C2E;
+  background-color: var(--secoundery-color);
   padding: 20px;
   font-size: 14px;
   display: flex;
