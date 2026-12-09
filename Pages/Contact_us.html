@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | NEXUS Tech Club</title>
+  <link rel="icon" href="../Icons/Logo.png" />
+  <link rel="stylesheet" href="../variables.css" />
+  <link rel="stylesheet" href="../CSS/Contact_us.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link" aria-label="NEXUS Tech Club Home">
+        <img src="../Icons/Logo.png" alt="NEXUS Tech Club Logo" class="brand-logo" />
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="About_us.html" class="nav-link">About</a></li>
+          <li><a href="Departments.html" class="nav-link">Departments</a></li>
+          <li><a href="Activities.html" class="nav-link">Activities</a></li>
+          <li><a href="Events.html" class="nav-link">Events</a></li>
+          <li><a href="Achievements.html" class="nav-link">Achievements</a></li>
+          <li><a href="Contact_us.html" class="nav-link active" aria-current="page">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <a href="Join_us.html" class="btn-primary header-cta">Join Club</a>
+    </div>
+  </header>
+
+  <section class="contact-hero">
+    <div class="container hero-content">
+      <span class="badge">Get In Touch</span>
+      <h1 class="hero-title">Contact <span>NEXUS Tech Club</span></h1>
+      <p class="hero-subtitle">
+        Have a question about workshops, club membership, collaborations, or campus events?
+        Send us a message and our team will get back to you soon.
+      </p>
+    </div>
+  </section>
+
+  <main class="contact-main">
+    <div class="container contact-grid">
+      <aside class="contact-info" aria-label="Contact Information">
+        <div class="info-card">
+          <h2 class="info-heading">Reach Out Directly</h2>
+          <p class="info-text">
+            Connect with the club coordinators for student inquiries, technical sessions, and partnerships.
+          </p>
+
+          <ul class="info-list">
+            <li class="info-item">
+              <span class="info-label">Campus Location</span>
+              <span class="info-value">Borg El Arab Technological University — Student Activities Hub</span>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Email</span>
+              <a href="mailto:nexus.techclub@university.edu" class="info-value info-link">
+                nexus.techclub@university.edu
+              </a>
+            </li>
+            <li class="info-item">
+              <span class="info-label">Office Hours</span>
+              <span class="info-value">Sunday – Thursday, 10:00 AM – 3:00 PM</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="info-card highlight-card">
+          <h3 class="card-title">Want to Join a Track?</h3>
+          <p class="card-desc">
+            Explore our technical and organizational departments or submit a membership request directly.
+          </p>
+          <a href="Join_us.html" class="btn-secondary">Go to Join Us</a>
+        </div>
+      </aside>
+
+      <section class="contact-form-wrapper" aria-label="Send a Message Form">
+        <form id="contactForm" class="contact-form" novalidate>
+          <h2 class="form-title">Send Us a Message</h2>
+          <p class="form-subtitle">Fields marked with * are required.</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName" class="form-label">Full Name *</label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                class="form-control"
+                placeholder="Enter your full name"
+                required
+              />
+              <small class="error-msg" id="fullNameError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">University / Personal Email *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-control"
+                placeholder="name@example.com"
+                required
+              />
+              <small class="error-msg" id="emailError"></small>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="academicId" class="form-label">Academic ID (Optional)</label>
+              <input
+                type="text"
+                id="academicId"
+                name="academicId"
+                class="form-control"
+                placeholder="e.g. 2520026"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="topic" class="form-label">Inquiry Topic *</label>
+              <select id="topic" name="topic" class="form-control" required>
+                <option value="" selected disabled>Select a topic</option>
+                <option value="Membership & Tracks">Membership &amp; Tracks</option>
+                <option value="Workshops & Activities">Workshops &amp; Activities</option>
+                <option value="Events & Competitions">Events &amp; Competitions</option>
+                <option value="Collaboration / Sponsorship">Collaboration / Sponsorship</option>
+                <option value="General Question">General Question</option>
+              </select>
+              <small class="error-msg" id="topicError"></small>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Your Message *</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              class="form-control form-textarea"
+              placeholder="Write your message or question here..."
+              required
+            ></textarea>
+            <small class="error-msg" id="messageError"></small>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-primary submit-btn">Send Message</button>
+          </div>
+
+          <div id="formSuccess" class="success-banner" role="status" aria-live="polite" hidden>
+            <strong>Message sent!</strong> Thank you for contacting NEXUS Tech Club. Your inquiry has been recorded locally for preview.
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="../Icons/Logo.png" alt="NEXUS Tech Club Logo" class="footer-logo" />
+        <p class="footer-copy">Empowering students through technology, innovation, and teamwork.</p>
+      </div>
+      <p class="footer-rights">&copy; <span id="currentYear">2026</span> NEXUS Tech Club. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../JavaScript/Contact_us.js"></script>
+</body>
+</html>
