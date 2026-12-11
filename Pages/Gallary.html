@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | University Club Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/Gallery.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-left">
+            <a href="../Main Page/index.html" class="logo-link">
+                <img src="../Icons/logo.png" alt="Nexus Tech Club Logo" class="brand-logo">
+            </a>
+            <a href="../Main Page/index.html" class="brand-title">
+                UniClub<span>Portal</span>
+            </a>
+        </div>
+        <nav>
+            <a href="../Main Page/index.html">Home</a>
+            <a href="About_us.html">About</a>
+            <a href="Gallery.html" class="active">Gallery</a>
+            <a href="clubs.html">Clubs</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Club Activities Gallery</h1>
+                <p>
+                    Explore moments from university club fairs, interactive workshops, general meetings, and student-led team projects.
+                </p>
+            </div>
+            <img src="../Images/club-fair-hero.jpg" alt="University Club Fair Activity" class="hero-banner-img">
+        </section>
+
+        <section class="section-box">
+            <div class="filter-bar">
+                <button type="button" class="filter-btn active" data-filter="all">All Activities</button>
+                <button type="button" class="filter-btn" data-filter="fairs">Club Fairs</button>
+                <button type="button" class="filter-btn" data-filter="workshops">Workshops</button>
+                <button type="button" class="filter-btn" data-filter="meetings">Meetings &amp; Planning</button>
+                <button type="button" class="filter-btn" data-filter="teams">Team Projects</button>
+            </div>
+
+            <div class="gallery-grid">
+                <article class="card gallery-card" data-category="fairs">
+                    <img src="../Images/club-fair.jpg" alt="Annual Campus Club Fair and Orientation" class="gallery-img">
+                    <div class="card-body">
+                        <span class="tag">Club Fairs</span>
+                        <h3>Annual Club Fair</h3>
+                        <p>Welcoming new students, displaying robotics prototypes, and sharing club enrollment guides.</p>
+                    </div>
+                </article>
+
+                <article class="card gallery-card" data-category="meetings">
+                    <img src="../Images/club-meeting.jpg" alt="Club general assembly and event planning session" class="gallery-img">
+                    <div class="card-body">
+                        <span class="tag">Meetings &amp; Planning</span>
+                        <h3>General Assembly &amp; Planning</h3>
+                        <p>Members brainstorming agendas, event schedules, and upcoming workshops on the board.</p>
+                    </div>
+                </article>
+
+                <article class="card gallery-card" data-category="workshops">
+                    <img src="../Images/tech-workshop.jpg" alt="Students engaged in hardware and coding lab" class="gallery-img">
+                    <div class="card-body">
+                        <span class="tag">Workshops</span>
+                        <h3>Hands-On Tech Workshop</h3>
+                        <p>Peer-to-peer mentoring session on hardware prototyping and embedded systems.</p>
+                    </div>
+                </article>
+
+                <article class="card gallery-card" data-category="teams">
+                    <img src="../Images/team-prep.jpg" alt="Club committee members organizing materials" class="gallery-img">
+                    <div class="card-body">
+                        <span class="tag">Team Projects</span>
+                        <h3>Committee Preparation</h3>
+                        <p>Core organizing team preparing event badges, promotional brochures, and timeline updates.</p>
+                    </div>
+                </article>
+
+                <article class="card gallery-card" data-category="fairs">
+                    <img src="../Images/recruitment-booth.jpg" alt="Interactive recruitment and orientation booth" class="gallery-img">
+                    <div class="card-body">
+                        <span class="tag">Club Fairs</span>
+                        <h3>Campus Recruitment Drive</h3>
+                        <p>Introducing freshmen to different club departments, learning paths, and hands-on activities.</p>
+                    </div>
+                </article>
+
+                <article class="card gallery-card" data-category="workshops">
+                    <img src="../Images/mentoring-session.jpg" alt="Mentors assisting students in coding workshop" class="gallery-img">
+                    <div class="card-body">
+                        <span class="tag">Workshops</span>
+                        <h3>Coding &amp; Prototyping Lab</h3>
+                        <p>Students collaborating on practical logic exercises, code debugging, and circuits.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightboxModal" aria-hidden="true">
+        <div class="lightbox-box">
+            <button type="button" class="lightbox-close" id="closeLightbox" aria-label="Close preview">&times;</button>
+            <img src="" alt="" id="lightboxImg" class="lightbox-img">
+            <h3 id="lightboxTitle"></h3>
+            <p id="lightboxDesc"></p>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 University Club Portal. All rights reserved.
+    </footer>
+
+    <script src="../JavaScript/Gallery.js"></script>
+</body>
+                                           </html>
+  
