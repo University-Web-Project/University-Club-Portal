@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join us | University Club Portal</title>
+  <meta name="description" content="Apply to join a student club at the University Club Portal. One form, two clubs, and you can change your mind in the first month.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234DA3FF'/%3E%3Cpath d='M16 9l9 4-9 4-9-4 9-4z' fill='%230B1220'/%3E%3Cpath d='M11 17.2v4c0 1.7 2.2 3 5 3s5-1.3 5-3v-4l-5 2.1-5-2.1z' fill='%230B1220'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/JoinUs.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar">
+      <a class="brand" href="Home.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 4 2.5 8.5 12 13l9.5-4.5L12 4Z"/>
+            <path d="M6 10.7V15c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.3"/>
+            <path d="M21.5 8.5v5"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">University Club Portal</span>
+          <span class="brand-sub">Student Affairs</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <nav id="primaryNav" aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Departments.html">Departments</a></li>
+          <li><a href="Activities.html">Activities</a></li>
+          <li><a href="Events.html">Events</a></li>
+          <li><a href="Projects.html">Projects</a></li>
+          <li><a href="Achievements.html">Achievements</a></li>
+          <li><a href="Gallery.html">Gallery</a></li>
+          <li><a href="JoinUs.html" aria-current="page">Join us</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn--small" href="JoinUs.html" aria-current="page">Join us</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="join-hero">
+      <div class="container join-hero-inner">
+
+        <div class="join-hero-copy">
+          <p class="eyebrow">Applications open &middot; Closes 20 Dec</p>
+
+          <h1>Join a club,<span>start this semester.</span></h1>
+
+          <p class="hero-text">One form. You can pick up to two clubs, and you can change your mind in the first month with no questions asked.</p>
+
+          <ul class="hero-checks">
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4 10-10"/></svg>
+              </span>
+              <span>
+                <strong>Free to join</strong>
+                <span>No membership fees for any club on the portal.</span>
+              </span>
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 7.5 12 12l9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg>
+              </span>
+              <span>
+                <strong>Any department</strong>
+                <span>Most clubs take students from every faculty.</span>
+              </span>
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="m9 14 1.8 1.8L14 12.5"/></svg>
+              </span>
+              <span>
+                <strong>Counts on your CV</strong>
+                <span>Active members get a verified participation record.</span>
+              </span>
+            </li>
+          </ul>
+
+          <div class="hero-members">
+            <span class="avatars" aria-hidden="true">
+              <span>NH</span><span>OK</span><span>SF</span><span>MY</span>
+            </span>
+            <p><strong>3,200 students</strong> already members</p>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2>Application form</h2>
+          <p class="form-intro">Takes about three minutes.</p>
+
+          <div class="success" id="successMessage" role="status" hidden>
+            <p class="success-title">Thank you. Your application was sent, and we will contact you soon.</p>
+            <dl class="success-summary" id="successSummary"></dl>
+            <button type="button" class="btn btn--ghost btn--block" id="newApplication">Send another application</button>
+          </div>
+
+          <form id="joinForm" novalidate>
+
+            <div class="form-group full">
+              <label for="fullName">Full name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Your full name" autocomplete="name" aria-describedby="fullNameError">
+              <span class="error" id="fullNameError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group full">
+              <label for="email">University email</label>
+              <input type="email" id="email" name="email" placeholder="name@university.edu" autocomplete="email" aria-describedby="emailError">
+              <span class="error" id="emailError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" placeholder="01012345678" autocomplete="tel" inputmode="numeric" aria-describedby="phoneError">
+              <span class="error" id="phoneError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="universityId">University ID</label>
+              <input type="text" id="universityId" name="universityId" placeholder="Numbers only" inputmode="numeric" aria-describedby="universityIdError">
+              <span class="error" id="universityIdError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="department">Department</label>
+              <select id="department" name="department" required aria-describedby="departmentError">
+                <option value="">Choose a department</option>
+                <option value="software">Software Development</option>
+                <option value="ai">Artificial Intelligence</option>
+                <option value="cyber">Cyber Security</option>
+                <option value="network">Network &amp; Infrastructure</option>
+                <option value="data">Data Science</option>
+                <option value="design">UI/UX Design</option>
+              </select>
+              <span class="error" id="departmentError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="year">Year</label>
+              <select id="year" name="year" required aria-describedby="yearError">
+                <option value="">Choose your year</option>
+                <option value="1">Year 1</option>
+                <option value="2">Year 2</option>
+                <option value="3">Year 3</option>
+                <option value="4">Year 4</option>
+                <option value="5">Year 5</option>
+              </select>
+              <span class="error" id="yearError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="field">Field</label>
+              <select id="field" name="field" required disabled aria-describedby="fieldError">
+                <option value="">Choose a department first</option>
+              </select>
+              <span class="error" id="fieldError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="club">Club you want to join</label>
+              <select id="club" name="club" required disabled aria-describedby="clubError">
+                <option value="">Choose a department first</option>
+              </select>
+              <span class="error" id="clubError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="club2">Second club <span class="optional">(optional)</span></label>
+              <select id="club2" name="club2" disabled aria-describedby="club2Error">
+                <option value="">Choose a department first</option>
+              </select>
+              <span class="error" id="club2Error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="heard">How did you hear about us?</label>
+              <select id="heard" name="heard">
+                <option value="">Choose one</option>
+                <option value="instagram">Instagram</option>
+                <option value="facebook">Facebook</option>
+                <option value="friend">A friend</option>
+                <option value="fair">Club fair</option>
+                <option value="email">University email</option>
+                <option value="other">Somewhere else</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label for="motivation">Why do you want to join?</label>
+              <textarea id="motivation" name="motivation" rows="4" maxlength="300" placeholder="Two or three lines is enough" aria-describedby="motivationError motivationCount"></textarea>
+              <div class="field-footer">
+                <span class="error" id="motivationError" aria-live="polite"></span>
+                <span class="char-count" id="motivationCount" aria-live="polite">0 / 300</span>
+              </div>
+            </div>
+
+            <div class="form-group full">
+              <label class="checkbox" for="agree">
+                <input type="checkbox" id="agree" name="agree" aria-describedby="agreeError">
+                <span>I agree to the club code of conduct and to being contacted about activities.</span>
+              </label>
+              <span class="error" id="agreeError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group full">
+              <button type="submit" class="btn btn--block">
+                Submit application
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </button>
+            </div>
+
+          </form>
+
+          <p class="form-note">You get a reply within five working days.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="steps-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>What happens next</h2>
+            <p class="section-sub">From application to your first activity</p>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Submit the form</h3>
+            <p>You get a confirmation email right away.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Club review</h3>
+            <p>The club board reviews applications within five working days.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Welcome message</h3>
+            <p>You are added to the club group and the member directory.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">4</span>
+            <h3>First activity</h3>
+            <p>You get an invite to the next weekly meetup.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="Home.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 4 2.5 8.5 12 13l9.5-4.5L12 4Z"/>
+              <path d="M6 10.7V15c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.3"/>
+              <path d="M21.5 8.5v5"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">University Club Portal</span>
+            <span class="brand-sub">Student Affairs</span>
+          </span>
+        </a>
+        <p class="footer-about">The official home of student clubs at the university. Discover clubs, events and projects, and join the community.</p>
+        <div class="footer-social" aria-hidden="true">
+          <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-2.8h-2.8V9.4c0-.8.2-1.3 1.4-1.3h1.5V5.6c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.7v1.9H8.1V14h2.4v7h3Z"/></svg></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.4"/><circle cx="16.8" cy="7.2" r="1" fill="currentColor" stroke="none"/></svg></span>
+          <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 9.5H4.6V21H7V9.5Zm-1.2-4a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8ZM20 14.7c0-3-1.6-4.4-3.7-4.4-1.7 0-2.5.9-2.9 1.6V9.5H11c0 .9 0 11.5 0 11.5h2.4v-6.4c0-.4 0-.7.1-1 .2-.6.8-1.3 1.7-1.3 1.2 0 1.7.9 1.7 2.3V21H20v-6.3Z"/></svg></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="m10.5 9.5 5 2.5-5 2.5v-5Z" fill="currentColor" stroke="none"/></svg></span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="About.html">About us</a></li>
+          <li><a href="Departments.html">Departments</a></li>
+          <li><a href="Activities.html">Activities</a></li>
+          <li><a href="Events.html">Events</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Resources</h2>
+        <ul>
+          <li><a href="Projects.html">Projects</a></li>
+          <li><a href="Achievements.html">Achievements</a></li>
+          <li><a href="Gallery.html">Gallery</a></li>
+          <li><a href="JoinUs.html">Join us</a></li>
+          <li><a href="Contact.html">Contact us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <p>Student Activities Building,<br>Main Campus &middot; Giza</p>
+        <p><a href="mailto:clubs@university.edu">clubs@university.edu</a></p>
+        <p>+20 100 000 0000</p>
+        <p>Sun &ndash; Thu, 9:00 &ndash; 16:00</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 University Club Portal &middot; Student Affairs Office</p>
+      <p class="footer-legal">
+        <span>Privacy</span>
+        <span>Terms</span>
+        <span>Accessibility</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="../js/JoinUs.js"></script>
+</body>
+</html>
+
