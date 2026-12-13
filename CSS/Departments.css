@@ -5,6 +5,9 @@
     font-family: var(--primary-font);
     box-sizing: border-box;
 }
+html{
+    scroll-behavior: smooth;
+}
 body{
     background-color: var(--main-background);
     color: white;
@@ -89,17 +92,31 @@ a:active{
     font-weight: var(--weight-extrabold);
     border: none;
 }
-.card-btn:not(.disabled-btn){
+.card-btn:not(.disabled-btn):not(.secondary-btn){
     background-color: var(--primary-btn-bg);
     color: var(--primary-btn-color);
     cursor: pointer;
 }
-.card-btn:not(.disabled-btn):hover{
+.card-btn:not(.disabled-btn):not(.secondary-btn):hover{
     background-color: var(--hover-btn-st);
+}
+.card-btn:not(.disabled-btn):active{
+    background-color: #83bfff !important;
 }
 .disabled-btn{
     background-color: var(--disabled-btn-st);
     cursor:not-allowed;
+}
+.secondary-btn{
+    background-color: var(--secondary-btn-bg);
+    color: var(--secondary-btn-color);
+    border: var(--secondary-btn-border);
+    padding: calc(var(--small-btn-padding) - 2px);
+    cursor: pointer;
+}
+.secondary-btn:hover{
+    background-color: var(--secondary-btn-color);
+    color: white;
 }
 /*text*/
 .page-heading{
@@ -127,6 +144,10 @@ a:active{
     line-height: var(--line-height-small-text);
     letter-spacing: var(--letter-spacing-small);
     color: var(--text-secondary);
+}
+.muted-text{
+    color: var(--muted-text);
+    font-size: var(--caption-fs);
 }
 /*cards*/
 .card{
