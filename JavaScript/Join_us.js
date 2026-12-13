@@ -1,17 +1,21 @@
-/* ==========================================================
+/* ============================================================
    JoinUs.js
-   1. Department, field and club lists
-   2. Character counter
-   3. Draft saved in the browser
-   4. Validation
-   5. Sending the form
-   ========================================================== */
+   1. Fills the Field, Club and Second club lists from the chosen
+      department
+   2. Counts the characters in the motivation box
+   3. Saves the draft while the user types, so a refresh does not
+      lose it
+   4. Validates the form and writes the messages into the .error
+      spans
+   5. Shows the confirmation with a short summary of the
+      application
+   6. The mobile menu
+   ============================================================ */
 
-/* ---------- 1. Department, field and club lists ---------- */
-
-/* Each department has its own fields and clubs.
-   Add a new department here and the three lists update by themselves. */
-const departments = {
+/* Each department holds the fields and the clubs that belong to
+   it. Add a new department here and the selects update by
+   themselves. */
+const DEPARTMENTS = {
   software: {
     fields: ['Web Development', 'Mobile Development', 'Backend & APIs', 'Game Development'],
     clubs: ['Tech Innovators', 'Open Source Club', 'Competitive Programming']
@@ -38,6 +42,9 @@ const departments = {
   }
 };
 
+const DRAFT_KEY = 'joinUsDraft';
+const MOTIVATION_LIMIT = 300;
+
 const form = document.getElementById('joinForm');
 const departmentSelect = document.getElementById('department');
 const fieldSelect = document.getElementById('field');
@@ -48,46 +55,43 @@ const motivationCount = document.getElementById('motivationCount');
 const successMessage = document.getElementById('successMessage');
 const successSummary = document.getElementById('successSummary');
 
-const DRAFT_KEY = 'joinUsDraft';
-const MOTIVATION_LIMIT = 300;
+/* ---------- 1. Dependent selects ---------- */
 
-/* Put a list of options inside a select, after the grey first line. */
-function fillSelect(select, firstLine, options) {
+function fillSelect(select, placeholder, options) {
   select.innerHTML = '';
 
   const first = document.createElement('option');
   first.value = '';
-  first.textContent = firstLine;
+  first.textContent = placeholder;
   select.appendChild(first);
 
-  options.forEach(function (text) {
-    const option = document.createElement('option');
-    option.value = text.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-    option.textContent = text;
-    select.appendChild(option);
+  options.forEach(function (option) {
+    const item = document.createElement('option');
+    item.value = option.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    item.textContent = option;
+    select.appendChild(item);
   });
 }
 
-/* Empty a select and disable it again. */
-function lockSelect(select, firstLine) {
-  fillSelect(select, firstLine, []);
+function resetDependentSelect(select, placeholder) {
+  fillSelect(select, placeholder, []);
   select.disabled = true;
+  select.value = '';
 }
 
-/* Fill field, club and second club from the chosen department. */
-function updateLists(keepOldValues) {
-  const department = departments[departmentSelect.value];
+function fillFromDepartment(departmentKey, keepValues) {
+  const department = DEPARTMENTS[departmentKey];
 
   if (!department) {
-    lockSelect(fieldSelect, 'Choose a department first');
-    lockSelect(clubSelect, 'Choose a department first');
-    lockSelect(club2Select, 'Choose a department first');
+    resetDependentSelect(fieldSelect, 'Choose dept. first');
+    resetDependentSelect(clubSelect, 'Choose dept. first');
+    resetDependentSelect(club2Select, 'Choose dept. first');
     return;
   }
 
-  const oldField = keepOldValues ? fieldSelect.value : '';
-  const oldClub = keepOldValues ? clubSelect.value : '';
-  const oldClub2 = keepOldValues ? club2Select.value : '';
+  const fieldValue = keepValues ? fieldSelect.value : '';
+  const clubValue = keepValues ? clubSelect.value : '';
+  const club2Value = keepValues ? club2Select.value : '';
 
   fillSelect(fieldSelect, 'Choose a field', department.fields);
   fillSelect(clubSelect, 'Choose a club', department.clubs);
@@ -97,13 +101,13 @@ function updateLists(keepOldValues) {
   clubSelect.disabled = false;
   club2Select.disabled = false;
 
-  fieldSelect.value = oldField;
-  clubSelect.value = oldClub;
-  club2Select.value = oldClub2;
+  fieldSelect.value = fieldValue;
+  clubSelect.value = clubValue;
+  club2Select.value = club2Value;
 }
 
 departmentSelect.addEventListener('change', function () {
-  updateLists(false);
+  fillFromDepartment(departmentSelect.value, false);
   saveDraft();
 });
 
@@ -119,13 +123,15 @@ motivationInput.addEventListener('input', updateCounter);
 
 /* ---------- 3. Draft saved in the browser ---------- */
 
-/* Every field is saved in localStorage while the user types,
-   so a refresh does not lose the form. */
 function saveDraft() {
   const draft = {};
 
   form.querySelectorAll('input, select, textarea').forEach(function (input) {
-    draft[input.id] = input.type === 'checkbox' ? input.checked : input.value;
+    if (input.type === 'checkbox') {
+      draft[input.id] = input.checked;
+    } else {
+      draft[input.id] = input.value;
+    }
   });
 
   try {
@@ -136,10 +142,10 @@ function saveDraft() {
 }
 
 function restoreDraft() {
-  let draft = null;
+  let draft;
 
   try {
-    draft = JSON.parse(localStorage.getItem(DRAFT_KEY));
+    draft = JSON.parse(localStorage.getItem(DRAFT_KEY) || 'null');
   } catch (error) {
     draft = null;
   }
@@ -157,8 +163,8 @@ function restoreDraft() {
     }
   });
 
-  /* The lists are built from the department, so fill them again. */
-  updateLists(true);
+  /* The dependent selects are rebuilt from the department, then refilled. */
+  fillFromDepartment(departmentSelect.value, true);
   updateCounter();
 }
 
@@ -166,67 +172,58 @@ function clearDraft() {
   try {
     localStorage.removeItem(DRAFT_KEY);
   } catch (error) {
-    /* Nothing to remove. */
+    /* Nothing to do. */
   }
 }
 
 /* ---------- 4. Validation ---------- */
 
-/* One rule per field. Each rule returns an error message,
-   or an empty string when the value is fine. */
-const rules = {
+/* Every rule returns an error message, or '' when the value is fine. */
+const RULES = {
   fullName: function (value) {
-    if (value === '') return 'Please write your full name.';
+    if (!value) return 'Please write your full name.';
     if (value.length < 3) return 'Your name looks too short.';
     if (!/^[\p{L}\s'.-]+$/u.test(value)) return 'Use letters only.';
     return '';
   },
 
   email: function (value) {
-    if (value === '') return 'Please write your email.';
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value)) {
-      return 'That email does not look right.';
-    }
+    if (!value) return 'Please write your email.';
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value)) return 'That email does not look right.';
     return '';
   },
 
   phone: function (value) {
-    if (value === '') return 'Please write your phone number.';
-    if (!/^01[0-9]{9}$/.test(value)) {
-      return 'Write 11 digits starting with 01.';
-    }
+    if (!value) return 'Please write your phone number.';
+    if (!/^01[0-9]{9}$/.test(value)) return 'Write 11 digits starting with 01.';
     return '';
   },
 
   universityId: function (value) {
-    if (value === '') return 'Please write your university ID.';
-    if (!/^[0-9]{4,12}$/.test(value)) {
-      return 'Numbers only, 4 to 12 digits.';
-    }
+    if (!value) return 'Please write your university ID.';
+    if (!/^[0-9]{4,12}$/.test(value)) return 'Numbers only, 4 to 12 digits.';
     return '';
   },
 
   department: function (value) {
-    return value === '' ? 'Please choose a department.' : '';
+    return value ? '' : 'Please choose a department.';
   },
 
   year: function (value) {
-    return value === '' ? 'Please choose your year.' : '';
+    return value ? '' : 'Please choose your year.';
   },
 
   field: function (value) {
-    return value === '' ? 'Please choose a field.' : '';
+    return value ? '' : 'Please choose a field.';
   },
 
   club: function (value) {
-    return value === '' ? 'Please choose a club.' : '';
+    return value ? '' : 'Please choose a club.';
   },
 
   motivation: function (value) {
-    if (value === '') return 'Please tell us why you want to join.';
-    if (value.length < 20) {
-      return 'A couple of sentences is enough, at least 20 characters.';
-    }
+    if (!value) return 'Please tell us why you want to join.';
+    if (value.length < 20) return 'A couple of sentences is enough, at least 20 characters.';
     return '';
   },
 
@@ -235,74 +232,65 @@ const rules = {
   }
 };
 
-/* Write the message under one field and colour the field red. */
-function checkField(input) {
-  const rule = rules[input.id];
+function showError(input, message) {
+  const group = input.closest('.form-group');
+  const errorSpan = document.getElementById(input.id + 'Error');
+
+  if (errorSpan) errorSpan.textContent = message;
+  if (group) group.classList.toggle('invalid', Boolean(message));
+}
+
+function validateField(input) {
+  const rule = RULES[input.id];
   if (!rule) return true;
 
   const message = rule(input.value.trim(), input);
-  const errorSpan = document.getElementById(input.id + 'Error');
-  const group = input.closest('.form-group');
-
-  if (errorSpan) errorSpan.textContent = message;
-  if (group) group.classList.toggle('invalid', message !== '');
-
-  input.setAttribute('aria-invalid', message !== '' ? 'true' : 'false');
-
+  showError(input, message);
   return message === '';
 }
 
-function checkForm() {
+function validateForm() {
   let isValid = true;
 
   form.querySelectorAll('input, select, textarea').forEach(function (input) {
-    if (!checkField(input)) isValid = false;
+    if (!validateField(input)) isValid = false;
   });
 
   return isValid;
 }
 
-/* Check a field again only after it was flagged once,
-   so we do not shout at someone who is still typing. */
-function recheck(event) {
+/* Re-check a field as soon as the user fixes it, but only after it has
+   been flagged once, so we never shout at someone still typing. */
+function revalidate(event) {
   const group = event.target.closest('.form-group');
-  if (group && group.classList.contains('invalid')) {
-    checkField(event.target);
-  }
+  if (group && group.classList.contains('invalid')) validateField(event.target);
 }
 
 form.addEventListener('input', function (event) {
-  recheck(event);
+  revalidate(event);
   updateCounter();
   saveDraft();
 });
 
 form.addEventListener('change', function (event) {
-  recheck(event);
+  revalidate(event);
   saveDraft();
 });
 
-/* ---------- 5. Sending the form ---------- */
+/* ---------- 5. Submit ---------- */
 
-/* The text of the chosen option, not its value. */
-function chosenText(select) {
-  return select.options[select.selectedIndex]
-    ? select.options[select.selectedIndex].textContent
-    : '';
+function textOf(select) {
+  return select.options[select.selectedIndex] ? select.options[select.selectedIndex].textContent : '';
 }
 
-function showSummary(application) {
+function renderSummary(application) {
   successSummary.innerHTML = '';
 
   const rows = [
     ['Name', application.fullName],
     ['Department', application.department],
-    [
-      'Clubs',
-      application.club2
-        ? application.club + ' and ' + application.club2
-        : application.club
-    ],
+    ['Field', application.field],
+    ['Clubs', application.club2 ? application.club + ' and ' + application.club2 : application.club],
     ['Reply to', application.email]
   ];
 
@@ -320,61 +308,88 @@ function showSummary(application) {
 
 form.addEventListener('submit', function (event) {
   event.preventDefault();
-  successMessage.hidden = true;
 
-  if (!checkForm()) {
-    const firstInvalid = form.querySelector(
-      '.form-group.invalid input, ' +
-      '.form-group.invalid select, ' +
-      '.form-group.invalid textarea'
-    );
-
+  if (!validateForm()) {
+    const firstInvalid = form.querySelector('.form-group.invalid input, .form-group.invalid select, .form-group.invalid textarea');
     if (firstInvalid) firstInvalid.focus();
     return;
   }
 
-  /* No backend yet: nothing leaves the browser.
-     When you add one, send this object with fetch(). */
+  /* No backend yet: nothing leaves the browser. When you add one,
+     replace this object with a fetch() call to your API. */
   const application = {
     fullName: form.fullName.value.trim(),
     email: form.email.value.trim(),
     phone: form.phone.value.trim(),
     universityId: form.universityId.value.trim(),
-    department: chosenText(departmentSelect),
-    year: chosenText(document.getElementById('year')),
-    field: chosenText(fieldSelect),
-    club: chosenText(clubSelect),
-    club2: club2Select.value === '' ? '' : chosenText(club2Select),
-    heard: chosenText(document.getElementById('heard')),
+    department: textOf(departmentSelect),
+    year: textOf(document.getElementById('year')),
+    field: textOf(fieldSelect),
+    club: textOf(clubSelect),
+    club2: club2Select.value ? textOf(club2Select) : '',
+    heard: textOf(document.getElementById('heard')),
     motivation: motivationInput.value.trim()
   };
 
-  showSummary(application);
+  console.log('Application ready to send:', application);
+
+  renderSummary(application);
 
   form.reset();
-  lockSelect(fieldSelect, 'Choose a department first');
-  lockSelect(clubSelect, 'Choose a department first');
-  lockSelect(club2Select, 'Choose a department first');
+  resetDependentSelect(fieldSelect, 'Choose dept. first');
+  resetDependentSelect(clubSelect, 'Choose dept. first');
+  resetDependentSelect(club2Select, 'Choose dept. first');
   clearDraft();
   updateCounter();
 
   form.querySelectorAll('.form-group.invalid').forEach(function (group) {
     group.classList.remove('invalid');
   });
-
   form.querySelectorAll('.error').forEach(function (span) {
     span.textContent = '';
   });
 
-  form.querySelectorAll('[aria-invalid]').forEach(function (input) {
-    input.removeAttribute('aria-invalid');
-  });
-
+  form.hidden = true;
   successMessage.hidden = false;
   successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
 });
+
+/* "Send another application" puts an empty form back on the page. */
+document.getElementById('newApplication').addEventListener('click', function () {
+  successMessage.hidden = true;
+  form.hidden = false;
+  form.fullName.focus();
+});
+
+/* ---------- 6. The mobile menu ---------- */
+
+const header = document.getElementById('siteHeader');
+const navToggle = document.getElementById('navToggle');
+
+if (header && navToggle) {
+  /* The stylesheet only collapses the menu once this class is on,
+     so the links stay usable if the script never runs. */
+  header.classList.add('nav-ready');
+  navToggle.hidden = false;
+
+  navToggle.addEventListener('click', function () {
+    const isOpen = header.classList.toggle('nav-open');
+    navToggle.setAttribute('aria-expanded', String(isOpen));
+    navToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+  });
+
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape' && header.classList.contains('nav-open')) {
+      header.classList.remove('nav-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.setAttribute('aria-label', 'Open menu');
+      navToggle.focus();
+    }
+  });
+}
 
 /* ---------- Start ---------- */
 
 restoreDraft();
 updateCounter();
+

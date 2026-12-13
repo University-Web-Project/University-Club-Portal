@@ -2,50 +2,90 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Achievements | University Club Portal</title>
+  <meta name="description" content="Awards, competition wins and honours earned by the clubs and student teams of the University Club Portal.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234DA3FF'/%3E%3Cpath d='M16 9l9 4-9 4-9-4 9-4z' fill='%230B1220'/%3E%3Cpath d='M11 17.2v4c0 1.7 2.2 3 5 3s5-1.3 5-3v-4l-5 2.1-5-2.1z' fill='%230B1220'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="../css/variables.css">
   <link rel="stylesheet" href="../css/Achievements.css">
 </head>
 <body>
 
-  <nav class="navbar">
-    <a href="Home.html" class="logo">University Club</a>
-    <ul class="nav-links">
-      <li><a href="Home.html">Home</a></li>
-      <li><a href="About.html">About us</a></li>
-      <li><a href="Departments.html">Departments</a></li>
-      <li><a href="Activities.html">Activities</a></li>
-      <li><a href="Events.html">Events</a></li>
-      <li><a href="Projects.html">Projects</a></li>
-      <li><a href="Achievements.html" class="active">Achievements</a></li>
-      <li><a href="Gallery.html">Gallery</a></li>
-      <li><a href="JoinUs.html">Join us</a></li>
-      <li><a href="Contact.html">Contact us</a></li>
-    </ul>
-    <a href="#" class="btn">Sign in</a>
-  </nav>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="page-header">
-    <div class="container page-header-inner">
-      <div class="page-header-text">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <ol>
-            <li><a href="Home.html">Home</a></li>
-            <li><span aria-current="page">Achievements</span></li>
-          </ol>
-        </nav>
-        <h1>Achievements</h1>
-        <p>Awards, competition wins and honours earned by our clubs and student teams.</p>
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar">
+      <a class="brand" href="Home.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 4 2.5 8.5 12 13l9.5-4.5L12 4Z"/>
+            <path d="M6 10.7V15c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.3"/>
+            <path d="M21.5 8.5v5"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">University Club Portal</span>
+          <span class="brand-sub">Student Affairs</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <nav id="primaryNav" aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Departments.html">Departments</a></li>
+          <li><a href="Activities.html">Activities</a></li>
+          <li><a href="Events.html">Events</a></li>
+          <li><a href="Projects.html">Projects</a></li>
+          <li><a href="Achievements.html" aria-current="page">Achievements</a></li>
+          <li><a href="Gallery.html">Gallery</a></li>
+          <li><a href="JoinUs.html">Join us</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn--small" href="JoinUs.html">Join us</a>
       </div>
-      <p class="award-pill" id="awardPill">14 awards since 2021</p>
     </div>
   </header>
+
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="Home.html">Home</a></li>
+          <li><span aria-current="page">Achievements</span></li>
+        </ol>
+      </nav>
+
+      <div class="page-header-row">
+        <div>
+          <h1>Achievements</h1>
+          <p class="page-sub">Awards, competition wins and honours earned by our clubs and student teams.</p>
+        </div>
+        <p class="award-pill" id="awardPill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 4h8v5a4 4 0 0 1-8 0V4Z"/>
+            <path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/>
+            <path d="M12 13v4M10 17h4l1 3H9l1-3Z"/>
+          </svg>
+          <span id="awardPillText">27 awards since 2018</span>
+        </p>
+      </div>
+    </div>
+  </section>
 
   <section class="stats" aria-label="Achievements at a glance">
     <div class="container stats-inner">
       <div class="stat">
-        <span class="stat-value" id="statTotal">14</span>
+        <span class="stat-value" id="statTotal">27</span>
         <span class="stat-label">Total awards</span>
       </div>
       <div class="stat">
@@ -57,60 +97,59 @@
         <span class="stat-label">International</span>
       </div>
       <div class="stat">
-        <span class="stat-value" id="statHackathon">5</span>
+        <span class="stat-value" id="statHackathon">14</span>
         <span class="stat-label">Hackathon wins</span>
       </div>
     </div>
   </section>
 
-  <main class="container">
+  <main class="container" id="main">
 
     <section class="page-section" aria-labelledby="highlightedTitle">
       <div class="section-head">
-        <div class="section-head-text">
+        <div>
           <h2 id="highlightedTitle">Highlighted achievements</h2>
           <p class="section-sub">The four wins our students talk about most</p>
         </div>
-        <a class="section-link" href="#honours">All achievements <span aria-hidden="true">&rarr;</span></a>
+        <a class="section-link" href="#honours">
+          All achievements
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6"/>
+          </svg>
+        </a>
       </div>
+
       <ul class="award-grid" id="highlightedList"></ul>
     </section>
 
     <section class="page-section" id="honours" aria-labelledby="honoursTitle">
       <div class="section-head">
-        <div class="section-head-text">
+        <div>
           <h2 id="honoursTitle">Honours list</h2>
           <p class="section-sub">Every result recorded by the student affairs office</p>
         </div>
       </div>
 
-      <form class="filter-bar" id="filterBar" role="search" aria-label="Search and filter achievements">
-        <div class="field">
-          <label for="searchInput">Search</label>
+      <div class="filter-bar">
+        <div class="chips" id="categoryChips" role="group" aria-label="Filter achievements by category"></div>
+
+        <div class="search-field">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5"/>
+            <path d="m16 16 4 4"/>
+          </svg>
+          <label class="visually-hidden" for="searchInput">Search achievements</label>
           <input type="search" id="searchInput" name="search" placeholder="Club, competition or keyword" autocomplete="off">
         </div>
-        <div class="field">
-          <label for="categorySelect">Category</label>
-          <select id="categorySelect" name="category">
-            <option value="">All categories</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="yearSelect">Year</label>
-          <select id="yearSelect" name="year">
-            <option value="">All years</option>
-          </select>
-        </div>
-        <button type="button" class="btn btn--ghost" id="clearFilters">Clear filters</button>
-      </form>
+      </div>
 
-      <p class="results-count" id="resultsCount" role="status" aria-live="polite"></p>
+      <p class="results-count" id="resultsCount" role="status" aria-live="polite">Showing 27 of 27 achievements</p>
 
       <ul class="honours-list" id="honoursList"></ul>
 
       <div class="empty-state" id="emptyState" hidden>
-        <p>No achievements match these filters.</p>
-        <button type="button" class="btn btn--ghost" id="emptyReset">Show every achievement</button>
+        <p>No achievements match this filter.</p>
+        <button type="button" class="btn btn--ghost btn--small" id="emptyReset">Show every achievement</button>
       </div>
     </section>
 
@@ -119,33 +158,80 @@
         <h2>Compete with us</h2>
         <p>Team registrations for the spring competitions close in February.</p>
       </div>
-      <a class="btn" href="Activities.html">See open competitions <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn" href="Activities.html">
+        See open competitions
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 6l6 6-6 6"/>
+        </svg>
+      </a>
     </section>
 
   </main>
 
-  <footer class="footer">
-    <div class="footer-col">
-      <h4>Quick links</h4>
-      <a href="Home.html">Home</a>
-      <a href="About.html">About us</a>
-      <a href="Events.html">Events</a>
-      <a href="Departments.html">Departments</a>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="Home.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 4 2.5 8.5 12 13l9.5-4.5L12 4Z"/>
+              <path d="M6 10.7V15c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.3"/>
+              <path d="M21.5 8.5v5"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">University Club Portal</span>
+            <span class="brand-sub">Student Affairs</span>
+          </span>
+        </a>
+        <p class="footer-about">The official home of student clubs at the university. Discover clubs, events and projects, and join the community.</p>
+        <div class="footer-social" aria-hidden="true">
+          <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-2.8h-2.8V9.4c0-.8.2-1.3 1.4-1.3h1.5V5.6c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.7v1.9H8.1V14h2.4v7h3Z"/></svg></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.4"/><circle cx="16.8" cy="7.2" r="1" fill="currentColor" stroke="none"/></svg></span>
+          <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 9.5H4.6V21H7V9.5Zm-1.2-4a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8ZM20 14.7c0-3-1.6-4.4-3.7-4.4-1.7 0-2.5.9-2.9 1.6V9.5H11c0 .9 0 11.5 0 11.5h2.4v-6.4c0-.4 0-.7.1-1 .2-.6.8-1.3 1.7-1.3 1.2 0 1.7.9 1.7 2.3V21H20v-6.3Z"/></svg></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="m10.5 9.5 5 2.5-5 2.5v-5Z" fill="currentColor" stroke="none"/></svg></span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="About.html">About us</a></li>
+          <li><a href="Departments.html">Departments</a></li>
+          <li><a href="Activities.html">Activities</a></li>
+          <li><a href="Events.html">Events</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Resources</h2>
+        <ul>
+          <li><a href="Projects.html">Projects</a></li>
+          <li><a href="Achievements.html">Achievements</a></li>
+          <li><a href="Gallery.html">Gallery</a></li>
+          <li><a href="JoinUs.html">Join us</a></li>
+          <li><a href="Contact.html">Contact us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <p>Student Activities Building,<br>Main Campus &middot; Giza</p>
+        <p><a href="mailto:clubs@university.edu">clubs@university.edu</a></p>
+        <p>+20 100 000 0000</p>
+        <p>Sun &ndash; Thu, 9:00 &ndash; 16:00</p>
+      </div>
     </div>
-    <div class="footer-col">
-      <h4>Contact us</h4>
-      <p>Email: club@university.edu</p>
-      <p>Phone: 000 000 0000</p>
-      <p>Location: Borg El Arab</p>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 University Club Portal &middot; Student Affairs Office</p>
+      <p class="footer-legal">
+        <span>Privacy</span>
+        <span>Terms</span>
+        <span>Accessibility</span>
+      </p>
     </div>
-    <div class="footer-col">
-      <h4>Follow us</h4>
-      <a href="#">Facebook</a>
-      <a href="#">Instagram</a>
-      <a href="#">LinkedIn</a>
-      <a href="#">YouTube</a>
-    </div>
-    <p class="copyright">&copy; 2026 University Club Portal | Privacy policy | Terms &amp; conditions</p>
   </footer>
 
   <script src="../js/Achievements.js"></script>
