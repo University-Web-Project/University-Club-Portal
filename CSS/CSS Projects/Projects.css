@@ -7,6 +7,7 @@
   --background-color: #0B1220;
   --badge-primary-bg: #102B49;
   --text-primary: #F3F7FC;
+  --link-color-nav: #e3e3e3;
   --link-color: #4DA3FF;
   --primary-hover: #2F8FEA;
   --border: #26364D;
@@ -14,7 +15,6 @@
 }
 body {
   font-family: "Manrope", sans-serif;
-  margin: 30px;
   background-color: var(--background-color);
   color: #F3F7FC;
   line-height: 1.6;
@@ -55,9 +55,12 @@ body {
   list-style:  none;
 }
 .header .container ul li a{
-  color: var(--link-color);
+  color: var(--link-color-nav);
   text-decoration: none;
   font-size: 15px;
+}
+.header .container ul li .projectLink{
+  color: var(--link-color);
 }
 .header .container ul li a:hover{
   color: var(--primary-hover);
@@ -128,7 +131,7 @@ body {
   margin: 40px 20px;
   padding: 20px 0;
   height: 100px;
-  border: var(----text-primary) solid 1px;
+  border: var(--text-primary) solid 1px;
   background:linear-gradient(90deg, rgba(77,163,255,.3)0%,var(--background-color-card)50%,rgba(77,163,255,.3)100%);
   border-radius: 20px;
 }
@@ -136,7 +139,7 @@ body {
   transform: translateX(25px);
 }
 .app-btn .text p{
-  color: var(----text-primary);
+  color: var(--text-primary);
 }
 .app-btn a{
   background-color: var(--link-color);
