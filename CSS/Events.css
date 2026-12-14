@@ -105,7 +105,7 @@ main > section::after{
 .card-content{
     padding: 10px 30px;
     display: grid;
-    grid-template-rows: 160px 1fr 50px;
+    grid-template-rows: 160px 120px 50px;
 }
 .card-content p{
     margin: 0;
@@ -169,6 +169,15 @@ aside h3, aside li{
 }
 input{
     width: 10px;
+}
+
+.information{
+    background-color: var(--badge-info-bg);
+    border: var(--badge-info-border);
+    font-weight: var(--badge-fw);
+    line-height: var(--badge-lh);
+    padding: var(--badge-p);
+    border-radius: 10px;
 }
 @media(max-width: 1023px){
     .page-heading{

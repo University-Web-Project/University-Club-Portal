@@ -154,15 +154,16 @@ export let cardsContent = {
         image : '/Images/Events/nexusNight.png',
         title : 'NEXUS Orientation Night 2026',
         des : 'The season opener let departments pitch what they built, and the club mood filled two floors.',
-
+        
         eventInfo : {
             date : 'Sep 24, 2026',
             category : 'All departments'
         },
-
+        
         neutBadge : 'Seminar',
         eventInformation : '210 students attended and 74 signed up the same night.',
-
+        
+        errBadge : 'Ended',
         details : 'View Recap'
     },
 
@@ -175,10 +176,11 @@ export let cardsContent = {
             date : 'Oct 15, 2026',
             category : 'Software'
         },
-
+        
         neutBadge : 'Workshop',
         eventInformation : '62 students shipped their first pull request.',
-
+        
+        errBadge : 'Ended',
         details : 'View Recap'
     },
 
@@ -195,6 +197,7 @@ export let cardsContent = {
         neutBadge : 'Hackathon',
         eventInformation : '48 students built and demoed 12 projects.',
 
+        errBadge : 'Ended',
         details : 'View Recap'
     }
 };

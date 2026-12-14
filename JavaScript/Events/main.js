@@ -257,6 +257,7 @@ document.addEventListener("DOMContentLoaded", () => {
             let date = card.querySelector('.date-p');
             let category = card.querySelector('.category-p');
             let neutBadge = card.querySelector('.neut-badge');
+            let errBadge = card.querySelector('.err-badge');
             let information = card.querySelector('.information');
             let details = card.querySelector('.details');
             
@@ -268,6 +269,7 @@ document.addEventListener("DOMContentLoaded", () => {
             date.textContent = cardsContent.nexusOrientationNight2026.eventInfo.date;
             category.textContent = cardsContent.nexusOrientationNight2026.eventInfo.category;
             neutBadge.textContent = cardsContent.nexusOrientationNight2026.neutBadge;
+            errBadge.textContent = cardsContent.nexusOrientationNight2026.errBadge;
             information.textContent = cardsContent.nexusOrientationNight2026.eventInformation;
             details.textContent = cardsContent.nexusOrientationNight2026.details;
         });
@@ -279,6 +281,7 @@ document.addEventListener("DOMContentLoaded", () => {
             let date = card.querySelector('.date-p');
             let category = card.querySelector('.category-p');
             let neutBadge = card.querySelector('.neut-badge');
+            let errBadge = card.querySelector('.err-badge');
             let information = card.querySelector('.information');
             let details = card.querySelector('.details');
             
@@ -290,6 +293,7 @@ document.addEventListener("DOMContentLoaded", () => {
             date.textContent = cardsContent.gitAndGitHubPullRequest.eventInfo.date;
             category.textContent = cardsContent.gitAndGitHubPullRequest.eventInfo.category;
             neutBadge.textContent = cardsContent.gitAndGitHubPullRequest.neutBadge;
+            errBadge.textContent = cardsContent.nexusOrientationNight2026.errBadge;
             information.textContent = cardsContent.gitAndGitHubPullRequest.eventInformation;
             details.textContent = cardsContent.gitAndGitHubPullRequest.details;
         });
@@ -301,6 +305,7 @@ document.addEventListener("DOMContentLoaded", () => {
             let date = card.querySelector('.date-p');
             let category = card.querySelector('.category-p');
             let neutBadge = card.querySelector('.neut-badge');
+            let errBadge = card.querySelector('.err-badge');
             let information = card.querySelector('.information');
             let details = card.querySelector('.details');
             
@@ -312,6 +317,7 @@ document.addEventListener("DOMContentLoaded", () => {
             date.textContent = cardsContent.campusHackDayAutumnEdition.eventInfo.date;
             category.textContent = cardsContent.campusHackDayAutumnEdition.eventInfo.category;
             neutBadge.textContent = cardsContent.campusHackDayAutumnEdition.neutBadge;
+            errBadge.textContent = cardsContent.nexusOrientationNight2026.errBadge;
             information.textContent = cardsContent.campusHackDayAutumnEdition.eventInformation;
             details.textContent = cardsContent.campusHackDayAutumnEdition.details;
         });
