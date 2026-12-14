@@ -115,7 +115,7 @@ export let cardsContent = {
     },
 
     campusAppDesignChallenge : {
-        image : 'Images/Events/campusApp.png',
+        image : '/Images/Events/campusApp.png',
         title : 'Campus App Design Challenge',
         des : 'A one-week design sprint on a real campus issue.',
 
@@ -133,7 +133,7 @@ export let cardsContent = {
     },
 
     cloudAndContainersSeminar : {
-        image : 'Images/Events/cloud.png',
+        image : '/Images/Events/cloud.png',
         title : 'Cloud & Containers Seminar',
         des : 'Docker, deployment and the cloud bill nobody warns you about.',
 

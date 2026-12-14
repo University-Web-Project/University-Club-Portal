@@ -41,17 +41,17 @@ document.addEventListener("DOMContentLoaded", () => {
         
         //All Events
         //Upcoming Events
-        introToReact.forEach(() => {
-            let image = document.querySelector('.introToReact-image');
-            let title = document.querySelector('.introToReact h3');
-            let des = document.querySelector('.introToReact p');
-            let date = document.querySelector('.introToReact .date-p');
-            let time = document.querySelector('.introToReact .time-p');
-            let location = document.querySelector('.introToReact .location-p');
-            let category = document.querySelector('.introToReact .category-p');
-            let neutBadge = document.querySelector('.introToReact .neut-badge');
-            let successBadge = document.querySelector('.introToReact .success-badge');
-            let details = document.querySelector('.introToReact .details');
+        introToReact.forEach((card) => {
+            let image = card.querySelector('.introToReact-image');
+            let title = card.querySelector('h3');
+            let des = card.querySelector('p');
+            let date = card.querySelector('.date-p');
+            let time = card.querySelector('.time-p');
+            let location = card.querySelector('.location-p');
+            let category = card.querySelector('.category-p');
+            let neutBadge = card.querySelector('.neut-badge');
+            let successBadge = card.querySelector('.success-badge');
+            let details = card.querySelector('.details');
 
             image.style.background = `url("${cardsContent.introToReact.image}")`;
             image.style.backgroundRepeat = 'no-repeat';
@@ -67,17 +67,17 @@ document.addEventListener("DOMContentLoaded", () => {
             details.textContent = cardsContent.introToReact.details;
         });
 
-        securingTheEdge.forEach(() => {
-            let image = document.querySelector('.security-the-edge-img');
-            let title = document.querySelector('.securingTheEdge h3');
-            let des = document.querySelector('.securingTheEdge p');
-            let date = document.querySelector('.securingTheEdge .date-p');
-            let time = document.querySelector('.securingTheEdge .time-p');
-            let location = document.querySelector('.securingTheEdge .location-p');
-            let category = document.querySelector('.securingTheEdge .category-p');
-            let neutBadge = document.querySelector('.securingTheEdge .neut-badge');
-            let successBadge = document.querySelector('.securingTheEdge .success-badge');
-            let details = document.querySelector('.securingTheEdge .details');
+        securingTheEdge.forEach((card) => {
+            let image = card.querySelector('.security-the-edge-img');
+            let title = card.querySelector('h3');
+            let des = card.querySelector('p');
+            let date = card.querySelector('.date-p');
+            let time = card.querySelector('.time-p');
+            let location = card.querySelector('.location-p');
+            let category = card.querySelector('.category-p');
+            let neutBadge = card.querySelector('.neut-badge');
+            let successBadge = card.querySelector('.success-badge');
+            let details = card.querySelector('.details');
 
             image.style.background = `url("${cardsContent.securingTheEdge.image}")`;
             image.style.backgroundRepeat = 'no-repeat';
@@ -93,17 +93,17 @@ document.addEventListener("DOMContentLoaded", () => {
             details.textContent = cardsContent.securingTheEdge.details;
         });
 
-        dataStorytellingWithPython.forEach(() => {
-            let image = document.querySelector('.data-storytelling-img');
-            let title = document.querySelector('.dataStorytellingWithPython h3');
-            let des = document.querySelector('.dataStorytellingWithPython p');
-            let date = document.querySelector('.dataStorytellingWithPython .date-p');
-            let time = document.querySelector('.dataStorytellingWithPython .time-p');
-            let location = document.querySelector('.dataStorytellingWithPython .location-p');
-            let category = document.querySelector('.dataStorytellingWithPython .category-p');
-            let neutBadge = document.querySelector('.dataStorytellingWithPython .neut-badge');
-            let successBadge = document.querySelector('.dataStorytellingWithPython .success-badge');
-            let details = document.querySelector('.dataStorytellingWithPython .details');
+        dataStorytellingWithPython.forEach((card) => {
+            let image = card.querySelector('.data-storytelling-img');
+            let title = card.querySelector('h3');
+            let des = card.querySelector('p');
+            let date = card.querySelector('.date-p');
+            let time = card.querySelector('.time-p');
+            let location = card.querySelector('.location-p');
+            let category = card.querySelector('.category-p');
+            let neutBadge = card.querySelector('.neut-badge');
+            let successBadge = card.querySelector('.success-badge');
+            let details = card.querySelector('.details');
 
             image.style.background = `url("${cardsContent.dataStorytellingWithPython.image}")`;
             image.style.backgroundRepeat = 'no-repeat';
@@ -119,17 +119,17 @@ document.addEventListener("DOMContentLoaded", () => {
             details.textContent = cardsContent.dataStorytellingWithPython.details;
         });
 
-        figmaToFrontend.forEach(() => {
-            let image = document.querySelector('.figma-to-front-img');
-            let title = document.querySelector('.figmaToFrontend h3');
-            let des = document.querySelector('.figmaToFrontend p');
-            let date = document.querySelector('.figmaToFrontend .date-p');
-            let time = document.querySelector('.figmaToFrontend .time-p');
-            let location = document.querySelector('.figmaToFrontend .location-p');
-            let category = document.querySelector('.figmaToFrontend .category-p');
-            let neutBadge = document.querySelector('.figmaToFrontend .neut-badge');
-            let successBadge = document.querySelector('.figmaToFrontend .success-badge');
-            let details = document.querySelector('.figmaToFrontend .details');
+        figmaToFrontend.forEach((card) => {
+            let image = card.querySelector('.figma-to-front-img');
+            let title = card.querySelector('h3');
+            let des = card.querySelector('p');
+            let date = card.querySelector('.date-p');
+            let time = card.querySelector('.time-p');
+            let location = card.querySelector('.location-p');
+            let category = card.querySelector('.category-p');
+            let neutBadge = card.querySelector('.neut-badge');
+            let successBadge = card.querySelector('.success-badge');
+            let details = card.querySelector('.details');
 
             image.style.background = `url("${cardsContent.figmaToFrontend.image}")`;
             image.style.backgroundRepeat = 'no-repeat';
@@ -145,17 +145,17 @@ document.addEventListener("DOMContentLoaded", () => {
             details.textContent = cardsContent.figmaToFrontend.details;
         });
 
-        networkingFoundationsBootcamp.forEach(() => {
-            let image = document.querySelector('.network-foundation-img');
-            let title = document.querySelector('.networkingFoundationsBootcamp h3');
-            let des = document.querySelector('.networkingFoundationsBootcamp p');
-            let date = document.querySelector('.networkingFoundationsBootcamp .date-p');
-            let time = document.querySelector('.networkingFoundationsBootcamp .time-p');
-            let location = document.querySelector('.networkingFoundationsBootcamp .location-p');
-            let category = document.querySelector('.networkingFoundationsBootcamp .category-p');
-            let neutBadge = document.querySelector('.networkingFoundationsBootcamp .neut-badge');
-            let successBadge = document.querySelector('.networkingFoundationsBootcamp .success-badge');
-            let details = document.querySelector('.networkingFoundationsBootcamp .details');
+        networkingFoundationsBootcamp.forEach((card) => {
+            let image = card.querySelector('.network-foundation-img');
+            let title = card.querySelector('h3');
+            let des = card.querySelector('p');
+            let date = card.querySelector('.date-p');
+            let time = card.querySelector('.time-p');
+            let location = card.querySelector('.location-p');
+            let category = card.querySelector('.category-p');
+            let neutBadge = card.querySelector('.neut-badge');
+            let successBadge = card.querySelector('.success-badge');
+            let details = card.querySelector('.details');
 
             image.style.background = `url("${cardsContent.networkingFoundationsBootcamp.image}")`;
             image.style.backgroundRepeat = 'no-repeat';
@@ -171,17 +171,17 @@ document.addEventListener("DOMContentLoaded", () => {
             details.textContent = cardsContent.networkingFoundationsBootcamp.details;
         });
 
-        buildARagStudyAssistant.forEach(() => {
-            let image = document.querySelector('.buil-a-RAG-img');
-            let title = document.querySelector('.buildARagStudyAssistant h3');
-            let des = document.querySelector('.buildARagStudyAssistant p');
-            let date = document.querySelector('.buildARagStudyAssistant .date-p');
-            let time = document.querySelector('.buildARagStudyAssistant .time-p');
-            let location = document.querySelector('.buildARagStudyAssistant .location-p');
-            let category = document.querySelector('.buildARagStudyAssistant .category-p');
-            let neutBadge = document.querySelector('.buildARagStudyAssistant .neut-badge');
-            let successBadge = document.querySelector('.buildARagStudyAssistant .success-badge');
-            let details = document.querySelector('.buildARagStudyAssistant .details');
+        buildARagStudyAssistant.forEach((card) => {
+            let image = card.querySelector('.buil-a-RAG-img');
+            let title = card.querySelector('h3');
+            let des = card.querySelector('p');
+            let date = card.querySelector('.date-p');
+            let time = card.querySelector('.time-p');
+            let location = card.querySelector('.location-p');
+            let category = card.querySelector('.category-p');
+            let neutBadge = card.querySelector('.neut-badge');
+            let successBadge = card.querySelector('.success-badge');
+            let details = card.querySelector('.details');
             
             image.style.background = `url("${cardsContent.buildARagStudyAssistant.image}")`;
             image.style.backgroundRepeat = 'no-repeat';
@@ -198,19 +198,19 @@ document.addEventListener("DOMContentLoaded", () => {
         });
         
         //The rest of Events
-        campusAppDesignChallenge.forEach(() => {
-            let image = document.querySelector('.campus-app-design-img');
-            let title = document.querySelector('.campusAppDesignChallenge h3');
-            let des = document.querySelector('.campusAppDesignChallenge p');
-            let date = document.querySelector('.campusAppDesignChallenge .date-p');
-            let time = document.querySelector('.campusAppDesignChallenge .time-p');
-            let location = document.querySelector('.campusAppDesignChallenge .location-p');
-            let category = document.querySelector('.campusAppDesignChallenge .category-p');
-            let neutBadge = document.querySelector('.campusAppDesignChallenge .neut-badge');
-            let successBadge = document.querySelector('.campusAppDesignChallenge .success-badge');
-            let details = document.querySelector('.campusAppDesignChallenge .details');
+        campusAppDesignChallenge.forEach((card) => {
+            let image = card.querySelector('.campus-app-design-img');
+            let title = card.querySelector('h3');
+            let des = card.querySelector('p');
+            let date = card.querySelector('.date-p');
+            let time = card.querySelector('.time-p');
+            let location = card.querySelector('.location-p');
+            let category = card.querySelector('.category-p');
+            let neutBadge = card.querySelector('.neut-badge');
+            let successBadge = card.querySelector('.success-badge');
+            let details = card.querySelector('.details');
             
-            image.style.background = `url("${cardContent.campusAppDesignChallenge.image}")`;
+            image.style.background = `url("${cardsContent.campusAppDesignChallenge.image}")`;
             image.style.backgroundRepeat = 'no-repeat';
             image.style.backgroundSize = 'cover';
             title.textContent = cardsContent.campusAppDesignChallenge.title;
@@ -224,19 +224,19 @@ document.addEventListener("DOMContentLoaded", () => {
             details.textContent = cardsContent.campusAppDesignChallenge.details;
         });
         
-        cloudAndContainersSeminar.forEach(() => {
-            let image = document.querySelector('.cloud-img');
-            let title = document.querySelector('.cloudAndContainersSeminar h3');
-            let des = document.querySelector('.cloudAndContainersSeminar p');
-            let date = document.querySelector('.cloudAndContainersSeminar .date-p');
-            let time = document.querySelector('.cloudAndContainersSeminar .time-p');
-            let location = document.querySelector('.cloudAndContainersSeminar .location-p');
-            let category = document.querySelector('.cloudAndContainersSeminar .category-p');
-            let neutBadge = document.querySelector('.cloudAndContainersSeminar .neut-badge');
-            let successBadge = document.querySelector('.cloudAndContainersSeminar .success-badge');
-            let details = document.querySelector('.cloudAndContainersSeminar .details');
+        cloudAndContainersSeminar.forEach((card) => {
+            let image = card.querySelector('.cloud-img');
+            let title = card.querySelector('h3');
+            let des = card.querySelector('p');
+            let date = card.querySelector('.date-p');
+            let time = card.querySelector('.time-p');
+            let location = card.querySelector('.location-p');
+            let category = card.querySelector('.category-p');
+            let neutBadge = card.querySelector('.neut-badge');
+            let successBadge = card.querySelector('.success-badge');
+            let details = card.querySelector('.details');
             
-            image.style.background = `url("${cardContent.cloudAndContainersSeminar.image}")`;
+            image.style.background = `url("${cardsContent.cloudAndContainersSeminar.image}")`;
             image.style.backgroundRepeat = 'no-repeat';
             image.style.backgroundSize = 'cover';
             title.textContent = cardsContent.cloudAndContainersSeminar.title;
@@ -246,19 +246,19 @@ document.addEventListener("DOMContentLoaded", () => {
             location.textContent = cardsContent.cloudAndContainersSeminar.eventInfo.location;
             category.textContent = cardsContent.cloudAndContainersSeminar.eventInfo.category;
             neutBadge.textContent = cardsContent.cloudAndContainersSeminar.neutBadge;
-            successBadge.textContent = cardsContent.campusAppDesignChallenge.successBadge;
-            details.textContent = cardsContent.campusAppDesignChallenge.details;
+            successBadge.textContent = cardsContent.cloudAndContainersSeminar.successBadge;
+            details.textContent = cardsContent.cloudAndContainersSeminar.details;
         });
         
-        nexusOrientationNight2026.forEach(() => {
-            let image = document.querySelector('.nexus-img');
-            let title = document.querySelector('.nexusOrientationNight2026 h3');
-            let des = document.querySelector('.nexusOrientationNight2026 p');
-            let date = document.querySelector('.nexusOrientationNight2026 .date-p');
-            let category = document.querySelector('.nexusOrientationNight2026 .category-p');
-            let neutBadge = document.querySelector('.nexusOrientationNight2026 .neut-badge');
-            let information = document.querySelector('.nexusOrientationNight2026 .information');
-            let details = document.querySelector('.nexusOrientationNight2026 .details');
+        nexusOrientationNight2026.forEach((card) => {
+            let image = card.querySelector('.nexus-img');
+            let title = card.querySelector('h3');
+            let des = card.querySelector('p');
+            let date = card.querySelector('.date-p');
+            let category = card.querySelector('.category-p');
+            let neutBadge = card.querySelector('.neut-badge');
+            let information = card.querySelector('.information');
+            let details = card.querySelector('.details');
             
             image.style.background = `url("${cardsContent.nexusOrientationNight2026.image}")`;
             image.style.backgroundRepeat = 'no-repeat';
@@ -272,15 +272,15 @@ document.addEventListener("DOMContentLoaded", () => {
             details.textContent = cardsContent.nexusOrientationNight2026.details;
         });
         
-        gitAndGitHubPullRequest.forEach(() => {
-            let image = document.querySelector('.git-img');
-            let title = document.querySelector('.gitAndGitHubPullRequest h3');
-            let des = document.querySelector('.gitAndGitHubPullRequest p');
-            let date = document.querySelector('.gitAndGitHubPullRequest .date-p');
-            let category = document.querySelector('.gitAndGitHubPullRequest .category-p');
-            let neutBadge = document.querySelector('.gitAndGitHubPullRequest .neut-badge');
-            let information = document.querySelector('.gitAndGitHubPullRequest .information');
-            let details = document.querySelector('.gitAndGitHubPullRequest .details');
+        gitAndGitHubPullRequest.forEach((card) => {
+            let image = card.querySelector('.git-img');
+            let title = card.querySelector('h3');
+            let des = card.querySelector('p');
+            let date = card.querySelector('.date-p');
+            let category = card.querySelector('.category-p');
+            let neutBadge = card.querySelector('.neut-badge');
+            let information = card.querySelector('.information');
+            let details = card.querySelector('.details');
             
             image.style.background = `url("${cardsContent.gitAndGitHubPullRequest.image}")`;
             image.style.backgroundRepeat = 'no-repeat';
@@ -294,15 +294,15 @@ document.addEventListener("DOMContentLoaded", () => {
             details.textContent = cardsContent.gitAndGitHubPullRequest.details;
         });
         
-        campusHackDayAutumnEdition.forEach(() => {
-            let image = document.querySelector('.campusHack-img');
-            let title = document.querySelector('.campusHackDayAutumnEdition h3');
-            let des = document.querySelector('.campusHackDayAutumnEdition p');
-            let date = document.querySelector('.campusHackDayAutumnEdition .date-p');
-            let category = document.querySelector('.campusHackDayAutumnEdition .category-p');
-            let neutBadge = document.querySelector('.campusHackDayAutumnEdition .neut-badge');
-            let information = document.querySelector('.campusHackDayAutumnEdition .information');
-            let details = document.querySelector('.campusHackDayAutumnEdition .details');
+        campusHackDayAutumnEdition.forEach((card) => {
+            let image = card.querySelector('.campusHack-img');
+            let title = card.querySelector('h3');
+            let des = card.querySelector('p');
+            let date = card.querySelector('.date-p');
+            let category = card.querySelector('.category-p');
+            let neutBadge = card.querySelector('.neut-badge');
+            let information = card.querySelector('.information');
+            let details = card.querySelector('.details');
             
             image.style.background = `url("${cardsContent.campusHackDayAutumnEdition.image}")`;
             image.style.backgroundRepeat = 'no-repeat';
