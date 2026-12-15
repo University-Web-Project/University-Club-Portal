@@ -1,0 +1,88 @@
+@import url(/variables.css);
+/*seperate sections with lines*/
+main > section{
+    margin-bottom: var(--space-9);
+}
+main > section:first-child:after{
+    content: "";
+    display: block;
+    border-bottom: 1px solid var(--border);
+    margin-top: var(--space-3);
+}
+
+/*sending message section*/
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    background-color: var(--card-bg);
+    padding: var(--card-padding);
+    border-radius: 20px;
+    border: var(--card-border);
+    margin: 20px 0;
+    box-shadow: var(--shadow-lg);
+}
+
+form input, form textarea{
+    display: block;
+    padding: 8px 20px;
+    background-color: inherit;
+    border: inherit;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    color: white;
+    transition: 0.5s;
+}
+form input:focus, form textarea:focus{
+    outline: #4DA3FF 2px solid;
+    transform: translateY(-2px);
+}
+input, button{
+    height: 60px;
+}
+textarea{
+    min-height: 150px;
+}
+button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background-color: #4DA3FF;
+    color: var(--card-bg);
+    font-weight: var(--weight-extrabold);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: var(--hover-btn-st);
+}   
+button:active{
+    background-color: var(--active-btn-st);
+}
+button::after{
+    content: "→";
+    font-size: 15px;
+}
+
+.contact-info{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+}
+.contact-info > article{
+    background-color: var(--card-bg);
+    border: var(--card-border);
+    padding: 20px;
+    border-radius: var(--card-br);
+    display: flex;
+    gap: 20px;
+}
+.icon{
+    padding: 10px;
+    border-radius: 15px;
+    height: fit-content;
+    width: fit-content;
+}
