@@ -25,6 +25,84 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }cardIcons()
 
+    function eventsFilter(){
+        let appearedCards = [];
+        let filterSection = document.querySelectorAll('.filter input');        
+        //filter depending on category
+        let catCheckboxs = document.querySelectorAll('.categories input');
+        let cardsCat = document.querySelectorAll('.allEvents .neut-badge');
+        let allCards = document.querySelectorAll('.event-card')
+
+        catCheckboxs.forEach((checkbox) =>{
+            checkbox.addEventListener('change', (event) => {
+                let category = event.target.labels[0].textContent;
+                
+                if(event.target.checked){
+                    cardsCat.forEach((cardCat) => {
+                        let cardCategory = cardCat.textContent;
+
+                        if(category.includes(cardCategory)){
+                            let categoryCard = cardCat.closest('.event-card');
+                            appearedCards.push(categoryCard);
+                        }
+                    });
+                }
+                else if(!event.target.checked){
+                    cardsCat.forEach((cardCat) => {
+                        let cardCategory = cardCat.textContent;
+    
+                        if(category.includes(cardCategory)){
+                            let categoryCard = cardCat.closest('.event-card');
+                            
+                            if(appearedCards.includes(categoryCard)){
+                                appearedCards = appearedCards.filter((card) => card != categoryCard);
+                            }
+                        }
+                    });
+                }
+
+            });
+        });
+
+        //filter depending on department 
+        let depCheckboxs = document.querySelectorAll('.departments input');
+        let cardsDep = document.querySelectorAll('.allEvents .category-p');
+
+        depCheckboxs.forEach((checkbox) => {
+            checkbox.addEventListener('change', (event) =>{
+                let department = event.target.labels[0].textContent;
+
+                cardsDep.forEach((cardDep) => {
+                    let cardDepartment = cardDep.textContent;
+                    let departmentCard = cardDep.closest('.event-card');
+
+                    if(event.target.checked){
+                        if(department.includes(cardDepartment) || cardDepartment == 'All departments'){
+                            appearedCards.push(departmentCard);
+                        }
+                    }
+                    else if(!event.target.checked){
+                        if(department.includes(cardDepartment)){
+                            appearedCards.filter((card) => card != departmentCard)
+                        }
+                    }
+                });
+                
+            });
+        });
+
+        filterSection.forEach((filter) => {
+            filter.addEventListener('change', ()=> {
+                allCards.forEach((card) => {
+                    card.style.display = 'none';
+                });
+                appearedCards.forEach((card) => {
+                    card.style.display = 'block'
+                });
+            });
+        });
+    }
+
     function cardContent(){
         //events cards
         let introToReact = document.querySelectorAll('.introToReact');
@@ -322,4 +400,6 @@ document.addEventListener("DOMContentLoaded", () => {
             details.textContent = cardsContent.campusHackDayAutumnEdition.details;
         });
     }cardContent();
+
+    eventsFilter()
 });
