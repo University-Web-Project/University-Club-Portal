@@ -99,6 +99,16 @@ document.addEventListener("DOMContentLoaded", () => {
                 appearedCards.forEach((card) => {
                     card.style.display = 'block'
                 });
+                
+                //get all events if none of the checkboxs is checked
+                let filterArray = Array.from(filterSection)
+                let areUnChecked = filterArray.every((box) => !box.checked);
+
+                if(areUnChecked){
+                    allCards.forEach((card) => {
+                        card.style.display = 'block';
+                    })
+                }
             });
         });
     }
