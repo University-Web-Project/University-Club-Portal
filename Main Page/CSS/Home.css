@@ -28,6 +28,7 @@ body {
 .header{
   position: sticky;
   top: 0;
+  z-index: 100;
   padding: 20px;
   background-color: var(--background-color);
 }
@@ -213,14 +214,11 @@ color: var(--text-primary);
   align-items: center;
   justify-content: space-between;
   margin: 40px 20px;
-  padding: 20px 0;
+  padding: 20px;
   height: 100px;
   border: var(--text-primary) solid 1px;
   background:linear-gradient(90deg, rgba(77,163,255,.3)0%,var(--background-color-card)50%,rgba(77,163,255,.3)100%);
   border-radius: 20px;
-}
-.app-btn .text{
-  transform: translateX(25px);
 }
 .app-btn .text p{
   color: var(--text-primary);
@@ -231,7 +229,6 @@ color: var(--text-primary);
   border-radius: 6px;
   padding: 10px 20px;
   color: white;
-  transform: translatex(-25px);
 }
 .app-btn a:hover{
   background-color: var(--primary-hover);
@@ -287,3 +284,145 @@ color: var(--text-primary);
   padding: 15px;
 }
 /* end footer */
+/* ============ تابلت: الشاشة 992px أو أقل ============ */
+@media (max-width: 992px) {
+  .header .container {
+    flex-direction: column;
+    gap: 14px;
+  }
+  .header .container .logo-img {
+    width: 160px;
+  }
+  .header .container ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 18px;
+  }
+  .app-btn {
+    height: auto;
+    padding: 20px 25px;
+    gap: 20px;
+  }
+  .app-btn a {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+  .footer .container {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 20px;
+  }
+  .footer .container > div:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ============ تابلت صغير: الشاشة 768px أو أقل ============ */
+@media (max-width: 768px) {
+  .footer .container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .footer .container > div:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ============ تلفون: الشاشة 600px أو أقل ============ */
+@media (max-width: 600px) {
+  .header {
+    padding: 12px;
+  }
+  .header .container .logo-img {
+    width: 130px;
+  }
+  .header .container ul {
+    gap: 8px 14px;
+  }
+  .header .container ul li a {
+    font-size: 13px;
+  }
+  .app-btn {
+    flex-direction: column;
+    height: auto;
+    gap: 14px;
+    padding: 20px;
+    margin: 25px 12px;
+    text-align: center;
+  }
+  .app-btn a {
+    white-space: normal;
+  }
+  .footer .container {
+    grid-template-columns: 1fr;
+  }
+  .footer .container > div:first-child {
+    grid-column: auto;
+  }
+  .end {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 992px) {
+  .welc-section .container h1 {
+    font-size: 32px;
+  }
+  .welc-section .container h2 {
+    font-size: 24px;
+  }
+  .welc-section .container p {
+    width: 85%;
+  }
+  .cards .cards-box {
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+  .card {
+    width: calc(50% - 20px);
+  }
+}
+
+@media (max-width: 600px) {
+  .welc-section {
+    margin: 0 12px;
+    padding: 45px 15px;
+  }
+  .welc-section .container h1 {
+    font-size: 25px;
+  }
+  .welc-section .container h2 {
+    font-size: 18px;
+  }
+  .welc-section .container h2::before {
+    margin-left: 0;
+  }
+  .welc-section .container p {
+    width: 100%;
+    font-size: 15px;
+  }
+  .welc-section .links-btn {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .join-btn,
+  .explore-btn {
+    text-align: center;
+  }
+  .cards {
+    margin: 0 12px;
+  }
+  .cards .cards-box {
+    flex-direction: column;
+  }
+  .card {
+    width: 100%;
+  }
+  .quick-links {
+    margin: 0 12px;
+  }
+  .quick-links .container {
+    grid-template-columns: 1fr;
+  }
+}
